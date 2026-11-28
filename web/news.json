@@ -1,37 +1,50 @@
 {
-  "edition": "Midday",
-  "generated": "2026-11-28T17:40:00Z",
-  "title": "Midday Brief — Sat 28 Nov",
+  "edition": "Evening",
+  "generated": "2026-11-28T23:40:00Z",
+  "title": "Evening Brief — Sat 28 Nov",
   "stories": [
     {
-      "board": "Netanyahu offers Eisenkot first turn as Israel's PM",
-      "headline": "Netanyahu says Eisenkot can be prime minister first in a shared deal",
-      "what": "Benjamin Netanyahu said he would let Gadi Eisenkot lead Israel first, with Netanyahu as his backup, in a rotation (taking turns) unity government. Eisenkot has about a week left to form a government.",
-      "why": "It is the first time Netanyahu has agreed to go second, and it could decide who runs Israel next.",
-      "sides": "Netanyahu calls it needed because of big threats to Israel; rivals Yair Golan and Yair Lapid call it a trick and say Netanyahu already lost.",
+      "board": "Nine arrested after attack on West Bank workers",
+      "headline": "Israeli police arrest nine after masked Jewish attackers hurt utility workers",
+      "what": "Masked Jewish attackers beat Arab and Palestinian workers who were fixing a power pole near the West Bank village of al-Mughayyir. Four workers were hurt, and nine suspects were arrested.",
+      "why": "Gadi Eisenkot, who is trying to form Israel's next government, says this kind of lawlessness will end within weeks.",
+      "sides": "No major disagreement: Eisenkot, Yair Golan and even the Yesha Council (the main settler leaders) all condemned the attack.",
       "update": false,
       "sources": [
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/hkohjtd1me" },
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/rji33zv17g" }
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/hyc3300dkxl" }
       ]
     },
     {
-      "board": "Canada's top court mostly upholds Quebec's Bill 21",
-      "headline": "Supreme Court lets Quebec keep most of its religious symbols ban",
-      "what": "On Friday, Canada's Supreme Court said Quebec can keep Bill 21, which stops some public workers like teachers from wearing religious symbols such as a kippah, hijab or cross at work. Only the face-covering rule for members of Quebec's legislature was struck down.",
-      "why": "It decides how far provinces can go in limiting rights by using the notwithstanding clause (a rule that lets governments override some Charter rights).",
-      "sides": "Quebec's government and Alberta's premier call it a win; Muslim and civil-liberties groups call it a dark day for rights. Prime Minister Carney said Ottawa will not use the notwithstanding clause itself.",
+      "board": "Iran says two more tankers hit mines",
+      "headline": "Iran says two more oil tankers hit sea mines near the Strait of Hormuz",
+      "what": "Iran's Revolutionary Guard (its powerful military force) said two oil tankers hit mines (bombs hidden in the sea) near the Strait of Hormuz because they used routes Iran did not allow. Only Iran has made this claim so far.",
+      "why": "A lot of the world's oil passes through this narrow sea path, so danger there can push up fuel prices.",
+      "sides": "Iran says ships must follow its rules; the US is running a blockade (block on ships) of Iran's ports and escorting some ships. The claim has not been checked by others yet.",
       "update": false,
       "sources": [
-        { "name": "Global News", "url": "https://globalnews.ca/news/12168617/supreme-court-secularism-law-ruling/" },
-        { "name": "The Epoch Times", "url": "https://www.theepochtimes.com/world/canadas-top-court-backs-quebecs-secularism-law-in-landmark-decision-6130104" },
-        { "name": "CP24", "url": "https://www.cp24.com/news/canada/2026/11/27/supreme-court-of-canada-upholds-quebecs-secularism-law/" }
+        { "name": "OilPrice.com", "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Mines-in-Strait-of-Hormuz.html" },
+        { "name": "The Times of Israel", "url": "https://www.timesofisrael.com/liveblog-november-28-2026/" },
+        { "name": "The Epoch Times", "url": "https://www.theepochtimes.com/world/iran-says-4-oil-tankers-hit-naval-mines-in-strait-of-hormuz-6128755" }
+      ]
+    },
+    {
+      "board": "US East Coast cleans up after Thanksgiving storm",
+      "headline": "Power comes back as the big Thanksgiving storm leaves the US East Coast",
+      "what": "A huge storm brought heavy rain, flooding and fallen trees from New York to Virginia, and wet snow further south and west. Power is now returning to hundreds of thousands of homes.",
+      "why": "It messed up travel on one of the busiest travel weekends of the year.",
+      "sides": "No major disagreement.",
+      "update": false,
+      "sources": [
+        { "name": "AP (via Clinton Herald)", "url": "https://www.clintonherald.com/news/national_news/ap-news-summary-at-3-28-p-m-est/article_dc035f31-79c5-5c70-96a4-c9f678786993.html" },
+        { "name": "The Washington Post", "url": "https://www.washingtonpost.com/nation/2026/11/27/power-outages-heavy-rain-continue-east-coast-after-thanksgiving-day-storm/" },
+        { "name": "The Epoch Times", "url": "https://www.theepochtimes.com/us/thanksgiving-storm-causes-power-outages-flooding-on-east-coast-6130102" }
       ]
     }
   ],
   "quick_hits": [
-    "The US military disabled another ship trying to sneak past its blockade (block on ships) of Iran's ports; the crew was not hurt (CENTCOM, Fox News).",
-    "An explosion at a school in eastern Afghanistan killed 10 people, most of them children (AP)."
+    "Ukraine says it shot down a Russian jet-powered drone with a laser for the first time; it says the laser system is still being tested.",
+    "Costa Rica refused to let in Francesca Albanese, the UN's special reporter on the Palestinian areas, saying she has links to terror; she said she spent two nights at the airport (Times of Israel).",
+    "The head of the World Health Organization visited Venezuela for the first time ever and promised help making medicines and vaccines."
   ],
-  "big_picture": "Big choices about who leads and what rights mean: Israel may get a new prime minister, and Canada's top court drew a new line on religious symbols."
+  "big_picture": "A day of keeping order: Israel's likely next leader promised to stop West Bank violence, while tension over Iran's sea routes keeps the world watching oil."
 }
