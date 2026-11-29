@@ -1,50 +1,48 @@
 {
-  "edition": "Evening",
-  "generated": "2026-11-28T23:40:00Z",
-  "title": "Evening Brief — Sat 28 Nov",
+  "edition": "Morning",
+  "generated": "2026-11-29T13:40:00Z",
+  "title": "Morning Brief — Sun 29 Nov",
   "stories": [
     {
-      "board": "Nine arrested after attack on West Bank workers",
-      "headline": "Israeli police arrest nine after masked Jewish attackers hurt utility workers",
-      "what": "Masked Jewish attackers beat Arab and Palestinian workers who were fixing a power pole near the West Bank village of al-Mughayyir. Four workers were hurt, and nine suspects were arrested.",
-      "why": "Gadi Eisenkot, who is trying to form Israel's next government, says this kind of lawlessness will end within weeks.",
-      "sides": "No major disagreement: Eisenkot, Yair Golan and even the Yesha Council (the main settler leaders) all condemned the attack.",
+      "board": "Netanyahu and Eisenkot start unity government talks",
+      "headline": "Netanyahu and Eisenkot meet at army headquarters to talk about sharing power",
+      "what": "Prime Minister Netanyahu and Gadi Eisenkot meet today at the army's main base in Tel Aviv to talk about a unity government (both big sides ruling together). Netanyahu says he would let Eisenkot be prime minister first and take his turn second.",
+      "why": "It could end Israel's long deadlock (when no side can form a government).",
+      "sides": "Netanyahu wants the switch to wait until after a secret security event; Eisenkot's Yashar party flatly says no. They also disagree on an October 7 inquiry (official investigation) and court changes.",
       "update": false,
       "sources": [
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/hyc3300dkxl" }
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/hkcit4tjxl" }
       ]
     },
     {
-      "board": "Iran says two more tankers hit mines",
-      "headline": "Iran says two more oil tankers hit sea mines near the Strait of Hormuz",
-      "what": "Iran's Revolutionary Guard (its powerful military force) said two oil tankers hit mines (bombs hidden in the sea) near the Strait of Hormuz because they used routes Iran did not allow. Only Iran has made this claim so far.",
-      "why": "A lot of the world's oil passes through this narrow sea path, so danger there can push up fuel prices.",
-      "sides": "Iran says ships must follow its rules; the US is running a blockade (block on ships) of Iran's ports and escorting some ships. The claim has not been checked by others yet.",
+      "board": "Stocks' best week in years, November still down",
+      "headline": "US stocks have a huge holiday week, but November is still a losing month",
+      "what": "The S&P 500 (a list of 500 big US companies) rose 5.6% this week and the Dow had its best week since 2022. But the S&P is still down about 3.7% for November, with one trading day left on Monday.",
+      "why": "Without a big Monday, it will be the worst November for stocks since 2008.",
+      "sides": "No major disagreement on the numbers; experts differ on whether the rebound will last.",
       "update": false,
       "sources": [
-        { "name": "OilPrice.com", "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Mines-in-Strait-of-Hormuz.html" },
-        { "name": "The Times of Israel", "url": "https://www.timesofisrael.com/liveblog-november-28-2026/" },
-        { "name": "The Epoch Times", "url": "https://www.theepochtimes.com/world/iran-says-4-oil-tankers-hit-naval-mines-in-strait-of-hormuz-6128755" }
+        { "name": "24/7 Wall St.", "url": "https://247wallst.com/investing/2026/11/28/one-day-left-the-sp-500-needs-a-huge-monday-to-avoid-its-worst-november-since-2008/" },
+        { "name": "Conservative Daily News", "url": "https://conservativedailynews.com/2026/11/dow-gains-592-points-to-cap-the-best-thanksgiving-week-since-2008-but-november-losses-linger/" }
       ]
     },
     {
-      "board": "US East Coast cleans up after Thanksgiving storm",
-      "headline": "Power comes back as the big Thanksgiving storm leaves the US East Coast",
-      "what": "A huge storm brought heavy rain, flooding and fallen trees from New York to Virginia, and wet snow further south and west. Power is now returning to hundreds of thousands of homes.",
-      "why": "It messed up travel on one of the busiest travel weekends of the year.",
-      "sides": "No major disagreement.",
+      "board": "Carney picks Mackenzie Valley Highway as national project",
+      "headline": "Ottawa will pay to build an 800 km highway in the Northwest Territories",
+      "what": "Prime Minister Carney named the Mackenzie Valley Highway the first big project of national interest (a top priority that gets fast-tracked) in Canada's North and promised to fully pay for it.",
+      "why": "About 2,000 people in three far-north towns would get a road open all year for the first time.",
+      "sides": "No major disagreement found in early reports.",
       "update": false,
       "sources": [
-        { "name": "AP (via Clinton Herald)", "url": "https://www.clintonherald.com/news/national_news/ap-news-summary-at-3-28-p-m-est/article_dc035f31-79c5-5c70-96a4-c9f678786993.html" },
-        { "name": "The Washington Post", "url": "https://www.washingtonpost.com/nation/2026/11/27/power-outages-heavy-rain-continue-east-coast-after-thanksgiving-day-storm/" },
-        { "name": "The Epoch Times", "url": "https://www.theepochtimes.com/us/thanksgiving-storm-causes-power-outages-flooding-on-east-coast-6130102" }
+        { "name": "CTV News", "url": "https://www.ctvnews.ca/politics/article/mackenzie-valley-highway-becomes-first-major-project-of-national-interest-in-canadas-north/" },
+        { "name": "CBC News", "url": "https://www.cbc.ca/news/canada/north/livestory/prime-minister-mark-carney-north-9.7438167" }
       ]
     }
   ],
   "quick_hits": [
-    "Ukraine says it shot down a Russian jet-powered drone with a laser for the first time; it says the laser system is still being tested.",
-    "Costa Rica refused to let in Francesca Albanese, the UN's special reporter on the Palestinian areas, saying she has links to terror; she said she spent two nights at the airport (Times of Israel).",
-    "The head of the World Health Organization visited Venezuela for the first time ever and promised help making medicines and vaccines."
+    "Israel's hospitals are on high alert for a possible big cyberattack (computer attack); health fund Maccabi blocked access from outside Israel until at least today (Ynetnews).",
+    "The US military says it disabled a ship in the Gulf of Oman that tried to break its blockade (block on ships) of Iran; the crew was not hurt (ABC News).",
+    "Big week for Canada's economy: growth numbers come out Monday and jobs numbers Friday."
   ],
-  "big_picture": "A day of keeping order: Israel's likely next leader promised to stop West Bank violence, while tension over Iran's sea routes keeps the world watching oil."
+  "big_picture": "Talks and turning points: Israel's leaders sit down to share power, while markets and Canada's economy face a big week ahead."
 }
