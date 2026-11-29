@@ -1,48 +1,52 @@
 {
-  "edition": "Morning",
-  "generated": "2026-11-29T13:40:00Z",
-  "title": "Morning Brief — Sun 29 Nov",
+  "edition": "Midday",
+  "generated": "2026-11-29T17:40:00Z",
+  "title": "Midday Brief — Sun 29 Nov",
   "stories": [
     {
-      "board": "Netanyahu and Eisenkot start unity government talks",
-      "headline": "Netanyahu and Eisenkot meet at army headquarters to talk about sharing power",
-      "what": "Prime Minister Netanyahu and Gadi Eisenkot meet today at the army's main base in Tel Aviv to talk about a unity government (both big sides ruling together). Netanyahu says he would let Eisenkot be prime minister first and take his turn second.",
-      "why": "It could end Israel's long deadlock (when no side can form a government).",
-      "sides": "Netanyahu wants the switch to wait until after a secret security event; Eisenkot's Yashar party flatly says no. They also disagree on an October 7 inquiry (official investigation) and court changes.",
-      "update": false,
+      "board": "Netanyahu-Eisenkot unity talks end with no deal",
+      "headline": "Israel's unity talks end without a deal; Eisenkot gets ready for a new government",
+      "what": "Eisenkot met Netanyahu for about two hours this morning. They said the talks were businesslike but did not agree, and no more meetings are planned for now.",
+      "why": "Eisenkot may now try to form a government without Netanyahu, with a vote possible by next Monday.",
+      "sides": "Netanyahu's side wants a delayed power switch; Eisenkot's side says no and accuses Netanyahu of stalling (dragging things out).",
+      "update": true,
       "sources": [
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/hkcit4tjxl" }
+        {
+          "name": "Ynetnews",
+          "url": "https://www.ynetnews.com/article/s12rdqf1ql"
+        },
+        {
+          "name": "Ynetnews",
+          "url": "https://www.ynetnews.com/article/hkdynufymx"
+        }
       ]
     },
     {
-      "board": "Stocks' best week in years, November still down",
-      "headline": "US stocks have a huge holiday week, but November is still a losing month",
-      "what": "The S&P 500 (a list of 500 big US companies) rose 5.6% this week and the Dow had its best week since 2022. But the S&P is still down about 3.7% for November, with one trading day left on Monday.",
-      "why": "Without a big Monday, it will be the worst November for stocks since 2008.",
-      "sides": "No major disagreement on the numbers; experts differ on whether the rebound will last.",
+      "board": "Spain votes today in early election",
+      "headline": "Spain picks a new parliament today, with the far right hoping to join government",
+      "what": "Spain holds a snap election (an early vote) today. Polls show the conservative People's Party slightly ahead, and with far-right Vox it could win a majority.",
+      "why": "A far-right party could join Spain's government for the first time since Franco's dictatorship (one-man rule) ended.",
+      "sides": "Sanchez's left says it will fix housing and warns about the far right; the conservatives say Sanchez failed and Spain needs a change.",
       "update": false,
       "sources": [
-        { "name": "24/7 Wall St.", "url": "https://247wallst.com/investing/2026/11/28/one-day-left-the-sp-500-needs-a-huge-monday-to-avoid-its-worst-november-since-2008/" },
-        { "name": "Conservative Daily News", "url": "https://conservativedailynews.com/2026/11/dow-gains-592-points-to-cap-the-best-thanksgiving-week-since-2008-but-november-losses-linger/" }
-      ]
-    },
-    {
-      "board": "Carney picks Mackenzie Valley Highway as national project",
-      "headline": "Ottawa will pay to build an 800 km highway in the Northwest Territories",
-      "what": "Prime Minister Carney named the Mackenzie Valley Highway the first big project of national interest (a top priority that gets fast-tracked) in Canada's North and promised to fully pay for it.",
-      "why": "About 2,000 people in three far-north towns would get a road open all year for the first time.",
-      "sides": "No major disagreement found in early reports.",
-      "update": false,
-      "sources": [
-        { "name": "CTV News", "url": "https://www.ctvnews.ca/politics/article/mackenzie-valley-highway-becomes-first-major-project-of-national-interest-in-canadas-north/" },
-        { "name": "CBC News", "url": "https://www.cbc.ca/news/canada/north/livestory/prime-minister-mark-carney-north-9.7438167" }
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/spain-election-housing-9.7441027"
+        },
+        {
+          "name": "Israel Hayom",
+          "url": "https://www.israelhayom.com/2026/11/29/spain-snap-election-far-right-vox/"
+        },
+        {
+          "name": "CNN",
+          "url": "https://www.cnn.com/2026/11/27/world/spains-sanchez-stood-up-against-trump-his-own-voters-may-be-about-to-bring-him-down"
+        }
       ]
     }
   ],
   "quick_hits": [
-    "Israel's hospitals are on high alert for a possible big cyberattack (computer attack); health fund Maccabi blocked access from outside Israel until at least today (Ynetnews).",
-    "The US military says it disabled a ship in the Gulf of Oman that tried to break its blockade (block on ships) of Iran; the crew was not hurt (ABC News).",
-    "Big week for Canada's economy: growth numbers come out Monday and jobs numbers Friday."
+    "Eisenkot's party told its lawmakers not to travel abroad through next Monday so they are ready to vote (Ynetnews).",
+    "Spain's election results are expected later today, after polls close."
   ],
-  "big_picture": "Talks and turning points: Israel's leaders sit down to share power, while markets and Canada's economy face a big week ahead."
+  "big_picture": "Two countries at a turning point: Israel and Spain may both get new governments soon."
 }
