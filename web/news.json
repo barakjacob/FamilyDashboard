@@ -1,46 +1,49 @@
 {
-  "edition": "Midday",
-  "generated": "2026-11-30T17:45:00Z",
-  "title": "Midday Brief — Mon 30 Nov",
+  "edition": "Evening",
+  "generated": "2026-11-30T23:35:00Z",
+  "title": "Evening Brief — Mon 30 Nov",
   "stories": [
     {
-      "board": "Israel lets foreign troops into Gaza",
-      "headline": "Israel's cabinet says yes to an international force in Gaza",
-      "what": "After strong pressure from the US, Israel's cabinet (top ministers) voted to let the first group of an international force into Gaza. Its job is to take weapons away from Hamas.",
-      "why": "It is a key step in the US plan to end the Gaza war and rebuild.",
-      "sides": "All ministers agreed except Itamar Ben-Gvir. Israel says no rebuilding starts until Hamas gives up its weapons.",
+      "board": "Report: Netanyahu wanted quick Iran strike",
+      "headline": "Report says Netanyahu asked Eisenkot to back a fast strike on Iran",
+      "what": "Ynet reports Prime Minister Netanyahu asked rival Gadi Eisenkot on Sunday to support an attack on Iran right away. Eisenkot said the intelligence (secret information) did not show it was urgent.",
+      "why": "A new attack on Iran could start more fighting in the region, and Israel's government talks are also stuck.",
+      "sides": "Netanyahu's office says the report is completely false. Trump told Axios Israel should wait for a new government. Eisenkot also said unity-government talks with Netanyahu hit a dead end.",
       "update": false,
       "sources": [
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/tqyq0d78w" }
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/bjorn09y7g" },
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/r1qjibo17l" }
       ]
     },
     {
-      "board": "Anthropic pauses training its next AI",
-      "headline": "AI company Anthropic delays its next big model by six weeks",
-      "what": "Anthropic boss Dario Amodei said training of its next AI model is pushed from November to January, or longer if safety work is not ready. He also asked governments for AI safety laws, like a speed limit on training.",
-      "why": "It is rare for a top AI company to slow itself down on purpose for safety.",
-      "sides": "No major disagreement. These are Anthropic's own plans; no government has acted on them yet.",
+      "board": "Spain's Sanchez quits as party leader",
+      "headline": "Spain's prime minister steps down as Socialist leader after election loss",
+      "what": "Right-wing parties, the Popular Party and Vox, won 184 of 350 seats in Spain's election. Pedro Sanchez quit as leader of his Socialist party and will only stay on as caretaker (temporary) prime minister.",
+      "why": "Spain will likely get a government that includes a far-right party for the first time since 1975.",
+      "sides": "The right calls it a clear win for change; the left warns about the far right joining government. The results themselves are not disputed.",
       "update": false,
       "sources": [
-        { "name": "Yahoo Finance", "url": "https://finance.yahoo.com/technology/article/anthropic-delays-training-of-its-latest-model-for-6-weeks-as-part-of-safety-push-160751461.html" }
+        { "name": "PBS NewsHour (AP)", "url": "https://www.pbs.org/newshour/world/after-election-loss-spanish-prime-minister-pedro-sanchez-resigns-as-leader-of-the-socialist-party" },
+        { "name": "IBTimes", "url": "https://www.ibtimes.com/pedro-sanchez-resigns-spain-election-right-wing-majority-3810303" }
       ]
     },
     {
-      "board": "Iran says tankers hit mines near Hormuz",
-      "headline": "Iran claims two oil tankers hit sea mines in the Strait of Hormuz",
-      "what": "Iran's Revolutionary Guards (an army group) say two oil tankers hit mines (hidden bombs in the water) in the Strait of Hormuz, a narrow sea path for oil. The US says it blew up an Iranian boat trying to lay mines.",
-      "why": "A lot of the world's oil goes through there, so trouble can raise gas prices.",
-      "sides": "Iran says the strait stays closed until the US accepts its terms; the US says ships are still moving safely under its protection. Iran's tanker claim is not independently confirmed.",
-      "update": false,
+      "board": "Stocks: worst November since 2008",
+      "headline": "Stocks rose today but ended their worst November since 2008",
+      "what": "The S&P 500 rose 0.65% and the Nasdaq 1.45% today, led by AI stocks, but both had their worst November in 18 years. Toronto's TSX rose 0.32% to about 34,951.",
+      "why": "Many people's savings and retirement money are in these stocks.",
+      "sides": "No major disagreement. Traders are watching the US jobs report on Friday and a possible interest-rate rise.",
+      "update": true,
       "sources": [
-        { "name": "ABC News", "url": "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648" },
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/scdcf0rx1" }
+        { "name": "The Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/" },
+        { "name": "Alain Guillot", "url": "https://www.alainguillot.com/stock-market-recap-u-s-and-canada-november-30-2026/" }
       ]
     }
   ],
   "quick_hits": [
-    "Stocks are up at midday: the S&P 500 is near 7,339 and Toronto's TSX is near 34,846; oil is about US$84 a barrel (Canadian Press).",
-    "Israel: Eisenkot's team is still in talks with Bennett's party, the Democrats and United Torah Judaism; no deal signed yet (Ynetnews)."
+    "Iran's money, the rial, hit a record low of 3 million per US dollar (Ynetnews).",
+    "Canada: six federal byelections (special votes to fill empty seats) are on Dec. 7; advance voting ended today (CTV).",
+    "France: former president Nicolas Sarkozy lost his bid to cancel a five-year prison sentence (AP)."
   ],
-  "big_picture": "Big moves around Israel and Iran, while one AI company chose to hit the brakes for safety."
+  "big_picture": "Politics is shaking things up: Israel's government talks are stuck, and Spain is turning to the right."
 }
