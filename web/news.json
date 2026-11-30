@@ -1,60 +1,46 @@
 {
-  "edition": "Morning",
-  "generated": "2026-11-30T13:40:00Z",
-  "title": "Morning Brief — Mon 30 Nov",
+  "edition": "Midday",
+  "generated": "2026-11-30T17:45:00Z",
+  "title": "Midday Brief — Mon 30 Nov",
   "stories": [
     {
-      "board": "Sanchez quits as Spain's Socialist party leader",
-      "headline": "After losing the election, Pedro Sanchez steps down as head of his party",
-      "what": "Sanchez quit as leader of Spain's Socialist party Monday morning. He stays as acting prime minister until the new parliament meets on December 23 and picks a new leader.",
-      "why": "The conservative People's Party (PP) is set to take over, likely needing help from the far-right party Vox.",
-      "sides": "Right-leaning outlets stress a clear vote for change; left-leaning outlets focus on Vox's rise. PP leader Feijoo has not said if he will make a deal with Vox.",
-      "update": true,
-      "sources": [
-        { "name": "Euronews", "url": "https://www.euronews.com/2026/11/30/spains-pedro-sanchez-quits-as-socialist-leader-after-brusing-election-loss-party-says" },
-        { "name": "RTE (Reuters)", "url": "https://www.rte.ie/news/world/2026/1130/1601086-spain-election/" }
-      ]
-    },
-    {
-      "board": "Eisenkot may announce Israel's new government soon",
-      "headline": "Eisenkot could say within two days he has enough partners to govern",
-      "what": "Senior officials say Eisenkot may announce soon that he has a majority (more than half of the 120 seats), and he wants the new government sworn in on Monday, December 7. Talks with Bennett and the religious party United Torah Judaism are still going.",
-      "why": "It would be Israel's first government without Netanyahu in years.",
-      "sides": "Netanyahu's Likud says Eisenkot rejected a fair deal to share power; Eisenkot's side says Netanyahu would not drop the far right. Deals are not all signed yet.",
-      "update": true,
-      "sources": [
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/bjoha11qjme" },
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/bj6jsrtkqx" }
-      ]
-    },
-    {
-      "board": "More Ontario workers need food banks",
-      "headline": "Food bank visits by people with jobs jump 129% in Ontario",
-      "what": "A new Feed Ontario report says over 969,000 Ontarians used food banks more than 9 million times this year, the 10th rise in a row. About 1 in 4 visitors has a job.",
-      "why": "It shows that even working families in Ontario are struggling to pay for food and rent.",
-      "sides": "No major disagreement.",
+      "board": "Israel lets foreign troops into Gaza",
+      "headline": "Israel's cabinet says yes to an international force in Gaza",
+      "what": "After strong pressure from the US, Israel's cabinet (top ministers) voted to let the first group of an international force into Gaza. Its job is to take weapons away from Hamas.",
+      "why": "It is a key step in the US plan to end the Gaza war and rebuild.",
+      "sides": "All ministers agreed except Itamar Ben-Gvir. Israel says no rebuilding starts until Hamas gives up its weapons.",
       "update": false,
       "sources": [
-        { "name": "Global News (Canadian Press)", "url": "https://globalnews.ca/news/12171178/ontario-food-banks-employed-use/" }
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/tqyq0d78w" }
       ]
     },
     {
-      "board": "Congo stops selling cobalt, a battery metal",
-      "headline": "The world's top cobalt maker halts all exports",
-      "what": "Starting today, Congo (DR Congo) stopped selling cobalt to other countries, with no end date. It makes about three-quarters of the world's cobalt, a metal used in phone and electric car batteries.",
-      "why": "Battery prices could go up if cobalt gets harder to buy.",
-      "sides": "No major disagreement. Congo says it wants to push up low prices; buyers worry about supply.",
+      "board": "Anthropic pauses training its next AI",
+      "headline": "AI company Anthropic delays its next big model by six weeks",
+      "what": "Anthropic boss Dario Amodei said training of its next AI model is pushed from November to January, or longer if safety work is not ready. He also asked governments for AI safety laws, like a speed limit on training.",
+      "why": "It is rare for a top AI company to slow itself down on purpose for safety.",
+      "sides": "No major disagreement. These are Anthropic's own plans; no government has acted on them yet.",
       "update": false,
       "sources": [
-        { "name": "Stock Analysis", "url": "https://stockanalysis.com/news/congo-cobalt-export-ban-takes-effect" },
-        { "name": "Canada News Media", "url": "https://canadanewsmedia.ca/congo-halts-all-cobalt-exports-to-lift-falling-prices" }
+        { "name": "Yahoo Finance", "url": "https://finance.yahoo.com/technology/article/anthropic-delays-training-of-its-latest-model-for-6-weeks-as-part-of-safety-push-160751461.html" }
+      ]
+    },
+    {
+      "board": "Iran says tankers hit mines near Hormuz",
+      "headline": "Iran claims two oil tankers hit sea mines in the Strait of Hormuz",
+      "what": "Iran's Revolutionary Guards (an army group) say two oil tankers hit mines (hidden bombs in the water) in the Strait of Hormuz, a narrow sea path for oil. The US says it blew up an Iranian boat trying to lay mines.",
+      "why": "A lot of the world's oil goes through there, so trouble can raise gas prices.",
+      "sides": "Iran says the strait stays closed until the US accepts its terms; the US says ships are still moving safely under its protection. Iran's tanker claim is not independently confirmed.",
+      "update": false,
+      "sources": [
+        { "name": "ABC News", "url": "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648" },
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/scdcf0rx1" }
       ]
     }
   ],
   "quick_hits": [
-    "Canada and 7 other countries asked the Palestinian Authority to hold delayed elections early next year; Jewish group CIJA called it a first step (Canadian Press).",
-    "World stocks and US futures rose this morning after Wall Street's strong week; US jobs numbers come later this week (AP).",
-    "Spain had its highest voter turnout since 1982, about 79.5% (Reuters)."
+    "Stocks are up at midday: the S&P 500 is near 7,339 and Toronto's TSX is near 34,846; oil is about US$84 a barrel (Canadian Press).",
+    "Israel: Eisenkot's team is still in talks with Bennett's party, the Democrats and United Torah Judaism; no deal signed yet (Ynetnews)."
   ],
-  "big_picture": "Two countries are changing leaders: Spain's right is taking over, and Israel may soon have a government without Netanyahu."
+  "big_picture": "Big moves around Israel and Iran, while one AI company chose to hit the brakes for safety."
 }
