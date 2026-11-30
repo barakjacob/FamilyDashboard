@@ -1,75 +1,60 @@
 {
-  "edition": "Evening",
-  "generated": "2026-11-29T23:45:00Z",
-  "title": "Evening Brief — Sun 29 Nov",
+  "edition": "Morning",
+  "generated": "2026-11-30T13:40:00Z",
+  "title": "Morning Brief — Mon 30 Nov",
   "stories": [
     {
-      "board": "Spain's right wins; Sanchez admits defeat",
-      "headline": "Spain's conservatives win the election and may govern with the far right",
-      "what": "With most votes counted, the People's Party has about 134 seats and far-right Vox about 53. Together that is more than the 176 needed to run the 350-seat parliament. Prime Minister Sanchez called the winner, Alberto Nunez Feijoo, to admit defeat.",
-      "why": "It ends Sanchez's eight years in power, and a far-right party could join Spain's government for the first time since the Franco dictatorship (one-man rule).",
-      "sides": "Right-leaning outlets call it a historic win and a vote for change; left-leaning outlets focus on the far right gaining power. The facts are not in dispute.",
+      "board": "Sanchez quits as Spain's Socialist party leader",
+      "headline": "After losing the election, Pedro Sanchez steps down as head of his party",
+      "what": "Sanchez quit as leader of Spain's Socialist party Monday morning. He stays as acting prime minister until the new parliament meets on December 23 and picks a new leader.",
+      "why": "The conservative People's Party (PP) is set to take over, likely needing help from the far-right party Vox.",
+      "sides": "Right-leaning outlets stress a clear vote for change; left-leaning outlets focus on Vox's rise. PP leader Feijoo has not said if he will make a deal with Vox.",
       "update": true,
       "sources": [
-        {
-          "name": "CNN",
-          "url": "https://www.cnn.com/2026/11/29/europe/spain-election-results-sanchez-intl"
-        },
-        {
-          "name": "Fox News",
-          "url": "https://www.foxnews.com/world/spanish-pm-pedro-sanchez-concedes-defeat-conservatives-secure-majority-parliamentary-election"
-        },
-        {
-          "name": "France 24",
-          "url": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez"
-        }
+        { "name": "Euronews", "url": "https://www.euronews.com/2026/11/30/spains-pedro-sanchez-quits-as-socialist-leader-after-brusing-election-loss-party-says" },
+        { "name": "RTE (Reuters)", "url": "https://www.rte.ie/news/world/2026/1130/1601086-spain-election/" }
       ]
     },
     {
-      "board": "Eisenkot rushes to build Israel's government",
-      "headline": "After talks with Netanyahu fail, Eisenkot races to sign coalition deals",
-      "what": "Tonight Eisenkot's party is meeting the Democrats, Bennett's party and the religious party United Torah Judaism to make deals. Bennett is the only big partner still without a signed deal, and bills to undo the judicial reform (changes to the courts) may get a first vote Monday.",
-      "why": "If the deals are signed, Israel could have a new government without Netanyahu within days.",
-      "sides": "Likud says Netanyahu offered to let Eisenkot take office right away; Eisenkot wanted three years in a row as leader, and Netanyahu would not drop far-right Ben-Gvir from his side.",
+      "board": "Eisenkot may announce Israel's new government soon",
+      "headline": "Eisenkot could say within two days he has enough partners to govern",
+      "what": "Senior officials say Eisenkot may announce soon that he has a majority (more than half of the 120 seats), and he wants the new government sworn in on Monday, December 7. Talks with Bennett and the religious party United Torah Judaism are still going.",
+      "why": "It would be Israel's first government without Netanyahu in years.",
+      "sides": "Netanyahu's Likud says Eisenkot rejected a fair deal to share power; Eisenkot's side says Netanyahu would not drop the far right. Deals are not all signed yet.",
       "update": true,
       "sources": [
-        {
-          "name": "Ynetnews",
-          "url": "https://www.ynetnews.com/article/bj6jsrtkqx"
-        },
-        {
-          "name": "Ynetnews",
-          "url": "https://www.ynetnews.com/article/s1dzydpymg"
-        }
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/bjoha11qjme" },
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/bj6jsrtkqx" }
       ]
     },
     {
-      "board": "Toronto police shut down banned group's event",
-      "headline": "Toronto police stop an event they say was run by a newly banned terror group",
-      "what": "Anti-terror police, with help from the RCMP and Ontario police, shut down an event near Bay and Elm Streets downtown. Police say it was run by Masar Badil, which Canada added to its terrorist list last week, and they arrested people who were there.",
-      "why": "It is the first big test of Canada's new ban, and it matters a lot to Toronto's Jewish community.",
-      "sides": "Jewish groups like CIJA backed the ban on the group. Police say people were arrested but no one has been charged yet; charges may come if there is evidence.",
+      "board": "More Ontario workers need food banks",
+      "headline": "Food bank visits by people with jobs jump 129% in Ontario",
+      "what": "A new Feed Ontario report says over 969,000 Ontarians used food banks more than 9 million times this year, the 10th rise in a row. About 1 in 4 visitors has a job.",
+      "why": "It shows that even working families in Ontario are struggling to pay for food and rent.",
+      "sides": "No major disagreement.",
       "update": false,
       "sources": [
-        {
-          "name": "Canadian Press (Penticton Herald)",
-          "url": "https://www.pentictonherald.ca/news/national_news/article_a6634dcf-4709-57f2-af3e-760b0463e358.html"
-        },
-        {
-          "name": "CBC News",
-          "url": "https://www.cbc.ca/news/canada/toronto/toronto-police-terrorism-masar-badil-9.7441226"
-        },
-        {
-          "name": "CIJA",
-          "url": "https://cija.ca/masar_badil_terrorist_designation"
-        }
+        { "name": "Global News (Canadian Press)", "url": "https://globalnews.ca/news/12171178/ontario-food-banks-employed-use/" }
+      ]
+    },
+    {
+      "board": "Congo stops selling cobalt, a battery metal",
+      "headline": "The world's top cobalt maker halts all exports",
+      "what": "Starting today, Congo (DR Congo) stopped selling cobalt to other countries, with no end date. It makes about three-quarters of the world's cobalt, a metal used in phone and electric car batteries.",
+      "why": "Battery prices could go up if cobalt gets harder to buy.",
+      "sides": "No major disagreement. Congo says it wants to push up low prices; buyers worry about supply.",
+      "update": false,
+      "sources": [
+        { "name": "Stock Analysis", "url": "https://stockanalysis.com/news/congo-cobalt-export-ban-takes-effect" },
+        { "name": "Canada News Media", "url": "https://canadanewsmedia.ca/congo-halts-all-cobalt-exports-to-lift-falling-prices" }
       ]
     }
   ],
   "quick_hits": [
-    "World Aquatics took two 2027 swimming and diving events away from Montreal and Markham because Canada will not let Russian athletes compete under their flag; Ottawa says it will not change its mind (Canadian Press).",
-    "Big week for money news: US jobs numbers and a possible US interest rate move are coming, after US stocks fell in November (CNBC).",
-    "Ukraine reports more deadly Russian strikes, including in Zaporizhzhia."
+    "Canada and 7 other countries asked the Palestinian Authority to hold delayed elections early next year; Jewish group CIJA called it a first step (Canadian Press).",
+    "World stocks and US futures rose this morning after Wall Street's strong week; US jobs numbers come later this week (AP).",
+    "Spain had its highest voter turnout since 1982, about 79.5% (Reuters)."
   ],
-  "big_picture": "A day of big political turns: Spain picked a new direction, and Israel may get a new government within days."
+  "big_picture": "Two countries are changing leaders: Spain's right is taking over, and Israel may soon have a government without Netanyahu."
 }
