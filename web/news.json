@@ -1,49 +1,49 @@
 {
-  "edition": "Evening",
-  "generated": "2026-11-30T23:35:00Z",
-  "title": "Evening Brief — Mon 30 Nov",
+  "edition": "Morning",
+  "generated": "2026-12-01T13:26:11Z",
+  "title": "Morning Brief — Tue 1 Dec",
   "stories": [
     {
-      "board": "Report: Netanyahu wanted quick Iran strike",
-      "headline": "Report says Netanyahu asked Eisenkot to back a fast strike on Iran",
-      "what": "Ynet reports Prime Minister Netanyahu asked rival Gadi Eisenkot on Sunday to support an attack on Iran right away. Eisenkot said the intelligence (secret information) did not show it was urgent.",
-      "why": "A new attack on Iran could start more fighting in the region, and Israel's government talks are also stuck.",
-      "sides": "Netanyahu's office says the report is completely false. Trump told Axios Israel should wait for a new government. Eisenkot also said unity-government talks with Netanyahu hit a dead end.",
+      "board": "Hackers using AI broke into Canada's government",
+      "headline": "Canada says hackers using AI tools got into government computer networks",
+      "what": "Canada's government found strangers inside its computer networks for several weeks, maybe helped by AI. It shut down a website used for trade and export permits (official OK to sell goods abroad).",
+      "why": "Government computers hold private information, and some online services may go offline for a while.",
+      "sides": "No major disagreement. Foreign Affairs Minister Anita Anand says the problem is contained (under control), and people affected will be contacted.",
       "update": false,
       "sources": [
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/bjorn09y7g" },
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/r1qjibo17l" }
+        { "name": "Canadian Press (Medicine Hat News)", "url": "https://medicinehatnews.com/news/national-news/2026/12/01/in-the-news-today-federal-cyberattack-alberta-soldiers-recovery-anthem-redemption/" },
+        { "name": "AFP (Yahoo News)", "url": "https://www.yahoo.com/news/world/articles/canada-says-targeted-ai-enabled-071321681.html" }
       ]
     },
     {
-      "board": "Spain's Sanchez quits as party leader",
-      "headline": "Spain's prime minister steps down as Socialist leader after election loss",
-      "what": "Right-wing parties, the Popular Party and Vox, won 184 of 350 seats in Spain's election. Pedro Sanchez quit as leader of his Socialist party and will only stay on as caretaker (temporary) prime minister.",
-      "why": "Spain will likely get a government that includes a far-right party for the first time since 1975.",
-      "sides": "The right calls it a clear win for change; the left warns about the far right joining government. The results themselves are not disputed.",
+      "board": "Extremists set fire to West Bank churches",
+      "headline": "Jewish extremists burn two churches in the West Bank",
+      "what": "Early Tuesday, attackers set fire to a Catholic church in Taybeh and a monastery church in Aboud, near Ramallah. Both were badly damaged, and another monastery was sprayed with hateful graffiti.",
+      "why": "It hurts Christians in the area right before Christmas and adds to worries about lawless settler violence.",
+      "sides": "No major disagreement: Israel's president, defense minister, opposition and even settler leaders condemned it. US Ambassador Huckabee called the attackers \"Israeli terrorists.\"",
       "update": false,
       "sources": [
-        { "name": "PBS NewsHour (AP)", "url": "https://www.pbs.org/newshour/world/after-election-loss-spanish-prime-minister-pedro-sanchez-resigns-as-leader-of-the-socialist-party" },
-        { "name": "IBTimes", "url": "https://www.ibtimes.com/pedro-sanchez-resigns-spain-election-right-wing-majority-3810303" }
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/hyigp1121xe" },
+        { "name": "Times of Israel", "url": "https://www.timesofisrael.com/3-west-bank-churches-attacked-by-settlers-overnight-huckabee-decries-israeli-terrorists/" }
       ]
     },
     {
-      "board": "Stocks: worst November since 2008",
-      "headline": "Stocks rose today but ended their worst November since 2008",
-      "what": "The S&P 500 rose 0.65% and the Nasdaq 1.45% today, led by AI stocks, but both had their worst November in 18 years. Toronto's TSX rose 0.32% to about 34,951.",
-      "why": "Many people's savings and retirement money are in these stocks.",
-      "sides": "No major disagreement. Traders are watching the US jobs report on Friday and a possible interest-rate rise.",
-      "update": true,
+      "board": "North Korea's Kim visits China's Xi",
+      "headline": "Kim Jong Un makes his first state visit to China",
+      "what": "North Korea's leader Kim Jong Un arrived in Beijing and held talks with China's leader Xi Jinping. It is his first official state visit (formal top-level trip) to China.",
+      "why": "China is North Korea's biggest friend, so closer ties can change talks about North Korea's nuclear weapons.",
+      "sides": "No major disagreement on the facts. Watchers are waiting to see what the two leaders agree on.",
+      "update": false,
       "sources": [
-        { "name": "The Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/" },
-        { "name": "Alain Guillot", "url": "https://www.alainguillot.com/stock-market-recap-u-s-and-canada-november-30-2026/" }
+        { "name": "France 24", "url": "https://www.france24.com/en/asia-pacific/20261201-north-korea-s-kim-jong-un-arrives-in-china-for-first-state-visit-with-xi-jinping" },
+        { "name": "AP (Yahoo News)", "url": "https://www.yahoo.com/news/world/articles/kim-jong-un-arrives-beijing-083343891.html" }
       ]
     }
   ],
   "quick_hits": [
-    "Iran's money, the rial, hit a record low of 3 million per US dollar (Ynetnews).",
-    "Canada: six federal byelections (special votes to fill empty seats) are on Dec. 7; advance voting ended today (CTV).",
-    "France: former president Nicolas Sarkozy lost his bid to cancel a five-year prison sentence (AP)."
+    "Iran's military says a third oil tanker hit a sea mine (hidden bomb in the water) near the Strait of Hormuz (CNBC).",
+    "US stock futures (early bets on prices) are up about 0.7% after the worst November since 2008; Nvidia's boss talks to Congress today (Yahoo Finance).",
+    "A powerful storm is heading for Southern California (AP)."
   ],
-  "big_picture": "Politics is shaking things up: Israel's government talks are stuck, and Spain is turning to the right."
+  "big_picture": "Computer attacks are getting smarter with AI, while tension stays high around Israel and Iran."
 }
