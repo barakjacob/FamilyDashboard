@@ -1,49 +1,38 @@
 {
-  "edition": "Morning",
-  "generated": "2026-12-01T13:26:11Z",
-  "title": "Morning Brief — Tue 1 Dec",
+  "edition": "Midday",
+  "generated": "2026-12-01T17:35:00Z",
+  "title": "Midday Brief — Tue 1 Dec",
   "stories": [
     {
-      "board": "Hackers using AI broke into Canada's government",
-      "headline": "Canada says hackers using AI tools got into government computer networks",
-      "what": "Canada's government found strangers inside its computer networks for several weeks, maybe helped by AI. It shut down a website used for trade and export permits (official OK to sell goods abroad).",
-      "why": "Government computers hold private information, and some online services may go offline for a while.",
-      "sides": "No major disagreement. Foreign Affairs Minister Anita Anand says the problem is contained (under control), and people affected will be contacted.",
+      "board": "Eisenkot strikes deal to replace Netanyahu",
+      "headline": "Eisenkot makes coalition deals with Bennett and Lapid, moving closer to leading Israel",
+      "what": "Gadi Eisenkot signed deals with Naftali Bennett and Yair Lapid to build a coalition (team of parties that runs the government). His group still has fewer than 61 of 120 seats, so it needs help from Arab parties voting from outside.",
+      "why": "If it works, Benjamin Netanyahu would no longer be prime minister; Eisenkot wants a vote this week, before a December 6 deadline.",
+      "sides": "Eisenkot says Likud refused an inquiry into October 7 and a new army draft law; Netanyahu's Likud called a Knesset rally for a unity government and is pressuring lawmakers who dislike relying on Arab votes.",
       "update": false,
       "sources": [
-        { "name": "Canadian Press (Medicine Hat News)", "url": "https://medicinehatnews.com/news/national-news/2026/12/01/in-the-news-today-federal-cyberattack-alberta-soldiers-recovery-anthem-redemption/" },
-        { "name": "AFP (Yahoo News)", "url": "https://www.yahoo.com/news/world/articles/canada-says-targeted-ai-enabled-071321681.html" }
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/by6tqshkxg" },
+        { "name": "Jewish Telegraphic Agency", "url": "https://www.jta.org/2026/12/01/israel/eisenkot-and-bennett-reach-coalition-agreement-paving-way-for-minority-government" },
+        { "name": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-01/israel-s-eisenkot-gets-opposition-deal-in-step-nearer-government" }
       ]
     },
     {
-      "board": "Extremists set fire to West Bank churches",
-      "headline": "Jewish extremists burn two churches in the West Bank",
-      "what": "Early Tuesday, attackers set fire to a Catholic church in Taybeh and a monastery church in Aboud, near Ramallah. Both were badly damaged, and another monastery was sprayed with hateful graffiti.",
-      "why": "It hurts Christians in the area right before Christmas and adds to worries about lawless settler violence.",
-      "sides": "No major disagreement: Israel's president, defense minister, opposition and even settler leaders condemned it. US Ambassador Huckabee called the attackers \"Israeli terrorists.\"",
+      "board": "Nvidia boss questioned by Congress about China",
+      "headline": "Nvidia CEO Jensen Huang tells Congress he did not share secrets with a suspected spy",
+      "what": "Jensen Huang, boss of the giant AI chip company Nvidia, spoke to US lawmakers behind closed doors. He said he did not believe a woman he knew from a Chinese-linked chip buyer, Megaspeed, was a spy, and that he did not share sensitive (secret) information.",
+      "why": "Nvidia makes the chips that power AI, and the US worries about them reaching China.",
+      "sides": "Some Democrats call the closed-door meeting a cover-up and want it public; Huang says he did not hurt national security.",
       "update": false,
       "sources": [
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/hyigp1121xe" },
-        { "name": "Times of Israel", "url": "https://www.timesofisrael.com/3-west-bank-churches-attacked-by-settlers-overnight-huckabee-decries-israeli-terrorists/" }
-      ]
-    },
-    {
-      "board": "North Korea's Kim visits China's Xi",
-      "headline": "Kim Jong Un makes his first state visit to China",
-      "what": "North Korea's leader Kim Jong Un arrived in Beijing and held talks with China's leader Xi Jinping. It is his first official state visit (formal top-level trip) to China.",
-      "why": "China is North Korea's biggest friend, so closer ties can change talks about North Korea's nuclear weapons.",
-      "sides": "No major disagreement on the facts. Watchers are waiting to see what the two leaders agree on.",
-      "update": false,
-      "sources": [
-        { "name": "France 24", "url": "https://www.france24.com/en/asia-pacific/20261201-north-korea-s-kim-jong-un-arrives-in-china-for-first-state-visit-with-xi-jinping" },
-        { "name": "AP (Yahoo News)", "url": "https://www.yahoo.com/news/world/articles/kim-jong-un-arrives-beijing-083343891.html" }
+        { "name": "NBC News", "url": "https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061" },
+        { "name": "CNBC", "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html" },
+        { "name": "MS NOW", "url": "https://ms.now/news/democrats-complain-jensen-huang-closed-door-briefing-mess" }
       ]
     }
   ],
   "quick_hits": [
-    "Iran's military says a third oil tanker hit a sea mine (hidden bomb in the water) near the Strait of Hormuz (CNBC).",
-    "US stock futures (early bets on prices) are up about 0.7% after the worst November since 2008; Nvidia's boss talks to Congress today (Yahoo Finance).",
-    "A powerful storm is heading for Southern California (AP)."
+    "Update: China's Xi told North Korea's Kim he has China's steadfast (strong, lasting) support during their talks in Beijing (CNBC).",
+    "US stocks are edging higher at midday, led by Nvidia and other AI chip companies, after the worst November since 2008 (Motley Fool)."
   ],
-  "big_picture": "Computer attacks are getting smarter with AI, while tension stays high around Israel and Iran."
+  "big_picture": "Israel may soon get a new leader, and AI chips are now a big safety question between the US and China."
 }
