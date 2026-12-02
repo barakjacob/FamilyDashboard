@@ -1,51 +1,50 @@
 {
-  "edition": "Morning",
-  "generated": "2026-12-02T13:50:00Z",
-  "title": "Morning Brief — Wed 2 Dec",
+  "edition": "Midday",
+  "generated": "2026-12-02T17:45:00Z",
+  "title": "Midday Brief — Wed 2 Dec",
   "stories": [
     {
-      "board": "Famous investor Warren Buffett dies at 96",
-      "headline": "Warren Buffett, one of the most famous investors ever, has died at 96",
-      "what": "His company, Berkshire Hathaway, said Tuesday evening that he died peacefully. He built it into a giant company and gave much of his money to charity.",
-      "why": "Millions of people learned how to save and invest from his simple advice.",
-      "sides": "No major disagreement; leaders from business and politics are praising him. Greg Abel already runs the company.",
-      "update": false,
-      "sources": [
-        { "name": "ABC News", "url": "https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758" },
-        { "name": "Berkshire Hathaway (Business Wire)", "url": "https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus" },
-        { "name": "CBC News", "url": "https://www.cbc.ca/news/world/warren-buffet-dead-9.7444093" }
-      ]
-    },
-    {
-      "board": "Poland asks NATO to shoot down Russian missiles",
-      "headline": "Poland asks NATO allies to shoot down Russian missiles and drones, but there is no agreement yet",
-      "what": "After Russian missiles landed in Poland last month, Poland asked NATO (a team of countries that promise to protect each other) to shoot down threats, even over Ukraine. NATO's boss says there is no agreement to do that.",
-      "why": "If NATO starts shooting at Russian weapons, the war in Ukraine could get bigger.",
-      "sides": "Poland wants stronger action; US Secretary of State Marco Rubio warns against widening the war; Russia calls Poland's claims groundless.",
-      "update": false,
-      "sources": [
-        { "name": "AP via CTV News", "url": "https://www.ctvnews.ca/world/russia-ukraine-war/article/rubio-warns-against-widening-the-ukraine-war-as-poland-seeks-missile-shootdowns-at-nato/" },
-        { "name": "CBS News", "url": "https://www.cbsnews.com/news/ukraine-war-russia-intentional-provocation-poland-missiles-nato/" }
-      ]
-    },
-    {
-      "board": "Israel adds force against violent Jewish extremists",
-      "headline": "Masked Jewish extremists shot at Israeli hikers by mistake, and Israel's army builds a new unit to stop this violence",
-      "what": "After church burnings in the West Bank, masked Jewish extremists fired at a car of Jewish hikers they thought were Arabs. The army is creating a 50-person team and sending more police.",
-      "why": "This violence hurts innocent people and is straining Israel's ties with the US and Europe.",
-      "sides": "No major disagreement; US ambassador Mike Huckabee and Netanyahu both called the church attacks terrorism, and Rubio warned against more West Bank instability.",
+      "board": "Hackers stole 125,000 Canadian export files",
+      "headline": "Canada now says hackers stole at least 125,000 files from a government export system",
+      "what": "Minister Anita Anand said hackers took files from the system companies use to get permits to sell military and other goods abroad. About 4,600 people or companies are affected.",
+      "why": "Some files hold military and business secrets, and nobody has said who did it.",
+      "sides": "No major disagreement on the facts; critics and a former cyber-security official ask why the system was not better protected.",
       "update": true,
       "sources": [
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/hymbihhyxg" },
-        { "name": "Fox News", "url": "https://www.foxnews.com/world/west-bank-church-attacks-before-christmas-draw-us-envoys-scathing-rebuke-israel-vows-arrests-terrorists" },
-        { "name": "JTA", "url": "https://www.jta.org/2026/12/01/israel/israeli-settlers-set-fire-to-two-churches-near-ramallah-in-the-west-bank" }
+        { "name": "National Post via Yahoo News Canada", "url": "https://ca.news.yahoo.com/hackers-stole-least-125-000-181023013.html" },
+        { "name": "AP via WPRI", "url": "https://www.wpri.com/news/us-and-world/ap-carney-says-data-compromised-in-canadian-cyberattack-warns-of-growing-ai-national-security-threat/" },
+        { "name": "iPhone in Canada", "url": "https://www.iphoneincanada.ca/2026/12/02/feds-finally-put-a-number-on-military-export-hack-125000-files-stolen/" }
+      ]
+    },
+    {
+      "board": "US Congress passes big energy permit law",
+      "headline": "US Congress sends a big law to speed up energy projects to President Trump",
+      "what": "The House voted 249 to 176 to pass a law that sets deadlines for approving power plants and power lines (permits) and limits lawsuits against them. The Senate already passed it.",
+      "why": "Supporters say it can lower electricity bills and add jobs as AI data centers need more power.",
+      "sides": "Republicans and some Democrats call it a big win; most House Democrats and environmental groups say it rushes projects and skips nature and tribal concerns.",
+      "update": false,
+      "sources": [
+        { "name": "Deseret News", "url": "https://www.deseret.com/politics/2026/12/01/house-passes-major-permitting-reform-bill/" },
+        { "name": "Daily Wire", "url": "https://www.dailywire.com/news/gop-passes-major-affordability-win-in-final-days-of-lame-duck-congress" },
+        { "name": "World Oil", "url": "https://www.worldoil.com/news/2026/12/1/congress-passes-baaja-permitting-reform-sending-landmark-bill-to-trump/" }
+      ]
+    },
+    {
+      "board": "Huge storm floods parts of Israel",
+      "headline": "A huge winter storm brings flooding and red alerts to Israel",
+      "what": "Heavy rain flooded streets in Jerusalem, and some coastal areas got over 50 mm in hours. Up to 200 mm could fall in two days.",
+      "why": "Floods can close roads and hurt people, so beaches are closed to swimmers and cities are on high alert.",
+      "sides": "No major disagreement.",
+      "update": false,
+      "sources": [
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/environment/article/h1600pdtyxl" },
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/environment/article/bjtv7116ymx" }
       ]
     }
   ],
   "quick_hits": [
-    "Israel: Gadi Eisenkot's new government is still waiting for two top ultra-Orthodox rabbis to decide if their party will vote for it (Ynetnews).",
-    "Oil kept climbing this morning, with Brent above 96 US dollars a barrel, after Iran said three tankers hit mines near the Strait of Hormuz (TipRanks).",
-    "Canada: Quebec's new Parti Quebecois government opens its first session today, and the Bank of Canada decides on interest rates Dec. 9 (NetNewsLedger)."
+    "Gaza: Israel approved a first small group of foreign soldiers (a stabilization force) to help take weapons away from Hamas; officials say it starts building up in 4 to 6 weeks (Ynetnews).",
+    "Canada: Ottawa's big law to speed up major projects, Bill C-39, is close to its final vote in the House of Commons, while Indigenous, labour and environmental groups object (NetNewsLedger)."
   ],
-  "big_picture": "A giant of money is gone, while leaders in Europe and Israel try to stop violence from spreading."
+  "big_picture": "Governments are racing to build faster and guard their computers better, while nature reminds everyone who is boss."
 }
