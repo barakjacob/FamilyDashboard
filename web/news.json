@@ -1,63 +1,51 @@
 {
-  "edition": "Evening",
-  "generated": "2026-12-01T23:35:00Z",
-  "title": "Evening Brief — Tue 1 Dec",
+  "edition": "Morning",
+  "generated": "2026-12-02T13:50:00Z",
+  "title": "Morning Brief — Wed 2 Dec",
   "stories": [
     {
-      "board": "Eisenkot waits on rabbis before government vote",
-      "headline": "Israel's new government plan is on hold while religious leaders decide",
-      "what": "Gadi Eisenkot's group met Tuesday evening and agreed to wait for two top rabbis to say if the ultra-Orthodox (very strictly religious) party UTJ will vote for his government. Ynet says the most likely result is a close 56 to 53 win.",
-      "why": "This vote decides if Benjamin Netanyahu stays prime minister or is replaced.",
-      "sides": "Eisenkot's side says it can win even without UTJ; Netanyahu met UTJ's leader tonight and is pushing lawmakers to switch sides, as thousands rallied outside the Knesset (parliament).",
-      "update": true,
-      "sources": [
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/sjmjts2k7g" },
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/skpgg5h1xe" }
-      ]
-    },
-    {
-      "board": "Schumer stays top Democrat in Senate",
-      "headline": "Senate Democrats keep Chuck Schumer as majority leader, beating a challenge from Chris Van Hollen",
-      "what": "Democrats, who will run the US Senate, voted to keep Chuck Schumer as their leader. Senator Chris Van Hollen had tried to replace him.",
-      "why": "The majority leader decides which laws the Senate votes on.",
-      "sides": "Progressives (the party's more left-wing members) wanted new, younger leadership; Schumer's supporters wanted experience. This fight is inside the Democratic Party.",
+      "board": "Famous investor Warren Buffett dies at 96",
+      "headline": "Warren Buffett, one of the most famous investors ever, has died at 96",
+      "what": "His company, Berkshire Hathaway, said Tuesday evening that he died peacefully. He built it into a giant company and gave much of his money to charity.",
+      "why": "Millions of people learned how to save and invest from his simple advice.",
+      "sides": "No major disagreement; leaders from business and politics are praising him. Greg Abel already runs the company.",
       "update": false,
       "sources": [
-        { "name": "NPR", "url": "https://www.npr.org/2026/12/01/nx-s1-6058069/democrats-majority-leader-vote-chuck-schumer-chris-van-hollen" },
-        { "name": "CBS News", "url": "https://www.cbsnews.com/news/chuck-schumer-senate-majority-leader-democrats-chris-van-hollen/" },
-        { "name": "ABC News", "url": "https://abcnews.com/Politics/senate-majority-leader-election-schumer-van-hollen-test/story?id=138536604" }
+        { "name": "ABC News", "url": "https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758" },
+        { "name": "Berkshire Hathaway (Business Wire)", "url": "https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus" },
+        { "name": "CBC News", "url": "https://www.cbc.ca/news/world/warren-buffet-dead-9.7444093" }
       ]
     },
     {
-      "board": "Oil jumps 5% after tanker attacks",
-      "headline": "Oil prices jump nearly 5% after attacks on tankers near the Strait of Hormuz",
-      "what": "Oil prices rose almost 5% after more oil ships were hit near the Strait of Hormuz (a narrow sea path where lots of the world's oil passes). US stocks also rose, led by AI chip companies.",
-      "why": "Higher oil prices can mean higher prices for gas and heating.",
-      "sides": "No major disagreement.",
+      "board": "Poland asks NATO to shoot down Russian missiles",
+      "headline": "Poland asks NATO allies to shoot down Russian missiles and drones, but there is no agreement yet",
+      "what": "After Russian missiles landed in Poland last month, Poland asked NATO (a team of countries that promise to protect each other) to shoot down threats, even over Ukraine. NATO's boss says there is no agreement to do that.",
+      "why": "If NATO starts shooting at Russian weapons, the war in Ukraine could get bigger.",
+      "sides": "Poland wants stronger action; US Secretary of State Marco Rubio warns against widening the war; Russia calls Poland's claims groundless.",
       "update": false,
       "sources": [
-        { "name": "Reuters via Yahoo Finance", "url": "https://finance.yahoo.com/energy/articles/oil-edges-higher-mideast-disruptions-014454448.html" },
-        { "name": "BNN Bloomberg", "url": "https://www.bnnbloomberg.ca/markets/oil/2026/12/01/oil-rises-1-as-mideast-disruptions-counter-supply-glut-concern/" },
-        { "name": "Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/" }
+        { "name": "AP via CTV News", "url": "https://www.ctvnews.ca/world/russia-ukraine-war/article/rubio-warns-against-widening-the-ukraine-war-as-poland-seeks-missile-shootdowns-at-nato/" },
+        { "name": "CBS News", "url": "https://www.cbsnews.com/news/ukraine-war-russia-intentional-provocation-poland-missiles-nato/" }
       ]
     },
     {
-      "board": "Carney: some government data was stolen",
-      "headline": "Prime Minister Carney says some data was compromised in the AI-powered cyberattack on Canada",
-      "what": "Mark Carney said hackers using AI got some data from Canada's government computer networks. He did not say how much.",
-      "why": "Government computers hold private information about Canadians.",
-      "sides": "No major disagreement; Carney warns AI attacks will keep growing and Canada must react faster.",
+      "board": "Israel adds force against violent Jewish extremists",
+      "headline": "Masked Jewish extremists shot at Israeli hikers by mistake, and Israel's army builds a new unit to stop this violence",
+      "what": "After church burnings in the West Bank, masked Jewish extremists fired at a car of Jewish hikers they thought were Arabs. The army is creating a 50-person team and sending more police.",
+      "why": "This violence hurts innocent people and is straining Israel's ties with the US and Europe.",
+      "sides": "No major disagreement; US ambassador Mike Huckabee and Netanyahu both called the church attacks terrorism, and Rubio warned against more West Bank instability.",
       "update": true,
       "sources": [
-        { "name": "CTV News", "url": "https://www.ctvnews.ca/politics/article/canada-targeted-in-cyberattack-pm-carney-says-some-data-compromised/" },
-        { "name": "Washington Times", "url": "https://www.washingtontimes.com/news/2026/dec/1/carney-says-data-compromised-canada-cyberattack-warns-growing-ai/" }
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/hymbihhyxg" },
+        { "name": "Fox News", "url": "https://www.foxnews.com/world/west-bank-church-attacks-before-christmas-draw-us-envoys-scathing-rebuke-israel-vows-arrests-terrorists" },
+        { "name": "JTA", "url": "https://www.jta.org/2026/12/01/israel/israeli-settlers-set-fire-to-two-churches-near-ramallah-in-the-west-bank" }
       ]
     }
   ],
   "quick_hits": [
-    "Scientists say climate change made this year's possibly record El Nino (a warm-ocean pattern that changes weather worldwide) about six times more likely (University of Melbourne).",
-    "Congress passed a permitting bill (rules to make building projects get approved faster) (CBS News).",
-    "The US 10-year bond yield (interest rate on government loans) closed above 5%, which can make mortgages cost more (MLQ)."
+    "Israel: Gadi Eisenkot's new government is still waiting for two top ultra-Orthodox rabbis to decide if their party will vote for it (Ynetnews).",
+    "Oil kept climbing this morning, with Brent above 96 US dollars a barrel, after Iran said three tankers hit mines near the Strait of Hormuz (TipRanks).",
+    "Canada: Quebec's new Parti Quebecois government opens its first session today, and the Bank of Canada decides on interest rates Dec. 9 (NetNewsLedger)."
   ],
-  "big_picture": "Israel's leadership hangs on a few votes, while hackers and oil shocks show how fast trouble can spread."
+  "big_picture": "A giant of money is gone, while leaders in Europe and Israel try to stop violence from spreading."
 }
