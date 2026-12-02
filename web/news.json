@@ -1,50 +1,60 @@
 {
-  "edition": "Midday",
-  "generated": "2026-12-02T17:45:00Z",
-  "title": "Midday Brief — Wed 2 Dec",
+  "edition": "Evening",
+  "generated": "2026-12-02T23:40:00Z",
+  "title": "Evening Brief — Wed 2 Dec",
   "stories": [
     {
-      "board": "Hackers stole 125,000 Canadian export files",
-      "headline": "Canada now says hackers stole at least 125,000 files from a government export system",
-      "what": "Minister Anita Anand said hackers took files from the system companies use to get permits to sell military and other goods abroad. About 4,600 people or companies are affected.",
-      "why": "Some files hold military and business secrets, and nobody has said who did it.",
-      "sides": "No major disagreement on the facts; critics and a former cyber-security official ask why the system was not better protected.",
-      "update": true,
-      "sources": [
-        { "name": "National Post via Yahoo News Canada", "url": "https://ca.news.yahoo.com/hackers-stole-least-125-000-181023013.html" },
-        { "name": "AP via WPRI", "url": "https://www.wpri.com/news/us-and-world/ap-carney-says-data-compromised-in-canadian-cyberattack-warns-of-growing-ai-national-security-threat/" },
-        { "name": "iPhone in Canada", "url": "https://www.iphoneincanada.ca/2026/12/02/feds-finally-put-a-number-on-military-export-hack-125000-files-stolen/" }
-      ]
-    },
-    {
-      "board": "US Congress passes big energy permit law",
-      "headline": "US Congress sends a big law to speed up energy projects to President Trump",
-      "what": "The House voted 249 to 176 to pass a law that sets deadlines for approving power plants and power lines (permits) and limits lawsuits against them. The Senate already passed it.",
-      "why": "Supporters say it can lower electricity bills and add jobs as AI data centers need more power.",
-      "sides": "Republicans and some Democrats call it a big win; most House Democrats and environmental groups say it rushes projects and skips nature and tribal concerns.",
+      "board": "Pentagon plan says Canada neglects Arctic defence",
+      "headline": "A draft US military plan says Canada has not done enough to defend the Arctic",
+      "what": "A draft Pentagon plan for the far north (Arctic) says Canada let its military slip for decades and fell short on NORAD (the shared US-Canada air defence system). Defence Minister David McGuinty said Canada does not report to the United States.",
+      "why": "The US wants Canada to spend much more on its military, and Canadian papers say the north alone needs about 40 billion dollars of new bases and gear.",
+      "sides": "US officials say Canada is not pulling its weight; Ottawa says it is already spending more and makes its own choices. The plan is still a draft and could change.",
       "update": false,
       "sources": [
-        { "name": "Deseret News", "url": "https://www.deseret.com/politics/2026/12/01/house-passes-major-permitting-reform-bill/" },
-        { "name": "Daily Wire", "url": "https://www.dailywire.com/news/gop-passes-major-affordability-win-in-final-days-of-lame-duck-congress" },
-        { "name": "World Oil", "url": "https://www.worldoil.com/news/2026/12/1/congress-passes-baaja-permitting-reform-sending-landmark-bill-to-trump/" }
+        { "name": "Newsweek via Yahoo News", "url": "https://www.yahoo.com/news/politics/articles/pentagon-accuses-canada-military-neglect-151213875.html" },
+        { "name": "The Week", "url": "https://theweek.com/defence/canada-pentagon-odds-military-reliance" }
       ]
     },
     {
-      "board": "Huge storm floods parts of Israel",
-      "headline": "A huge winter storm brings flooding and red alerts to Israel",
-      "what": "Heavy rain flooded streets in Jerusalem, and some coastal areas got over 50 mm in hours. Up to 200 mm could fall in two days.",
-      "why": "Floods can close roads and hurt people, so beaches are closed to swimmers and cities are on high alert.",
+      "board": "Huge storm floods Southern California",
+      "headline": "A massive storm brings floods and mudslides to Southern California",
+      "what": "Nearly 10 inches (25 cm) of rain fell in 24 hours in parts of Ventura County. One person is missing and presumed dead after mud hit a home, and crews rescued dozens of people and pets.",
+      "why": "Areas that burned in the January 2025 wildfires, like Pacific Palisades and Altadena, can slide easily, so people there were told to leave.",
       "sides": "No major disagreement.",
       "update": false,
       "sources": [
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/environment/article/h1600pdtyxl" },
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/environment/article/bjtv7116ymx" }
+        { "name": "AP via ABC News", "url": "https://abcnews.com/US/wireStory/massive-southern-california-storm-unleashes-mudslides-widespread-flooding-138564144" },
+        { "name": "CBC News", "url": "https://www.cbc.ca/news/world/southern-california-storm-floods-9.7443616" }
+      ]
+    },
+    {
+      "board": "Nvidia pulled into China chip smuggling probe",
+      "headline": "US prosecutors ask Nvidia for help in probes of AI chips smuggled to China",
+      "what": "The US Justice Department sent Nvidia subpoenas (legal orders to hand over information) as a witness, not a target. Nvidia says it cooperates, and its stock fell about 3 percent.",
+      "why": "Nvidia makes the chips that power AI, and its boss Jensen Huang faces a public Senate hearing on Thursday.",
+      "sides": "No major disagreement on the facts; lawmakers in both parties want tighter checks on chips going to China, while the US attorney general called Nvidia a good corporate citizen.",
+      "update": false,
+      "sources": [
+        { "name": "Reuters via Investing.com", "url": "https://www.investing.com/news/stock-market-news/us-doj-sends-subpoenas-to-nvidia-for-help-in-chip-smuggling-probes-bloomberg-news-reports-5060216" },
+        { "name": "Yahoo Finance", "url": "https://finance.yahoo.com/technology/article/nvidia-subpoenaed-by-doj-in-chip-investigation-180510640.html" }
+      ]
+    },
+    {
+      "board": "Israel and US on high alert over Iran",
+      "headline": "Israel and the US are on high alert over Iran, but no strike is decided",
+      "what": "Israeli army leaders say they are very ready, but no decision to attack Iran has been made. President Trump still prefers money pressure (sanctions) over military action.",
+      "why": "Israel worries Iran is rebuilding its missiles and working on chemical weapons.",
+      "sides": "Some Israeli officials want to act soon; others, and Washington, want to keep working together and wait. Netanyahu's office denied reports he asked Trump to approve a strike.",
+      "update": false,
+      "sources": [
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/r1g6y0ak7g" }
       ]
     }
   ],
   "quick_hits": [
-    "Gaza: Israel approved a first small group of foreign soldiers (a stabilization force) to help take weapons away from Hamas; officials say it starts building up in 4 to 6 weeks (Ynetnews).",
-    "Canada: Ottawa's big law to speed up major projects, Bill C-39, is close to its final vote in the House of Commons, while Indigenous, labour and environmental groups object (NetNewsLedger)."
+    "Israel: Gadi Eisenkot has 4 days left to form a government and hopes to swear it in Monday, Dec. 7, maybe as a minority government (Ynetnews).",
+    "Markets: the Dow rose for a 7th day in a row, while the Nasdaq slipped as Nvidia fell (KRMG/AP).",
+    "Health: the US CDC director says the agency will share a plan to get measles back under control (STAT)."
   ],
-  "big_picture": "Governments are racing to build faster and guard their computers better, while nature reminds everyone who is boss."
+  "big_picture": "Allies are arguing over who pays for defence, while big storms and big tech keep testing everyone."
 }
