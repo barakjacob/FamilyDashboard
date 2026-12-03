@@ -1,60 +1,37 @@
 {
-  "edition": "Morning",
-  "generated": "2026-12-03T13:45:00Z",
-  "title": "Morning Brief — Thu 3 Dec",
+  "edition": "Midday",
+  "generated": "2026-12-03T17:40:00Z",
+  "title": "Midday Brief — Thu 3 Dec",
   "stories": [
     {
-      "board": "Earth breaks heat record in November",
-      "headline": "November 2026 was the hottest November ever measured, by a lot",
-      "what": "Europe's climate service Copernicus says the world was more than 2 degrees C warmer than before factories and cars. That beat the old November record by over a quarter of a degree.",
-      "why": "Scientists did not expect heat this high until the 2030s, and they think 2027 could be the hottest year yet.",
-      "sides": "No major disagreement on the numbers. Scientists blame climate change plus a very strong El Nino (a natural warm-up of the Pacific Ocean).",
+      "board": "AI code-breaking warning sinks Bitcoin",
+      "headline": "US spy agency warns AI could help break secret codes; Bitcoin drops to a two-year low",
+      "what": "The NSA (America's code-breaking spy agency) says AI companies found new tricks that, with quantum computers (super-powerful future computers), could threaten encryption (secret codes that protect data). Bitcoin fell below 53,000 US dollars, its lowest in over two years.",
+      "why": "Encryption protects bank accounts, messages and crypto, so big tech firms are being told to switch to newer, stronger codes fast.",
+      "sides": "No political split. Forbes and Fox call it alarming; AP stresses the NSA also said there is no immediate, widespread danger.",
       "update": false,
       "sources": [
-        { "name": "AP via PBS NewsHour", "url": "https://www.pbs.org/newshour/science/crazy-november-record-heat-was-so-far-above-normal-it-hit-levels-not-expected-until-the-2030s" },
-        { "name": "Phys.org", "url": "https://phys.org/news/2026-12-crazy-november-2030s.html" }
+        { "name": "AP via Pittsburgh Post-Gazette", "url": "https://www.post-gazette.com/business/personal-finance/stock-market-today-december-3-2026-K3RHXCJV2SWNO3K5LIFHDLSTAY/" },
+        { "name": "Forbes", "url": "https://www.forbes.com/sites/siladityaray/2026/12/03/bitcoin-plummets-more-than-10-as-tech-giants-and-nsa-issue-encryption-warnings/" },
+        { "name": "Fox News", "url": "https://www.foxnews.com/live-news/jensen-huang-cryptography-ai-hearing-december-3" }
       ]
     },
     {
-      "board": "US shutdown fight over Iran war money",
-      "headline": "US government could shut down Dec. 11 in a fight over paying for the Iran war",
-      "what": "US government money runs out on Dec. 11. Senators are arguing over a plan that would ban new attacks on Iran without Congress saying yes, and over money for the Navy blockade (ships stopping boats from reaching Iran).",
-      "why": "It would be the fourth shutdown (government offices closing) of Trump's second term, and the last one lasted 43 days.",
-      "sides": "Many Democrats say Congress should not pay for an illegal war; Republicans like Sen. John Kennedy say cutting the blockade means a shutdown. Leaders on both sides say a deal is still possible.",
-      "update": false,
-      "sources": [
-        { "name": "Yahoo News via AOL", "url": "https://www.aol.com/articles/government-shutdown-deadline-looming-congress-222528000.html" },
-        { "name": "The National Desk", "url": "https://thenationaldesk.com/news/americas-news-now/congress-government-shutdown-deadling-holidays-capitol-hill-extension-funding-gap-givernment-operations-defense-spending-iran-military-washington-dc-local-maryland" }
-      ]
-    },
-    {
-      "board": "Jewish CBC newsreader files discrimination complaint",
-      "headline": "A Jewish CBC radio newsreader says he was punished for being Jewish",
-      "what": "Neil Herland filed a complaint with the Canadian Human Rights Commission. He says CBC took him off air for 28 days after he posted a video of protesters at a Toronto Yom Kippur service.",
-      "why": "It raises questions about how Canada's public broadcaster treats Jewish staff and covers the Middle East.",
-      "sides": "Herland and his lawyer say it was discrimination; CBC says he was not disciplined and disagrees with several points. Nothing has been decided yet.",
-      "update": false,
-      "sources": [
-        { "name": "The Hub", "url": "https://thehub.ca/2026/12/03/cbc-journalist-files-human-rights-complaint-against-employer-alleges-he-was-punished-because-he-is-jewish/" },
-        { "name": "The CJN", "url": "https://thecjn.ca/news/jewish-cbc-journalist-files-human-rights-complaint-after-being-pulled-off-air-for-posts-about-antisemitism/" }
-      ]
-    },
-    {
-      "board": "Eisenkot may need more time for government",
-      "headline": "Israel's Gadi Eisenkot may ask for more time to form a government",
-      "what": "Naftali Bennett ruled out backing a minority government (one with less than half the seats) that relies on Arab parties. Eisenkot has 3 days left and may ask President Herzog for up to 2 more weeks.",
-      "why": "Without a deal, Israel could be headed back toward another election.",
-      "sides": "Sources say the most realistic option is a coalition with United Torah Judaism and Ra'am; a unity government with Netanyahu is seen as unlikely.",
+      "board": "Bennett's party splits; Eisenkot nears government",
+      "headline": "Six lawmakers break from Bennett to help Eisenkot form Israel's next government",
+      "what": "After Bennett refused to back a government that leans on the Arab Joint List, six of his lawmakers said they will deal with Gadi Eisenkot on their own. Eisenkot has three days left and is moving toward swearing in a government.",
+      "why": "This could give Israel a new government within days instead of another election.",
+      "sides": "Bennett calls relying on the Joint List a red line; the six want a change government now. Netanyahu has stayed silent. A deal still needs the Haredi (strictly religious) parties' rabbis to agree.",
       "update": true,
       "sources": [
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/bk11ylc0jmg" }
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/hyvn9cc17x" },
+        { "name": "Ynetnews", "url": "https://ynetnews.com/article/r1zel11yl7x" }
       ]
     }
   ],
   "quick_hits": [
-    "Tech: Nvidia boss Jensen Huang faces a public Senate hearing at 10 a.m. today about his ties to a woman some officials link to Chinese spying; he says he shared no secrets (Fortune).",
-    "Iran: US Treasury chief Scott Bessent says 100 days of tough sanctions (money punishments) have stopped Iran's oil trade and sent its money to a record low (JNS, Fox Business).",
-    "Toronto: home sales fell in November, but the real estate board expects buyers to come back in 2027 (Global News)."
+    "Markets: US stocks slipped this morning (Dow down about 0.9%); Nvidia fell 3% as boss Jensen Huang testified to senators about his ties to an alleged Chinese spy, which he denies (AP, CBS).",
+    "Cyber-security stocks like Cloudflare and Palo Alto Networks jumped over 13% on the encryption news, while crypto companies fell (AP)."
   ],
-  "big_picture": "A hotter planet and a costly war are both pushing leaders to make hard choices fast."
+  "big_picture": "AI is moving so fast that even the secret codes keeping money safe may need an upgrade."
 }
