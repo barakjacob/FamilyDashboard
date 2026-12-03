@@ -1,37 +1,70 @@
 {
-  "edition": "Midday",
-  "generated": "2026-12-03T17:40:00Z",
-  "title": "Midday Brief — Thu 3 Dec",
+  "edition": "Evening",
+  "generated": "2026-12-03T23:40:00Z",
+  "title": "Evening Brief — Thu 3 Dec",
   "stories": [
     {
-      "board": "AI code-breaking warning sinks Bitcoin",
-      "headline": "US spy agency warns AI could help break secret codes; Bitcoin drops to a two-year low",
-      "what": "The NSA (America's code-breaking spy agency) says AI companies found new tricks that, with quantum computers (super-powerful future computers), could threaten encryption (secret codes that protect data). Bitcoin fell below 53,000 US dollars, its lowest in over two years.",
-      "why": "Encryption protects bank accounts, messages and crypto, so big tech firms are being told to switch to newer, stronger codes fast.",
-      "sides": "No political split. Forbes and Fox call it alarming; AP stresses the NSA also said there is no immediate, widespread danger.",
+      "board": "Carney: Canada will miss 2030 climate goal",
+      "headline": "Carney says Canada won't hit its 2030 climate target and switches to a new plan",
+      "what": "Canada promised to cut pollution 40 to 45 percent below 2005 levels by 2030, but is on track for only about 25 percent. Carney will now track progress with yearly indicators (score cards) toward net zero (no extra pollution) by 2050. The same day, MPs passed Bill C-39, a law to approve big projects faster.",
+      "why": "It changes how Canada fights climate change and could speed up pipelines, mines and other big building projects.",
+      "sides": "Carney says the old plan used too many rules and bans; environment groups call the new plan a smokescreen (a way to hide something). Every opposition party voted against C-39, which now goes to the Senate.",
       "update": false,
       "sources": [
-        { "name": "AP via Pittsburgh Post-Gazette", "url": "https://www.post-gazette.com/business/personal-finance/stock-market-today-december-3-2026-K3RHXCJV2SWNO3K5LIFHDLSTAY/" },
-        { "name": "Forbes", "url": "https://www.forbes.com/sites/siladityaray/2026/12/03/bitcoin-plummets-more-than-10-as-tech-giants-and-nsa-issue-encryption-warnings/" },
-        { "name": "Fox News", "url": "https://www.foxnews.com/live-news/jensen-huang-cryptography-ai-hearing-december-3" }
+        {
+          "name": "Global News (Canadian Press)",
+          "url": "https://globalnews.ca/news/12177408/canada-climate-target/"
+        },
+        {
+          "name": "Boston Globe",
+          "url": "https://bostonglobe.com/2026/12/03/world/carney-concedes-canada-will-miss-climate-targets-shifts-investment-led-plan"
+        },
+        {
+          "name": "CP24",
+          "url": "https://www.cp24.com/news/canada/2026/12/03/liberal-mps-pass-contentious-bill-c-39-legislation-set-to-go-to-senate/"
+        }
       ]
     },
     {
-      "board": "Bennett's party splits; Eisenkot nears government",
-      "headline": "Six lawmakers break from Bennett to help Eisenkot form Israel's next government",
-      "what": "After Bennett refused to back a government that leans on the Arab Joint List, six of his lawmakers said they will deal with Gadi Eisenkot on their own. Eisenkot has three days left and is moving toward swearing in a government.",
-      "why": "This could give Israel a new government within days instead of another election.",
-      "sides": "Bennett calls relying on the Joint List a red line; the six want a change government now. Netanyahu has stayed silent. A deal still needs the Haredi (strictly religious) parties' rabbis to agree.",
+      "board": "Senators grill Nvidia's Jensen Huang over China",
+      "headline": "US senators from both parties question Nvidia's Jensen Huang for almost four hours about China ties",
+      "what": "Huang said he shared no secrets with a woman linked to Chinese spying, but admitted Nvidia chips were likely smuggled into China. Senators voted to subpoena (legally force) Commerce Secretary Howard Lutnick if he skips a Dec. 17 hearing.",
+      "why": "Nvidia makes the chips that power AI, and the scandal has wiped about 1.5 trillion US dollars off the company's value.",
+      "sides": "No major disagreement: Republican Tim Scott said national security was put at risk, and Democrat Elizabeth Warren said Huang misled the public.",
       "update": true,
       "sources": [
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/hyvn9cc17x" },
-        { "name": "Ynetnews", "url": "https://ynetnews.com/article/r1zel11yl7x" }
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-senate-hearing-takeaways/"
+        },
+        {
+          "name": "Forbes",
+          "url": "https://www.forbes.com/sites/saradorn/2026/12/03/heres-what-we-learned-from-jensen-huangs-senate-testimony/"
+        }
+      ]
+    },
+    {
+      "board": "Eisenkot offers religious parties big deal",
+      "headline": "Eisenkot's draft deal with ultra-Orthodox party UTJ would protect yeshiva students from the army draft",
+      "what": "To win UTJ's votes, Eisenkot offered to write draft exemptions (not having to join the army) for Torah students into a Basic Law (a key Israeli law) and pause arrests of draft dodgers for months. UTJ's rabbis still have not said yes, so no government has been sworn in yet.",
+      "why": "If the rabbis agree, Israel could have a new government within days instead of another election.",
+      "sides": "Ynetnews calls these sweeping concessions (big give-backs), and legal advisers warn Israel's top court might strike the deal down. Eisenkot's camp says it is the price of forming a government.",
+      "update": true,
+      "sources": [
+        {
+          "name": "Ynetnews",
+          "url": "https://www.ynetnews.com/article/b1gzsiklmg"
+        },
+        {
+          "name": "Ynetnews",
+          "url": "https://www.ynetnews.com/article/ryadz2ckxx"
+        }
       ]
     }
   ],
   "quick_hits": [
-    "Markets: US stocks slipped this morning (Dow down about 0.9%); Nvidia fell 3% as boss Jensen Huang testified to senators about his ties to an alleged Chinese spy, which he denies (AP, CBS).",
-    "Cyber-security stocks like Cloudflare and Palo Alto Networks jumped over 13% on the encryption news, while crypto companies fell (AP)."
+    "Markets: US stocks ended mixed; the Dow slipped about 0.2% while the S&P 500 and Nasdaq edged up, even as Nvidia fell (Investing.com, Yahoo Finance).",
+    "US shutdown: no deal yet before the Dec. 11 money deadline; Democratic senators want to limit Iran war spending, and Sen. Tim Kaine expects a short-term fix rather than a shutdown (WVIR 29News)."
   ],
-  "big_picture": "AI is moving so fast that even the secret codes keeping money safe may need an upgrade."
+  "big_picture": "Canada, the US and Israel are all making hard trade-offs today: climate versus building, AI chips versus security, and coalition deals versus army service."
 }
