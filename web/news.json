@@ -1,60 +1,60 @@
 {
-  "edition": "Evening",
-  "generated": "2026-12-02T23:40:00Z",
-  "title": "Evening Brief — Wed 2 Dec",
+  "edition": "Morning",
+  "generated": "2026-12-03T13:45:00Z",
+  "title": "Morning Brief — Thu 3 Dec",
   "stories": [
     {
-      "board": "Pentagon plan says Canada neglects Arctic defence",
-      "headline": "A draft US military plan says Canada has not done enough to defend the Arctic",
-      "what": "A draft Pentagon plan for the far north (Arctic) says Canada let its military slip for decades and fell short on NORAD (the shared US-Canada air defence system). Defence Minister David McGuinty said Canada does not report to the United States.",
-      "why": "The US wants Canada to spend much more on its military, and Canadian papers say the north alone needs about 40 billion dollars of new bases and gear.",
-      "sides": "US officials say Canada is not pulling its weight; Ottawa says it is already spending more and makes its own choices. The plan is still a draft and could change.",
+      "board": "Earth breaks heat record in November",
+      "headline": "November 2026 was the hottest November ever measured, by a lot",
+      "what": "Europe's climate service Copernicus says the world was more than 2 degrees C warmer than before factories and cars. That beat the old November record by over a quarter of a degree.",
+      "why": "Scientists did not expect heat this high until the 2030s, and they think 2027 could be the hottest year yet.",
+      "sides": "No major disagreement on the numbers. Scientists blame climate change plus a very strong El Nino (a natural warm-up of the Pacific Ocean).",
       "update": false,
       "sources": [
-        { "name": "Newsweek via Yahoo News", "url": "https://www.yahoo.com/news/politics/articles/pentagon-accuses-canada-military-neglect-151213875.html" },
-        { "name": "The Week", "url": "https://theweek.com/defence/canada-pentagon-odds-military-reliance" }
+        { "name": "AP via PBS NewsHour", "url": "https://www.pbs.org/newshour/science/crazy-november-record-heat-was-so-far-above-normal-it-hit-levels-not-expected-until-the-2030s" },
+        { "name": "Phys.org", "url": "https://phys.org/news/2026-12-crazy-november-2030s.html" }
       ]
     },
     {
-      "board": "Huge storm floods Southern California",
-      "headline": "A massive storm brings floods and mudslides to Southern California",
-      "what": "Nearly 10 inches (25 cm) of rain fell in 24 hours in parts of Ventura County. One person is missing and presumed dead after mud hit a home, and crews rescued dozens of people and pets.",
-      "why": "Areas that burned in the January 2025 wildfires, like Pacific Palisades and Altadena, can slide easily, so people there were told to leave.",
-      "sides": "No major disagreement.",
+      "board": "US shutdown fight over Iran war money",
+      "headline": "US government could shut down Dec. 11 in a fight over paying for the Iran war",
+      "what": "US government money runs out on Dec. 11. Senators are arguing over a plan that would ban new attacks on Iran without Congress saying yes, and over money for the Navy blockade (ships stopping boats from reaching Iran).",
+      "why": "It would be the fourth shutdown (government offices closing) of Trump's second term, and the last one lasted 43 days.",
+      "sides": "Many Democrats say Congress should not pay for an illegal war; Republicans like Sen. John Kennedy say cutting the blockade means a shutdown. Leaders on both sides say a deal is still possible.",
       "update": false,
       "sources": [
-        { "name": "AP via ABC News", "url": "https://abcnews.com/US/wireStory/massive-southern-california-storm-unleashes-mudslides-widespread-flooding-138564144" },
-        { "name": "CBC News", "url": "https://www.cbc.ca/news/world/southern-california-storm-floods-9.7443616" }
+        { "name": "Yahoo News via AOL", "url": "https://www.aol.com/articles/government-shutdown-deadline-looming-congress-222528000.html" },
+        { "name": "The National Desk", "url": "https://thenationaldesk.com/news/americas-news-now/congress-government-shutdown-deadling-holidays-capitol-hill-extension-funding-gap-givernment-operations-defense-spending-iran-military-washington-dc-local-maryland" }
       ]
     },
     {
-      "board": "Nvidia pulled into China chip smuggling probe",
-      "headline": "US prosecutors ask Nvidia for help in probes of AI chips smuggled to China",
-      "what": "The US Justice Department sent Nvidia subpoenas (legal orders to hand over information) as a witness, not a target. Nvidia says it cooperates, and its stock fell about 3 percent.",
-      "why": "Nvidia makes the chips that power AI, and its boss Jensen Huang faces a public Senate hearing on Thursday.",
-      "sides": "No major disagreement on the facts; lawmakers in both parties want tighter checks on chips going to China, while the US attorney general called Nvidia a good corporate citizen.",
+      "board": "Jewish CBC newsreader files discrimination complaint",
+      "headline": "A Jewish CBC radio newsreader says he was punished for being Jewish",
+      "what": "Neil Herland filed a complaint with the Canadian Human Rights Commission. He says CBC took him off air for 28 days after he posted a video of protesters at a Toronto Yom Kippur service.",
+      "why": "It raises questions about how Canada's public broadcaster treats Jewish staff and covers the Middle East.",
+      "sides": "Herland and his lawyer say it was discrimination; CBC says he was not disciplined and disagrees with several points. Nothing has been decided yet.",
       "update": false,
       "sources": [
-        { "name": "Reuters via Investing.com", "url": "https://www.investing.com/news/stock-market-news/us-doj-sends-subpoenas-to-nvidia-for-help-in-chip-smuggling-probes-bloomberg-news-reports-5060216" },
-        { "name": "Yahoo Finance", "url": "https://finance.yahoo.com/technology/article/nvidia-subpoenaed-by-doj-in-chip-investigation-180510640.html" }
+        { "name": "The Hub", "url": "https://thehub.ca/2026/12/03/cbc-journalist-files-human-rights-complaint-against-employer-alleges-he-was-punished-because-he-is-jewish/" },
+        { "name": "The CJN", "url": "https://thecjn.ca/news/jewish-cbc-journalist-files-human-rights-complaint-after-being-pulled-off-air-for-posts-about-antisemitism/" }
       ]
     },
     {
-      "board": "Israel and US on high alert over Iran",
-      "headline": "Israel and the US are on high alert over Iran, but no strike is decided",
-      "what": "Israeli army leaders say they are very ready, but no decision to attack Iran has been made. President Trump still prefers money pressure (sanctions) over military action.",
-      "why": "Israel worries Iran is rebuilding its missiles and working on chemical weapons.",
-      "sides": "Some Israeli officials want to act soon; others, and Washington, want to keep working together and wait. Netanyahu's office denied reports he asked Trump to approve a strike.",
-      "update": false,
+      "board": "Eisenkot may need more time for government",
+      "headline": "Israel's Gadi Eisenkot may ask for more time to form a government",
+      "what": "Naftali Bennett ruled out backing a minority government (one with less than half the seats) that relies on Arab parties. Eisenkot has 3 days left and may ask President Herzog for up to 2 more weeks.",
+      "why": "Without a deal, Israel could be headed back toward another election.",
+      "sides": "Sources say the most realistic option is a coalition with United Torah Judaism and Ra'am; a unity government with Netanyahu is seen as unlikely.",
+      "update": true,
       "sources": [
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/r1g6y0ak7g" }
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/bk11ylc0jmg" }
       ]
     }
   ],
   "quick_hits": [
-    "Israel: Gadi Eisenkot has 4 days left to form a government and hopes to swear it in Monday, Dec. 7, maybe as a minority government (Ynetnews).",
-    "Markets: the Dow rose for a 7th day in a row, while the Nasdaq slipped as Nvidia fell (KRMG/AP).",
-    "Health: the US CDC director says the agency will share a plan to get measles back under control (STAT)."
+    "Tech: Nvidia boss Jensen Huang faces a public Senate hearing at 10 a.m. today about his ties to a woman some officials link to Chinese spying; he says he shared no secrets (Fortune).",
+    "Iran: US Treasury chief Scott Bessent says 100 days of tough sanctions (money punishments) have stopped Iran's oil trade and sent its money to a record low (JNS, Fox Business).",
+    "Toronto: home sales fell in November, but the real estate board expects buyers to come back in 2027 (Global News)."
   ],
-  "big_picture": "Allies are arguing over who pays for defence, while big storms and big tech keep testing everyone."
+  "big_picture": "A hotter planet and a costly war are both pushing leaders to make hard choices fast."
 }
