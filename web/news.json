@@ -1,52 +1,38 @@
 {
-  "edition": "Morning",
-  "generated": "2026-12-04T13:26:00Z",
-  "title": "Morning Brief — Fri 4 Dec",
+  "edition": "Midday",
+  "generated": "2026-12-04T17:35:00Z",
+  "title": "Midday Brief — Fri 4 Dec",
   "stories": [
     {
-      "board": "OpenAI sales report drags down AI stocks",
-      "headline": "Report says OpenAI is earning less than it planned, and AI stocks fall around the world",
-      "what": "The Wall Street Journal says OpenAI, the maker of ChatGPT, is bringing in about 50 billion US dollars a year, the same as two months ago and nearly 20 percent below its own goal. Before US markets opened, Nasdaq futures (bets on where stocks will go) fell about 2 percent, and South Korea's main market dropped about 5 percent.",
-      "why": "Many companies have bet huge amounts of money on AI, so slower AI sales can hurt chip makers, data-centre companies and people's savings.",
-      "sides": "No major disagreement on the facts; OpenAI had not commented in early reports, and the US jobs report out this morning could also move markets.",
-      "update": false,
-      "sources": [
-        {"name": "Forbes", "url": "https://forbes.com/sites/siladityaray/2026/12/04/ai-stocks-slide-and-nasdaq-futures-fall-after-report-of-openais-revenue-woes"},
-        {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"},
-        {"name": "BNN Bloomberg", "url": "https://www.bnnbloomberg.ca/markets/2026/12/04/us-futures-mixed-as-cryptocurrencies-extend-losses-ahead-of-november-jobs-report/"}
-      ]
-    },
-    {
-      "board": "Human rights museum boss quits over Nakba exhibit",
-      "headline": "Head of the Canadian Museum for Human Rights resigns after a fight over a Palestinian exhibit",
-      "what": "CEO Isha Khan quit, saying the museum's board was no longer respectful or productive. The exhibit, Palestine Uprooted, is about the Nakba (when about 750,000 Palestinians lost their homes in 1948).",
-      "why": "It is a big moment for Canada's Jewish community, which said the exhibit could feed antisemitism (hatred of Jews), at a national museum paid for by taxpayers.",
-      "sides": "Jewish groups CIJA and B'nai Brith welcomed the change and want the exhibit paused; pro-Palestinian group CJPME said it was disheartened, and Senator Yuen Pau Woo called Khan a hero. Minister Marc Miller said the museum made mistakes with the exhibit.",
-      "update": false,
-      "sources": [
-        {"name": "Global News (Canadian Press)", "url": "https://globalnews.ca/news/12177709/canadian-museum-for-human-rights-ceo/"},
-        {"name": "CBC News", "url": "https://www.cbc.ca/news/canada/manitoba/isha-khan-canadian-museum-for-human-rights-resigning-9.7446432"},
-        {"name": "JNS", "url": "https://www.jns.org/news/world/jewish-groups-see-chance-for-reset-as-ceo-of-public-canadian-human-rights-museum-resigns-after-nakba-exhibit"}
-      ]
-    },
-    {
-      "board": "Eisenkot's government deadline is Sunday",
-      "headline": "Eisenkot has until Sunday to form Israel's government, and his own team is split",
-      "what": "Ultra-Orthodox talks are stuck, so Eisenkot has looked at a minority government (one without more than half of the Knesset seats) backed from outside by Arab party the Joint List. Some of his own lawmakers oppose that plan. Netanyahu now says he would agree to a state inquiry (an official investigation) into October 7 if a unity government is formed.",
-      "why": "If Eisenkot fails, the president can extend his time to Dec. 20, or Netanyahu could get another chance, or Israel could head to another election.",
-      "sides": "Eisenkot's bloc says Netanyahu's unity offers come without real guarantees; Netanyahu calls for a unity government but insists on leading it. Critics inside Eisenkot's party say relying on the Joint List is wrong.",
+      "board": "US lost 6,000 jobs; AI stocks fall",
+      "headline": "US jobs shrink in November as AI worries keep pulling tech stocks down",
+      "what": "The US lost 6,000 jobs last month, when experts expected a gain of about 90,000. Unemployment dipped to 4.0 percent, mostly because fewer people were looking for work. Tech stocks like Nvidia kept falling after this morning's OpenAI report.",
+      "why": "Fewer jobs can mean a slowing economy, and the US Federal Reserve (the central bank) is still expected to raise interest rates next week.",
+      "sides": "No major disagreement: left- and right-leaning outlets both called it a weak report.",
       "update": true,
       "sources": [
-        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/s12fhfakqx"},
-        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/r1qjibo17l"},
-        {"name": "Times of Israel", "url": "https://www.timesofisrael.com/liveblog-december-04-2026/"}
+        {"name": "NBC News", "url": "https://www.nbcnews.com/business/economy/november-jobs-report-contraction-rcna612790"},
+        {"name": "Daily Caller", "url": "https://dailycaller.com/2026/12/04/us-labor-market-stalls-as-employers-shed-6000-jobs-in-november/"},
+        {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"}
+      ]
+    },
+    {
+      "board": "Canada adds 24,000 jobs, unemployment 6.4%",
+      "headline": "Canada added about 24,000 jobs in November and unemployment fell to 6.4 percent",
+      "what": "Statistics Canada says the economy gained about 24,000 jobs. The unemployment rate dropped to 6.4 percent, partly because fewer people were looking for work.",
+      "why": "It shows Canada's job market held up better than the US one this month.",
+      "sides": "CBC and BNN led with the job gains; The Hub and Western Standard stressed that the rate fell mainly because fewer people were job hunting.",
+      "update": false,
+      "sources": [
+        {"name": "Statistics Canada", "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm"},
+        {"name": "CBC News", "url": "https://www.cbc.ca/news/business/canada-jobs-unemployment-november-9.7447796"},
+        {"name": "The Hub", "url": "https://thehub.ca/2026/12/04/jobless-rate-falls-to-6-4-in-november-as-fewer-canadians-look-for-work/"}
       ]
     }
   ],
   "quick_hits": [
-    "Hanukkah (the Jewish festival of lights) begins at sundown tonight (CTV News).",
-    "Nvidia shares kept falling, about 3.7 percent, after CEO Jensen Huang's Senate hearing on China (Forbes).",
-    "The US November jobs report comes out at 8:30 a.m. Toronto time and could move markets (Yahoo Finance)."
+    "Prime Minister Carney put out a statement for Hanukkah, which starts at sundown tonight (PMO).",
+    "Anthropic, the AI company, will join the Nasdaq-100 stock list on Dec. 21 (Yahoo Finance)."
   ],
-  "big_picture": "Money, memory and leadership are all being tested today: AI's big promises, a museum's choices, and Israel's race to form a government."
+  "big_picture": "Two jobs reports, two stories: the US lost jobs while Canada gained some, as AI worries shake the markets."
 }
