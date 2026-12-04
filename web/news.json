@@ -1,38 +1,61 @@
 {
-  "edition": "Midday",
-  "generated": "2026-12-04T17:35:00Z",
-  "title": "Midday Brief — Fri 4 Dec",
+  "edition": "Evening",
+  "generated": "2026-12-04T23:40:00Z",
+  "title": "Evening Brief — Fri 4 Dec",
   "stories": [
     {
-      "board": "US lost 6,000 jobs; AI stocks fall",
-      "headline": "US jobs shrink in November as AI worries keep pulling tech stocks down",
-      "what": "The US lost 6,000 jobs last month, when experts expected a gain of about 90,000. Unemployment dipped to 4.0 percent, mostly because fewer people were looking for work. Tech stocks like Nvidia kept falling after this morning's OpenAI report.",
-      "why": "Fewer jobs can mean a slowing economy, and the US Federal Reserve (the central bank) is still expected to raise interest rates next week.",
-      "sides": "No major disagreement: left- and right-leaning outlets both called it a weak report.",
+      "board": "AI stocks tumble; Nvidia drops almost 8%",
+      "headline": "US stocks close sharply lower as Nvidia and other AI stocks fall",
+      "what": "The S&P 500 fell about 1.5 percent and the Nasdaq (a list of mostly tech stocks) about 2.4 percent. Nvidia dropped almost 8 percent after reports it will be late filing its quarterly report (a required money update).",
+      "why": "Worries that AI companies are earning less than hoped, plus a weak US jobs report, wiped out the week's gains.",
+      "sides": "No major disagreement: outlets on all sides called it a broad AI sell-off. Analysts note a late filing does not by itself mean anything is wrong.",
       "update": true,
       "sources": [
-        {"name": "NBC News", "url": "https://www.nbcnews.com/business/economy/november-jobs-report-contraction-rcna612790"},
-        {"name": "Daily Caller", "url": "https://dailycaller.com/2026/12/04/us-labor-market-stalls-as-employers-shed-6000-jobs-in-november/"},
-        {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"}
+        {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-plummet-openai-nvidia-drag-210308008.html"},
+        {"name": "Dallas Morning News (AP)", "url": "https://www.dallasnews.com/news/world/article/asian-shares-fall-after-us-stocks-zigzag-while-22563967.php"}
       ]
     },
     {
-      "board": "Canada adds 24,000 jobs, unemployment 6.4%",
-      "headline": "Canada added about 24,000 jobs in November and unemployment fell to 6.4 percent",
-      "what": "Statistics Canada says the economy gained about 24,000 jobs. The unemployment rate dropped to 6.4 percent, partly because fewer people were looking for work.",
-      "why": "It shows Canada's job market held up better than the US one this month.",
-      "sides": "CBC and BNN led with the job gains; The Hub and Western Standard stressed that the rate fell mainly because fewer people were job hunting.",
+      "board": "Bitcoin falls below $50,000, two-year low",
+      "headline": "Bitcoin drops under $50,000 for the first time in about two years",
+      "what": "Bitcoin (a digital money) fell sharply on Friday. Some investors fear new computers and AI could one day break the secret codes (encryption) that keep it safe.",
+      "why": "Many regular people own bitcoin, and big drops can cost them a lot of money fast.",
+      "sides": "No major disagreement on the fall; crypto fans say the code-breaking fear is overblown, while others say it is a real long-term risk.",
       "update": false,
       "sources": [
-        {"name": "Statistics Canada", "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm"},
-        {"name": "CBC News", "url": "https://www.cbc.ca/news/business/canada-jobs-unemployment-november-9.7447796"},
-        {"name": "The Hub", "url": "https://thehub.ca/2026/12/04/jobless-rate-falls-to-6-4-in-november-as-fewer-canadians-look-for-work/"}
+        {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html"},
+        {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-dives-below-50k-first-210621456.html"}
+      ]
+    },
+    {
+      "board": "Netanyahu offers October 7 inquiry to Eisenkot",
+      "headline": "Netanyahu agrees for the first time to a state inquiry into October 7",
+      "what": "Netanyahu said he would accept a state commission of inquiry (an official investigation) into the October 7 attack, led by a judge both sides agree on. He also offered to pause his court changes and to go second in a shared prime minister job.",
+      "why": "Eisenkot's deadline to form a new government is Sunday, and this offer could lead to a unity government instead.",
+      "sides": "Netanyahu calls it a hard concession; Eisenkot's side has not yet answered, and right-wing ally Smotrich is urging lawmakers to break from Eisenkot.",
+      "update": true,
+      "sources": [
+        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/bkhppnlxql"},
+        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/b1eh2yex7g"}
+      ]
+    },
+    {
+      "board": "Fire at Russian nuclear lab kills five",
+      "headline": "Five workers killed at a secret Russian nuclear weapons research centre",
+      "what": "A fire at the nuclear research centre in Sarov, Russia, killed five workers. Officials say radiation (invisible energy that can harm people) levels are normal.",
+      "why": "Accidents at nuclear sites can be dangerous, and the UN nuclear watchdog (IAEA) has asked Russia for more facts.",
+      "sides": "No major disagreement; Russia says there is no danger to the public, while outside groups want more information.",
+      "update": false,
+      "sources": [
+        {"name": "CBC News", "url": "https://www.cbc.ca/news/world/russia-nuclear-accident-workers-killed-9.7447695"},
+        {"name": "CBS News", "url": "https://www.cbsnews.com/news/russia-sarov-nuclear-facility-fire-five-deaths/"}
       ]
     }
   ],
   "quick_hits": [
-    "Prime Minister Carney put out a statement for Hanukkah, which starts at sundown tonight (PMO).",
-    "Anthropic, the AI company, will join the Nasdaq-100 stock list on Dec. 21 (Yahoo Finance)."
+    "The US Congress has one week, until Dec. 11, to pass a budget and avoid a government shutdown; paying for the Iran war is the main fight (The Hill).",
+    "Toronto's main stock index (TSX) ended about flat, as gold and banks made up for tech losses (Stockhouse).",
+    "Hanukkah begins tonight; Prime Minister Carney sent holiday wishes to Jewish Canadians (PMO)."
   ],
-  "big_picture": "Two jobs reports, two stories: the US lost jobs while Canada gained some, as AI worries shake the markets."
+  "big_picture": "A rough Friday for tech money, while Israel's leaders race toward Sunday's government deadline."
 }
