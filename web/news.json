@@ -1,70 +1,52 @@
 {
-  "edition": "Evening",
-  "generated": "2026-12-03T23:40:00Z",
-  "title": "Evening Brief — Thu 3 Dec",
+  "edition": "Morning",
+  "generated": "2026-12-04T13:26:00Z",
+  "title": "Morning Brief — Fri 4 Dec",
   "stories": [
     {
-      "board": "Carney: Canada will miss 2030 climate goal",
-      "headline": "Carney says Canada won't hit its 2030 climate target and switches to a new plan",
-      "what": "Canada promised to cut pollution 40 to 45 percent below 2005 levels by 2030, but is on track for only about 25 percent. Carney will now track progress with yearly indicators (score cards) toward net zero (no extra pollution) by 2050. The same day, MPs passed Bill C-39, a law to approve big projects faster.",
-      "why": "It changes how Canada fights climate change and could speed up pipelines, mines and other big building projects.",
-      "sides": "Carney says the old plan used too many rules and bans; environment groups call the new plan a smokescreen (a way to hide something). Every opposition party voted against C-39, which now goes to the Senate.",
+      "board": "OpenAI sales report drags down AI stocks",
+      "headline": "Report says OpenAI is earning less than it planned, and AI stocks fall around the world",
+      "what": "The Wall Street Journal says OpenAI, the maker of ChatGPT, is bringing in about 50 billion US dollars a year, the same as two months ago and nearly 20 percent below its own goal. Before US markets opened, Nasdaq futures (bets on where stocks will go) fell about 2 percent, and South Korea's main market dropped about 5 percent.",
+      "why": "Many companies have bet huge amounts of money on AI, so slower AI sales can hurt chip makers, data-centre companies and people's savings.",
+      "sides": "No major disagreement on the facts; OpenAI had not commented in early reports, and the US jobs report out this morning could also move markets.",
       "update": false,
       "sources": [
-        {
-          "name": "Global News (Canadian Press)",
-          "url": "https://globalnews.ca/news/12177408/canada-climate-target/"
-        },
-        {
-          "name": "Boston Globe",
-          "url": "https://bostonglobe.com/2026/12/03/world/carney-concedes-canada-will-miss-climate-targets-shifts-investment-led-plan"
-        },
-        {
-          "name": "CP24",
-          "url": "https://www.cp24.com/news/canada/2026/12/03/liberal-mps-pass-contentious-bill-c-39-legislation-set-to-go-to-senate/"
-        }
+        {"name": "Forbes", "url": "https://forbes.com/sites/siladityaray/2026/12/04/ai-stocks-slide-and-nasdaq-futures-fall-after-report-of-openais-revenue-woes"},
+        {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"},
+        {"name": "BNN Bloomberg", "url": "https://www.bnnbloomberg.ca/markets/2026/12/04/us-futures-mixed-as-cryptocurrencies-extend-losses-ahead-of-november-jobs-report/"}
       ]
     },
     {
-      "board": "Senators grill Nvidia's Jensen Huang over China",
-      "headline": "US senators from both parties question Nvidia's Jensen Huang for almost four hours about China ties",
-      "what": "Huang said he shared no secrets with a woman linked to Chinese spying, but admitted Nvidia chips were likely smuggled into China. Senators voted to subpoena (legally force) Commerce Secretary Howard Lutnick if he skips a Dec. 17 hearing.",
-      "why": "Nvidia makes the chips that power AI, and the scandal has wiped about 1.5 trillion US dollars off the company's value.",
-      "sides": "No major disagreement: Republican Tim Scott said national security was put at risk, and Democrat Elizabeth Warren said Huang misled the public.",
-      "update": true,
+      "board": "Human rights museum boss quits over Nakba exhibit",
+      "headline": "Head of the Canadian Museum for Human Rights resigns after a fight over a Palestinian exhibit",
+      "what": "CEO Isha Khan quit, saying the museum's board was no longer respectful or productive. The exhibit, Palestine Uprooted, is about the Nakba (when about 750,000 Palestinians lost their homes in 1948).",
+      "why": "It is a big moment for Canada's Jewish community, which said the exhibit could feed antisemitism (hatred of Jews), at a national museum paid for by taxpayers.",
+      "sides": "Jewish groups CIJA and B'nai Brith welcomed the change and want the exhibit paused; pro-Palestinian group CJPME said it was disheartened, and Senator Yuen Pau Woo called Khan a hero. Minister Marc Miller said the museum made mistakes with the exhibit.",
+      "update": false,
       "sources": [
-        {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-senate-hearing-takeaways/"
-        },
-        {
-          "name": "Forbes",
-          "url": "https://www.forbes.com/sites/saradorn/2026/12/03/heres-what-we-learned-from-jensen-huangs-senate-testimony/"
-        }
+        {"name": "Global News (Canadian Press)", "url": "https://globalnews.ca/news/12177709/canadian-museum-for-human-rights-ceo/"},
+        {"name": "CBC News", "url": "https://www.cbc.ca/news/canada/manitoba/isha-khan-canadian-museum-for-human-rights-resigning-9.7446432"},
+        {"name": "JNS", "url": "https://www.jns.org/news/world/jewish-groups-see-chance-for-reset-as-ceo-of-public-canadian-human-rights-museum-resigns-after-nakba-exhibit"}
       ]
     },
     {
-      "board": "Eisenkot offers religious parties big deal",
-      "headline": "Eisenkot's draft deal with ultra-Orthodox party UTJ would protect yeshiva students from the army draft",
-      "what": "To win UTJ's votes, Eisenkot offered to write draft exemptions (not having to join the army) for Torah students into a Basic Law (a key Israeli law) and pause arrests of draft dodgers for months. UTJ's rabbis still have not said yes, so no government has been sworn in yet.",
-      "why": "If the rabbis agree, Israel could have a new government within days instead of another election.",
-      "sides": "Ynetnews calls these sweeping concessions (big give-backs), and legal advisers warn Israel's top court might strike the deal down. Eisenkot's camp says it is the price of forming a government.",
+      "board": "Eisenkot's government deadline is Sunday",
+      "headline": "Eisenkot has until Sunday to form Israel's government, and his own team is split",
+      "what": "Ultra-Orthodox talks are stuck, so Eisenkot has looked at a minority government (one without more than half of the Knesset seats) backed from outside by Arab party the Joint List. Some of his own lawmakers oppose that plan. Netanyahu now says he would agree to a state inquiry (an official investigation) into October 7 if a unity government is formed.",
+      "why": "If Eisenkot fails, the president can extend his time to Dec. 20, or Netanyahu could get another chance, or Israel could head to another election.",
+      "sides": "Eisenkot's bloc says Netanyahu's unity offers come without real guarantees; Netanyahu calls for a unity government but insists on leading it. Critics inside Eisenkot's party say relying on the Joint List is wrong.",
       "update": true,
       "sources": [
-        {
-          "name": "Ynetnews",
-          "url": "https://www.ynetnews.com/article/b1gzsiklmg"
-        },
-        {
-          "name": "Ynetnews",
-          "url": "https://www.ynetnews.com/article/ryadz2ckxx"
-        }
+        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/s12fhfakqx"},
+        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/r1qjibo17l"},
+        {"name": "Times of Israel", "url": "https://www.timesofisrael.com/liveblog-december-04-2026/"}
       ]
     }
   ],
   "quick_hits": [
-    "Markets: US stocks ended mixed; the Dow slipped about 0.2% while the S&P 500 and Nasdaq edged up, even as Nvidia fell (Investing.com, Yahoo Finance).",
-    "US shutdown: no deal yet before the Dec. 11 money deadline; Democratic senators want to limit Iran war spending, and Sen. Tim Kaine expects a short-term fix rather than a shutdown (WVIR 29News)."
+    "Hanukkah (the Jewish festival of lights) begins at sundown tonight (CTV News).",
+    "Nvidia shares kept falling, about 3.7 percent, after CEO Jensen Huang's Senate hearing on China (Forbes).",
+    "The US November jobs report comes out at 8:30 a.m. Toronto time and could move markets (Yahoo Finance)."
   ],
-  "big_picture": "Canada, the US and Israel are all making hard trade-offs today: climate versus building, AI chips versus security, and coalition deals versus army service."
+  "big_picture": "Money, memory and leadership are all being tested today: AI's big promises, a museum's choices, and Israel's race to form a government."
 }
