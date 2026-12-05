@@ -1153,7 +1153,7 @@ function meReplyCard(now) {
     var left = Math.ceil((d.end - now) / 1000), mm = Math.floor(left / 60), ss = left % 60;
     body = '<div class="row" style="gap: 22px; align-items: center; margin-bottom: 12px"><span id="meTimer" class="cz" style="font-size: 54px; line-height: 1; color: var(--gold)">' + mm + ':' + (ss < 10 ? '0' : '') + ss + '</span>' + steps + '</div>' +
       '<div class="row" style="gap: 8px; align-items: center">' + meBtn('Done ✓', 'replyDone', true) + meBtn('+5 min', 'replyAdd') +
-      '<span class="muted" style="font-size: 14px; font-style: italic; margin-left: auto">“' + esc(c.BYE_LINE) + '”</span></div>';
+      (c.BYE_LINE ? '<span class="muted" style="font-size: 14px; font-style: italic; margin-left: auto">“' + esc(c.BYE_LINE) + '”</span>' : '') + '</div>';
   } else if (d.end && !d.done) {
     body = '<div style="font-size: 20px; margin-bottom: 12px">Time\'s up. You\'re done for today 🎉</div>' + meBtn('Log it ✓', 'replyDone', true);
   } else if (d.done) {
@@ -1189,7 +1189,7 @@ function meFriendsCard(now) {
   if (b && b.length) rows += '<div class="row" style="gap: 12px; align-items: flex-start"><span style="font-size: 24px">🎂</span><span class="grow" style="font-size: 18px">' +
     b.slice(0, 4).map(function (x) { return '<b>' + esc(x.name) + '</b> · ' + esc(x.when); }).join(' &nbsp; ') + '</span><span class="muted" style="font-size: 14px">birthdays</span></div>';
   else if (b) rows += '<div class="muted" style="font-size: 15px">🎂 No birthdays in the next 2 weeks</div>';
-  rows += '<div class="muted" style="font-size: 15px; font-style: italic">“' + esc(meCfg().BYE_LINE) + '”</div>';
+  if (meCfg().BYE_LINE) rows += '<div class="muted" style="font-size: 15px; font-style: italic">“' + esc(meCfg().BYE_LINE) + '”</div>';
   return '<div class="box" style="padding: 18px 20px; flex: 1">' + meLabel('FRIENDS') + '<div style="display: flex; flex-direction: column; gap: 12px">' + rows + '</div></div>';
 }
 
