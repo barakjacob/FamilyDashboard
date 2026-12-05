@@ -1,49 +1,49 @@
 {
-  "edition": "Midday",
-  "generated": "2026-12-05T17:35:00Z",
-  "title": "Midday Brief — Sat 5 Dec",
+  "edition": "Evening",
+  "generated": "2026-12-05T23:26:20Z",
+  "title": "Evening Brief — Sat 5 Dec",
   "stories": [
     {
-      "board": "US F-16 jet goes down near Hormuz",
-      "headline": "US fighter jet lost near the Strait of Hormuz, pilot rescued",
-      "what": "A US F-16 jet went down near the Strait of Hormuz (a narrow sea path near Iran) on Friday. The pilot was saved by a drone boat (a boat with no crew) and is fine.",
-      "why": "If Iran shot it down, it would be the first US F-16 lost in the war with Iran.",
-      "sides": "Some officials and right-leaning outlets say an Iranian missile likely hit it; Trump says nobody knows yet if it was hit or broke down.",
+      "board": "Iran says 5 oil tankers blew up",
+      "headline": "Iran says five oil tankers exploded and caught fire near Hormuz",
+      "what": "Iran's Revolutionary Guard (Iran's strongest military group) says five tankers blew up while moving oil on routes Iran had not allowed. Nobody outside Iran has confirmed the number, and the cause is unclear.",
+      "why": "Attacks on oil ships can push up fuel prices around the world, including in Canada.",
+      "sides": "No major disagreement: left, right and AP all say this is Iran's claim and cannot be checked yet.",
       "update": false,
       "sources": [
-        {"name": "CBS News", "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"},
-        {"name": "Daily Caller", "url": "https://dailycaller.com/2026/12/05/iran-downs-first-f-16-pilot-recovered-unharmed-iran-war/"},
-        {"name": "NewsNation", "url": "https://www.newsnationnow.com/us-news/military/f16-down-strait-of-hormuz-rescue-report/"}
+        {"name": "AP via WRTV", "url": "https://www.wrtv.com/news/politics/iran-claims-5-oil-tankers-have-exploded-and-other-mideast-news/"},
+        {"name": "Jerusalem Post", "url": "https://jpost.com/middle-east/iran-news/article-916815"},
+        {"name": "Raw Story", "url": "https://rawstory.com/iran-war-2678634411"}
       ]
     },
     {
-      "board": "Saudi coalition hits back at Yemen's Houthis",
-      "headline": "Saudi-led coalition launches strikes on Houthis after missile attack",
-      "what": "A Houthi missile hit a Saudi port pier on Farasan Island, with no one hurt. The Saudi-led coalition said it is starting a strong military response and told people to leave an oil site near Sanaa, Yemen's capital.",
-      "why": "The Houthis are backed by Iran, so the Iran war could spread further around the Red Sea.",
-      "sides": "No major disagreement on the facts; most details so far come from the Saudi side.",
+      "board": "Jewish group wants armed synagogue guards",
+      "headline": "B'nai Brith asks Ottawa to let synagogue guards carry guns",
+      "what": "B'nai Brith, a national Jewish group, asked the federal government to think about letting guards at synagogues carry guns. It points to more attacks on Jewish buildings across Canada.",
+      "why": "It shows how worried Jewish Canadians are about safety, right as Hanukkah begins.",
+      "sides": "No major disagreement reported yet; Ottawa has not given an answer.",
       "update": false,
       "sources": [
-        {"name": "Fox News", "url": "https://www.foxnews.com/world/saudi-led-coalition-launches-decisive-response-against-iran-backed-houthis-following-terrorist-acts"},
-        {"name": "Times of Israel", "url": "https://www.timesofisrael.com/liveblog_entry/saudi-led-coalition-in-yemen-announces-decisive-military-response-to-houthi-attacks/"},
-        {"name": "Arab News", "url": "https://www.arabnews.pk/saudi-arabia/coalition-launches-military-operation-against-houthis-amid-escalating-hostilities-3009058"}
+        {"name": "CTV News (Canadian Press)", "url": "https://www.ctvnews.ca/canada/article/jewish-group-bnai-brith-asks-ottawa-to-allow-synagogue-guards-to-carry-guns/"},
+        {"name": "Le Devoir", "url": "https://ledevoir.com/actualites/justice/1030391/association-juive-veut-gardes-synagogues-puissent-etre-armes"}
       ]
     },
     {
-      "board": "Eisenkot ends unity talks, plans government next week",
-      "headline": "Eisenkot says he will swear in a new Israeli government next week",
-      "what": "With his deadline almost over, Eisenkot says talks with Netanyahu are finished. He plans a Knesset (Israel's parliament) vote next week on an emergency government, even a temporary one.",
-      "why": "Change since this morning: the unity option with Netanyahu looks closed.",
-      "sides": "Eisenkot says he has the votes; Ynet says it is unclear he does, and Bennett has warned against rushing a minority government (one without a full majority).",
-      "update": true,
+      "board": "Carney wins big European unity prize",
+      "headline": "Carney to get the 2027 Charlemagne Prize from Europe",
+      "what": "Prime Minister Mark Carney was picked for the Charlemagne Prize, a famous German award for people who help bring Europe together. He is the first Canadian to win it.",
+      "why": "It shows Canada and Europe are working more closely together.",
+      "sides": "No major disagreement on the facts.",
+      "update": false,
       "sources": [
-        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/hy1xqixe7g"},
-        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/bk73k3gj7x"}
+        {"name": "CTV News", "url": "https://www.ctvnews.ca/politics/article/canadian-pm-carney-to-be-awarded-charlemagne-prize/"},
+        {"name": "CBC News", "url": "https://www.cbc.ca/news/politics/carney-charlemagne-prize-europe-eu-canada-unity-9.7449508"}
       ]
     }
   ],
   "quick_hits": [
-    "Saudi air defences stopped a Houthi missile aimed toward the Riyadh area, and a Riyadh alert was later cancelled (Times of Israel)."
+    "At a big meeting in Qatar, Qatar's leader said US-Iran peace talks are stuck, and Iran's foreign minister said the war made Iran stronger (AP, Euronews).",
+    "Hezbollah's leader in Lebanon hinted at bigger street protests after the government sent a weapons case to a special court (AP)."
   ],
-  "big_picture": "The Iran war is pulling in more places, while Israel's new government may finally take shape next week."
+  "big_picture": "The Iran war keeps squeezing the world's oil route, while Canada leans closer to Europe and Jewish Canadians push for more protection."
 }
