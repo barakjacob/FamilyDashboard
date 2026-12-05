@@ -1158,8 +1158,8 @@ function meCircleQueue(st) {
 function meCircleAct(kind) {
   var st = meLoad(), q = meCircleQueue(st); if (!q.length) return;
   var n = q.shift(), it = meCircleList().filter(function (x) { return x.name === n; })[0] || {};
-  if (kind === 'sent') {
-    meDay(st, meKey(Date.now())).circle = n;
+  if (kind === 'sent' || kind === 'recent') {
+    if (kind === 'sent') meDay(st, meKey(Date.now())).circle = n;   // "talked recently": to the back, but today's suggestion moves on
     q.splice(it.often ? Math.floor(q.length / 2) : q.length, 0, n);   // "often" people come around twice as fast
   } else {
     q.splice(Math.min(2, q.length), 0, n);                             // skip: back in a couple of turns
@@ -1170,7 +1170,7 @@ function meCircleLine(now) {
   var st = meLoad(), q = meCircleQueue(st); if (!q.length) return '';
   var today = (meDay(st, meKey(now)) || {}).circle;
   var inner = today ? '<span style="font-size: 16px">✓ Said hi to <b>' + esc(today) + '</b> today</span>' :
-    '<span style="font-size: 17px">Also say hi to: <b>' + esc(q[0]) + '</b></span><span class="row" style="gap: 8px">' + meBtn('Sent ✓', 'circleSent') + meBtn('Skip', 'circleSkip') + '</span>';
+    '<span style="font-size: 17px">Also say hi to: <b>' + esc(q[0]) + '</b></span><span class="row" style="gap: 8px">' + meBtn('Sent ✓', 'circleSent') + meBtn('Talked recently', 'circleRecent') + meBtn('Skip', 'circleSkip') + '</span>';
   return '<div class="row" style="justify-content: space-between; align-items: center; gap: 10px; margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line)">' + inner + '</div>';
 }
 
@@ -1332,6 +1332,7 @@ function meClick(e) {
   else if (a[0] === 'replyDone') meReplyDone();
   else if (a[0] === 'circleSent') meCircleAct('sent');
   else if (a[0] === 'circleSkip') meCircleAct('skip');
+  else if (a[0] === 'circleRecent') meCircleAct('recent');
   else if (a[0] === 'wrap') meWrap(a[1], a.slice(2).join('|'));
   else if (a[0] === 'minis') meWrap(a[1], '', true);
   else if (a[0] === 'lookback') meLookback();
