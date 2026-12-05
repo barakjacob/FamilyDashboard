@@ -1,64 +1,49 @@
 {
-  "edition": "Morning",
-  "generated": "2026-12-05T13:40:00Z",
-  "title": "Morning Brief — Sat 5 Dec",
+  "edition": "Midday",
+  "generated": "2026-12-05T17:35:00Z",
+  "title": "Midday Brief — Sat 5 Dec",
   "stories": [
     {
-      "board": "Israel: Eisenkot's government deadline hits this weekend",
-      "headline": "Eisenkot's time to form Israel's new government is almost up",
-      "what": "Eisenkot's 28 days to build a government run out this weekend. He says if he cannot get a big majority, he will set up a short emergency government (a temporary team to run the country) or go back to new elections.",
-      "why": "The next 48 hours decide who leads Israel, Eisenkot or Netanyahu.",
-      "sides": "Netanyahu keeps pushing a shared unity government; Eisenkot's side calls it a stalling trick. The religious party UTJ says its answer may come only after Shabbat or later.",
-      "update": true,
-      "sources": [
-        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/bklb9hxl7l"},
-        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/skpgg5h1xe"}
-      ]
-    },
-    {
-      "board": "Hackers stole 125,000 Canadian government files",
-      "headline": "Cyberattack on Canada's military export system called serious",
-      "what": "Hackers broke into a Global Affairs Canada system that handles permits to sell military goods abroad. About 125,000 files about 4,600 people and companies were affected, and officials think the hackers used AI tools.",
-      "why": "Secret business and defence information may be in the wrong hands, and Carney says Canada may hit back with its own cyber tools.",
-      "sides": "No major disagreement; officials say the attack is now contained, but nobody has said who did it.",
+      "board": "US F-16 jet goes down near Hormuz",
+      "headline": "US fighter jet lost near the Strait of Hormuz, pilot rescued",
+      "what": "A US F-16 jet went down near the Strait of Hormuz (a narrow sea path near Iran) on Friday. The pilot was saved by a drone boat (a boat with no crew) and is fine.",
+      "why": "If Iran shot it down, it would be the first US F-16 lost in the war with Iran.",
+      "sides": "Some officials and right-leaning outlets say an Iranian missile likely hit it; Trump says nobody knows yet if it was hit or broke down.",
       "update": false,
       "sources": [
-        {"name": "CBC News (via Yahoo Canada)", "url": "https://ca.news.yahoo.com/breach-government-military-export-system-213643643.html"},
-        {"name": "CBC News", "url": "https://www.cbc.ca/news/politics/ai-hack-government-websites-defence-export-control-system-9.7447074"},
-        {"name": "The Hacker News", "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html"}
+        {"name": "CBS News", "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"},
+        {"name": "Daily Caller", "url": "https://dailycaller.com/2026/12/05/iran-downs-first-f-16-pilot-recovered-unharmed-iran-war/"},
+        {"name": "NewsNation", "url": "https://www.newsnationnow.com/us-news/military/f16-down-strait-of-hormuz-rescue-report/"}
       ]
     },
     {
-      "board": "US shutdown fight centres on Iran war money",
-      "headline": "US Congress has until Dec. 11 to avoid another government shutdown",
-      "what": "US government money runs out next Friday. Some Democrats want to use the vote to limit the war with Iran, for example by banning new attacks without Congress saying yes.",
-      "why": "A shutdown (when parts of the government close) would be the fourth this term; the last one in November lasted 43 days.",
-      "sides": "Some Democrats say Congress must control the war; Republicans and groups like airlines want a deal to keep the government open first.",
-      "update": true,
-      "sources": [
-        {"name": "Yahoo News", "url": "https://www.yahoo.com/news/politics/article/with-a-government-shutdown-deadline-looming-congress-struggles-to-settle-a-dispute-over-iran-war-funding-222528763.html"},
-        {"name": "Washington Times", "url": "https://washingtontimes.com/news/2026/dec/3/negotiations-avert-shutdown-hinge-pausing-war-iran"},
-        {"name": "Spectrum News", "url": "https://spectrumlocalnews.com/nc/triad/politics/2026/12/03/government-shutdown-deadline-dec--11-iran-war-funding"}
-      ]
-    },
-    {
-      "board": "John Bolton gets six months in prison",
-      "headline": "Former Trump adviser John Bolton sentenced over secret papers",
-      "what": "John Bolton, who was President Trump's national security adviser (top helper on safety from other countries), got six months in prison for keeping and sharing classified (secret) material.",
-      "why": "It is rare for such a senior former official to go to prison over secret documents.",
-      "sides": "No major disagreement on the facts; news outlets across the spectrum reported the same sentence.",
+      "board": "Saudi coalition hits back at Yemen's Houthis",
+      "headline": "Saudi-led coalition launches strikes on Houthis after missile attack",
+      "what": "A Houthi missile hit a Saudi port pier on Farasan Island, with no one hurt. The Saudi-led coalition said it is starting a strong military response and told people to leave an oil site near Sanaa, Yemen's capital.",
+      "why": "The Houthis are backed by Iran, so the Iran war could spread further around the Red Sea.",
+      "sides": "No major disagreement on the facts; most details so far come from the Saudi side.",
       "update": false,
       "sources": [
-        {"name": "NBC News", "url": "https://www.nbcnews.com/politics/justice-department/former-white-house-national-security-adviser-john-bolton-sentenced-rcna612723"},
-        {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html"},
-        {"name": "NewsNation", "url": "https://www.newsnationnow.com/crime/john-bolton-sentenced-6-months/"}
+        {"name": "Fox News", "url": "https://www.foxnews.com/world/saudi-led-coalition-launches-decisive-response-against-iran-backed-houthis-following-terrorist-acts"},
+        {"name": "Times of Israel", "url": "https://www.timesofisrael.com/liveblog_entry/saudi-led-coalition-in-yemen-announces-decisive-military-response-to-houthi-attacks/"},
+        {"name": "Arab News", "url": "https://www.arabnews.pk/saudi-arabia/coalition-launches-military-operation-against-houthis-amid-escalating-hostilities-3009058"}
+      ]
+    },
+    {
+      "board": "Eisenkot ends unity talks, plans government next week",
+      "headline": "Eisenkot says he will swear in a new Israeli government next week",
+      "what": "With his deadline almost over, Eisenkot says talks with Netanyahu are finished. He plans a Knesset (Israel's parliament) vote next week on an emergency government, even a temporary one.",
+      "why": "Change since this morning: the unity option with Netanyahu looks closed.",
+      "sides": "Eisenkot says he has the votes; Ynet says it is unclear he does, and Bennett has warned against rushing a minority government (one without a full majority).",
+      "update": true,
+      "sources": [
+        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/hy1xqixe7g"},
+        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/bk73k3gj7x"}
       ]
     }
   ],
   "quick_hits": [
-    "Carney says Canada will miss its 2030 climate goals and will track yearly progress instead (CBC).",
-    "Bitcoin is still near a two-year low after dropping under 50,000 US dollars on Friday (CNBC).",
-    "Tonight Jewish families light the second Hanukkah candle; Toronto events are listed at UJA Federation (jewishtoronto.com)."
+    "Saudi air defences stopped a Houthi missile aimed toward the Riyadh area, and a Riyadh alert was later cancelled (Times of Israel)."
   ],
-  "big_picture": "A big weekend for Israel's next government, while Canada and the US deal with a hack and a money deadline."
+  "big_picture": "The Iran war is pulling in more places, while Israel's new government may finally take shape next week."
 }
