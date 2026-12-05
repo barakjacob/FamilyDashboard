@@ -1,61 +1,64 @@
 {
-  "edition": "Evening",
-  "generated": "2026-12-04T23:40:00Z",
-  "title": "Evening Brief — Fri 4 Dec",
+  "edition": "Morning",
+  "generated": "2026-12-05T13:40:00Z",
+  "title": "Morning Brief — Sat 5 Dec",
   "stories": [
     {
-      "board": "AI stocks tumble; Nvidia drops almost 8%",
-      "headline": "US stocks close sharply lower as Nvidia and other AI stocks fall",
-      "what": "The S&P 500 fell about 1.5 percent and the Nasdaq (a list of mostly tech stocks) about 2.4 percent. Nvidia dropped almost 8 percent after reports it will be late filing its quarterly report (a required money update).",
-      "why": "Worries that AI companies are earning less than hoped, plus a weak US jobs report, wiped out the week's gains.",
-      "sides": "No major disagreement: outlets on all sides called it a broad AI sell-off. Analysts note a late filing does not by itself mean anything is wrong.",
+      "board": "Israel: Eisenkot's government deadline hits this weekend",
+      "headline": "Eisenkot's time to form Israel's new government is almost up",
+      "what": "Eisenkot's 28 days to build a government run out this weekend. He says if he cannot get a big majority, he will set up a short emergency government (a temporary team to run the country) or go back to new elections.",
+      "why": "The next 48 hours decide who leads Israel, Eisenkot or Netanyahu.",
+      "sides": "Netanyahu keeps pushing a shared unity government; Eisenkot's side calls it a stalling trick. The religious party UTJ says its answer may come only after Shabbat or later.",
       "update": true,
       "sources": [
-        {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-plummet-openai-nvidia-drag-210308008.html"},
-        {"name": "Dallas Morning News (AP)", "url": "https://www.dallasnews.com/news/world/article/asian-shares-fall-after-us-stocks-zigzag-while-22563967.php"}
+        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/bklb9hxl7l"},
+        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/skpgg5h1xe"}
       ]
     },
     {
-      "board": "Bitcoin falls below $50,000, two-year low",
-      "headline": "Bitcoin drops under $50,000 for the first time in about two years",
-      "what": "Bitcoin (a digital money) fell sharply on Friday. Some investors fear new computers and AI could one day break the secret codes (encryption) that keep it safe.",
-      "why": "Many regular people own bitcoin, and big drops can cost them a lot of money fast.",
-      "sides": "No major disagreement on the fall; crypto fans say the code-breaking fear is overblown, while others say it is a real long-term risk.",
+      "board": "Hackers stole 125,000 Canadian government files",
+      "headline": "Cyberattack on Canada's military export system called serious",
+      "what": "Hackers broke into a Global Affairs Canada system that handles permits to sell military goods abroad. About 125,000 files about 4,600 people and companies were affected, and officials think the hackers used AI tools.",
+      "why": "Secret business and defence information may be in the wrong hands, and Carney says Canada may hit back with its own cyber tools.",
+      "sides": "No major disagreement; officials say the attack is now contained, but nobody has said who did it.",
       "update": false,
       "sources": [
-        {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html"},
-        {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-dives-below-50k-first-210621456.html"}
+        {"name": "CBC News (via Yahoo Canada)", "url": "https://ca.news.yahoo.com/breach-government-military-export-system-213643643.html"},
+        {"name": "CBC News", "url": "https://www.cbc.ca/news/politics/ai-hack-government-websites-defence-export-control-system-9.7447074"},
+        {"name": "The Hacker News", "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html"}
       ]
     },
     {
-      "board": "Netanyahu offers October 7 inquiry to Eisenkot",
-      "headline": "Netanyahu agrees for the first time to a state inquiry into October 7",
-      "what": "Netanyahu said he would accept a state commission of inquiry (an official investigation) into the October 7 attack, led by a judge both sides agree on. He also offered to pause his court changes and to go second in a shared prime minister job.",
-      "why": "Eisenkot's deadline to form a new government is Sunday, and this offer could lead to a unity government instead.",
-      "sides": "Netanyahu calls it a hard concession; Eisenkot's side has not yet answered, and right-wing ally Smotrich is urging lawmakers to break from Eisenkot.",
+      "board": "US shutdown fight centres on Iran war money",
+      "headline": "US Congress has until Dec. 11 to avoid another government shutdown",
+      "what": "US government money runs out next Friday. Some Democrats want to use the vote to limit the war with Iran, for example by banning new attacks without Congress saying yes.",
+      "why": "A shutdown (when parts of the government close) would be the fourth this term; the last one in November lasted 43 days.",
+      "sides": "Some Democrats say Congress must control the war; Republicans and groups like airlines want a deal to keep the government open first.",
       "update": true,
       "sources": [
-        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/bkhppnlxql"},
-        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/b1eh2yex7g"}
+        {"name": "Yahoo News", "url": "https://www.yahoo.com/news/politics/article/with-a-government-shutdown-deadline-looming-congress-struggles-to-settle-a-dispute-over-iran-war-funding-222528763.html"},
+        {"name": "Washington Times", "url": "https://washingtontimes.com/news/2026/dec/3/negotiations-avert-shutdown-hinge-pausing-war-iran"},
+        {"name": "Spectrum News", "url": "https://spectrumlocalnews.com/nc/triad/politics/2026/12/03/government-shutdown-deadline-dec--11-iran-war-funding"}
       ]
     },
     {
-      "board": "Fire at Russian nuclear lab kills five",
-      "headline": "Five workers killed at a secret Russian nuclear weapons research centre",
-      "what": "A fire at the nuclear research centre in Sarov, Russia, killed five workers. Officials say radiation (invisible energy that can harm people) levels are normal.",
-      "why": "Accidents at nuclear sites can be dangerous, and the UN nuclear watchdog (IAEA) has asked Russia for more facts.",
-      "sides": "No major disagreement; Russia says there is no danger to the public, while outside groups want more information.",
+      "board": "John Bolton gets six months in prison",
+      "headline": "Former Trump adviser John Bolton sentenced over secret papers",
+      "what": "John Bolton, who was President Trump's national security adviser (top helper on safety from other countries), got six months in prison for keeping and sharing classified (secret) material.",
+      "why": "It is rare for such a senior former official to go to prison over secret documents.",
+      "sides": "No major disagreement on the facts; news outlets across the spectrum reported the same sentence.",
       "update": false,
       "sources": [
-        {"name": "CBC News", "url": "https://www.cbc.ca/news/world/russia-nuclear-accident-workers-killed-9.7447695"},
-        {"name": "CBS News", "url": "https://www.cbsnews.com/news/russia-sarov-nuclear-facility-fire-five-deaths/"}
+        {"name": "NBC News", "url": "https://www.nbcnews.com/politics/justice-department/former-white-house-national-security-adviser-john-bolton-sentenced-rcna612723"},
+        {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html"},
+        {"name": "NewsNation", "url": "https://www.newsnationnow.com/crime/john-bolton-sentenced-6-months/"}
       ]
     }
   ],
   "quick_hits": [
-    "The US Congress has one week, until Dec. 11, to pass a budget and avoid a government shutdown; paying for the Iran war is the main fight (The Hill).",
-    "Toronto's main stock index (TSX) ended about flat, as gold and banks made up for tech losses (Stockhouse).",
-    "Hanukkah begins tonight; Prime Minister Carney sent holiday wishes to Jewish Canadians (PMO)."
+    "Carney says Canada will miss its 2030 climate goals and will track yearly progress instead (CBC).",
+    "Bitcoin is still near a two-year low after dropping under 50,000 US dollars on Friday (CNBC).",
+    "Tonight Jewish families light the second Hanukkah candle; Toronto events are listed at UJA Federation (jewishtoronto.com)."
   ],
-  "big_picture": "A rough Friday for tech money, while Israel's leaders race toward Sunday's government deadline."
+  "big_picture": "A big weekend for Israel's next government, while Canada and the US deal with a hack and a money deadline."
 }
