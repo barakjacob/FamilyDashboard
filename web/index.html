@@ -260,10 +260,21 @@ function parchBg() {
   var parch = document.querySelectorAll('.parch');
   for (var i = 0; i < parch.length; i++) parch[i].style.backgroundImage = useArt ? 'url(' + ART.parchment + ')' : 'none';
 }
+// Tap the night screen to open the normal board for 2 minutes (touching the board keeps it open)
+var PEEK_UNTIL = 0, PEEK_MS = 2 * 60 * 1000;
+var PEEK_READY = false;
+function peekSetup() {
+  if (PEEK_READY) return; PEEK_READY = true;
+  $('night').addEventListener('click', function () { PEEK_UNTIL = Date.now() + PEEK_MS; render(); meRender(true); });
+  ['touchstart', 'mousedown'].forEach(function (ev) {
+    $('day').addEventListener(ev, function () { if (PEEK_UNTIL > Date.now()) PEEK_UNTIL = Date.now() + PEEK_MS; }, { passive: true });
+  });
+  setInterval(function () { if (PEEK_UNTIL && Date.now() > PEEK_UNTIL) { PEEK_UNTIL = 0; render(); } }, 5000);
+}
 function render() {
   var now = Date.now();
   var mins = minutesOfDay(now);
-  var night = mins >= NIGHT_FROM || mins < NIGHT_TO;
+  var night = (mins >= NIGHT_FROM || mins < NIGHT_TO) && now > PEEK_UNTIL;
   if (night && typeof ME_PAGE !== 'undefined' && ME_PAGE) meGo(0);
   $('day').className = night ? 'hidden' : '';
   $('night').className = night ? '' : 'hidden';
@@ -1349,6 +1360,7 @@ function meInit() {
   meSwipeSetup();
 }
 
+peekSetup();
 // ============================================================ end Toronto add-ons
 
 // First run: ask for the board link.
