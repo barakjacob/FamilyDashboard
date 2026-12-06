@@ -1,49 +1,62 @@
 {
-  "edition": "Evening",
-  "generated": "2026-12-05T23:26:20Z",
-  "title": "Evening Brief — Sat 5 Dec",
+  "edition": "Morning",
+  "generated": "2026-12-06T13:40:00Z",
+  "title": "Morning Brief — Sun 6 Dec",
   "stories": [
     {
-      "board": "Iran says 5 oil tankers blew up",
-      "headline": "Iran says five oil tankers exploded and caught fire near Hormuz",
-      "what": "Iran's Revolutionary Guard (Iran's strongest military group) says five tankers blew up while moving oil on routes Iran had not allowed. Nobody outside Iran has confirmed the number, and the cause is unclear.",
-      "why": "Attacks on oil ships can push up fuel prices around the world, including in Canada.",
-      "sides": "No major disagreement: left, right and AP all say this is Iran's claim and cannot be checked yet.",
+      "board": "Eisenkot set to name Israel's new government",
+      "headline": "Gadi Eisenkot expected to tell Israel's president he has a new government",
+      "what": "Gadi Eisenkot, a former army chief who leads the centrist (middle-of-the-road) Yashar party, has until midnight tonight to form a government. He is expected to say today that he has one, and a swearing-in (official start) could come as soon as Monday.",
+      "why": "If it happens, Benjamin Netanyahu would no longer be prime minister of Israel.",
+      "sides": "Centre and left outlets call it a fragile coalition that could still fall apart; Netanyahu and the right attack Eisenkot for leaning on support from Arab parties.",
       "update": false,
       "sources": [
-        {"name": "AP via WRTV", "url": "https://www.wrtv.com/news/politics/iran-claims-5-oil-tankers-have-exploded-and-other-mideast-news/"},
-        {"name": "Jerusalem Post", "url": "https://jpost.com/middle-east/iran-news/article-916815"},
-        {"name": "Raw Story", "url": "https://rawstory.com/iran-war-2678634411"}
+        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/sk85epfgqg"},
+        {"name": "Jerusalem Post", "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917198"},
+        {"name": "Axios", "url": "https://www.axios.com/2026/12/03/eisenkot-new-government-netanyahu-bennett"}
       ]
     },
     {
-      "board": "Jewish group wants armed synagogue guards",
-      "headline": "B'nai Brith asks Ottawa to let synagogue guards carry guns",
-      "what": "B'nai Brith, a national Jewish group, asked the federal government to think about letting guards at synagogues carry guns. It points to more attacks on Jewish buildings across Canada.",
-      "why": "It shows how worried Jewish Canadians are about safety, right as Hanukkah begins.",
-      "sides": "No major disagreement reported yet; Ottawa has not given an answer.",
+      "board": "Bank of Canada likely to raise rates Wednesday",
+      "headline": "All big banks expect the Bank of Canada to raise interest rates on Dec. 9",
+      "what": "Canada's big banks now expect the Bank of Canada to raise its interest rate (the cost of borrowing money) by a quarter point on Wednesday, to fight rising prices. Strong November job numbers made this more likely.",
+      "why": "A hike would make mortgages, car loans and credit lines cost more for families.",
+      "sides": "No major disagreement about this week; banks do disagree on what happens in 2027.",
       "update": false,
       "sources": [
-        {"name": "CTV News (Canadian Press)", "url": "https://www.ctvnews.ca/canada/article/jewish-group-bnai-brith-asks-ottawa-to-allow-synagogue-guards-to-carry-guns/"},
-        {"name": "Le Devoir", "url": "https://ledevoir.com/actualites/justice/1030391/association-juive-veut-gardes-synagogues-puissent-etre-armes"}
+        {"name": "Money.ca", "url": "https://money.ca/news/economy/bank-of-canada-december-rate-hike-cibc-forecast"},
+        {"name": "National Observer", "url": "https://www.nationalobserver.com/2026/12/04/news/bank-canada-set-rate-hike-after-november-broke-ugly-streak-jobs-bmo"}
       ]
     },
     {
-      "board": "Carney wins big European unity prize",
-      "headline": "Carney to get the 2027 Charlemagne Prize from Europe",
-      "what": "Prime Minister Mark Carney was picked for the Charlemagne Prize, a famous German award for people who help bring Europe together. He is the first Canadian to win it.",
-      "why": "It shows Canada and Europe are working more closely together.",
-      "sides": "No major disagreement on the facts.",
+      "board": "Six federal byelections across Canada Monday",
+      "headline": "Voters in six ridings in Ontario, Quebec and Saskatchewan pick new MPs on Monday",
+      "what": "Byelections (special votes to fill empty seats in Parliament) happen Monday in six ridings, three of them in Quebec. Prime Minister Carney's Liberals hope to win more seats.",
+      "why": "The results show how much support Carney and the Conservatives under Pierre Poilievre really have.",
+      "sides": "No major disagreement on the facts; Liberals hope to grow their seat count, Conservatives aim to hold their ground.",
       "update": false,
       "sources": [
-        {"name": "CTV News", "url": "https://www.ctvnews.ca/politics/article/canadian-pm-carney-to-be-awarded-charlemagne-prize/"},
-        {"name": "CBC News", "url": "https://www.cbc.ca/news/politics/carney-charlemagne-prize-europe-eu-canada-unity-9.7449508"}
+        {"name": "CBC News", "url": "https://www.cbc.ca/news/politics/carney-byelections-saskatchewan-ontario-quebec-9.7404287"},
+        {"name": "The Globe and Mail", "url": "https://www.theglobeandmail.com/politics/article-mark-carney-federal-byelections-december-7-ontario-quebec-saskatchewan/"}
+      ]
+    },
+    {
+      "board": "Tunnel fire in China kills 26",
+      "headline": "Truck fire fills a highway tunnel with smoke in China, killing 26",
+      "what": "A truck's tires caught fire inside a traffic tunnel in Fujian province in China. Thick smoke trapped dozens of people, and 26 died.",
+      "why": "It is one of China's deadliest road disasters this year and raises questions about tunnel safety.",
+      "sides": "No major disagreement.",
+      "update": false,
+      "sources": [
+        {"name": "CBC News", "url": "https://www.cbc.ca/news/world/chinese-traffic-tunnel-fire-9.7449414"},
+        {"name": "NPR", "url": "https://www.ypradio.org/npr-news/2026-12-06/fire-breaks-out-in-chinese-traffic-tunnel-killing-26"}
       ]
     }
   ],
   "quick_hits": [
-    "At a big meeting in Qatar, Qatar's leader said US-Iran peace talks are stuck, and Iran's foreign minister said the war made Iran stronger (AP, Euronews).",
-    "Hezbollah's leader in Lebanon hinted at bigger street protests after the government sent a weapons case to a special court (AP)."
+    "Iran's army says one more tanker hit a sea mine and caught fire near the Strait of Hormuz; this has not been checked by anyone outside Iran (Daily Sabah, ANI).",
+    "Big week for money: the US Federal Reserve (America's central bank) decides on rates Wednesday, and new US price numbers come Thursday (Investing.com).",
+    "Hanukkah continues across Canada, with leaders sending holiday wishes to Jewish communities (PMO, CTV)."
   ],
-  "big_picture": "The Iran war keeps squeezing the world's oil route, while Canada leans closer to Europe and Jewish Canadians push for more protection."
+  "big_picture": "Israel may get a new leader for the first time in years, while Canadians brace for higher borrowing costs."
 }
