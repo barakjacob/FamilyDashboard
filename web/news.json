@@ -1,62 +1,35 @@
 {
-  "edition": "Morning",
-  "generated": "2026-12-06T13:40:00Z",
-  "title": "Morning Brief — Sun 6 Dec",
+  "edition": "Midday",
+  "generated": "2026-12-06T17:40:00Z",
+  "title": "Midday Brief — Sun 6 Dec",
   "stories": [
     {
-      "board": "Eisenkot set to name Israel's new government",
-      "headline": "Gadi Eisenkot expected to tell Israel's president he has a new government",
-      "what": "Gadi Eisenkot, a former army chief who leads the centrist (middle-of-the-road) Yashar party, has until midnight tonight to form a government. He is expected to say today that he has one, and a swearing-in (official start) could come as soon as Monday.",
-      "why": "If it happens, Benjamin Netanyahu would no longer be prime minister of Israel.",
-      "sides": "Centre and left outlets call it a fragile coalition that could still fall apart; Netanyahu and the right attack Eisenkot for leaning on support from Arab parties.",
-      "update": false,
+      "board": "Eisenkot delays Israel government announcement",
+      "headline": "Eisenkot holds off on telling Herzog he has a government",
+      "what": "Gadi Eisenkot planned to tell President Herzog at 3 p.m. that he has a government, but pushed it to this evening. Ultra-Orthodox (very religious Jewish) parties want a full army exemption for yeshiva (religious school) students.",
+      "why": "His deadline is midnight tonight; if he misses it he must ask Herzog for up to 14 more days.",
+      "sides": "No major disagreement on the facts; Eisenkot's allies say a deal is close, while his rivals say his coalition is shaky.",
+      "update": true,
       "sources": [
-        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/sk85epfgqg"},
-        {"name": "Jerusalem Post", "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917198"},
-        {"name": "Axios", "url": "https://www.axios.com/2026/12/03/eisenkot-new-government-netanyahu-bennett"}
+        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/hyghwjmxql"},
+        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/hkptlzzx7g"}
       ]
     },
     {
-      "board": "Bank of Canada likely to raise rates Wednesday",
-      "headline": "All big banks expect the Bank of Canada to raise interest rates on Dec. 9",
-      "what": "Canada's big banks now expect the Bank of Canada to raise its interest rate (the cost of borrowing money) by a quarter point on Wednesday, to fight rising prices. Strong November job numbers made this more likely.",
-      "why": "A hike would make mortgages, car loans and credit lines cost more for families.",
-      "sides": "No major disagreement about this week; banks do disagree on what happens in 2027.",
+      "board": "Russian attacks kill 13 across Ukraine",
+      "headline": "Russian drones and shells kill 13 people in Ukraine in one day",
+      "what": "Russian attacks killed 13 people and hurt 62 in several regions of Ukraine. One drone hit a crowd near a Christmas tree in Zaporizhzhia, hurting five, including two small children.",
+      "why": "It shows the war is still deadly for ordinary people as the holidays begin.",
+      "sides": "No major disagreement on the facts; Ukraine's President Zelensky called it an attack on children.",
       "update": false,
       "sources": [
-        {"name": "Money.ca", "url": "https://money.ca/news/economy/bank-of-canada-december-rate-hike-cibc-forecast"},
-        {"name": "National Observer", "url": "https://www.nationalobserver.com/2026/12/04/news/bank-canada-set-rate-hike-after-november-broke-ugly-streak-jobs-bmo"}
-      ]
-    },
-    {
-      "board": "Six federal byelections across Canada Monday",
-      "headline": "Voters in six ridings in Ontario, Quebec and Saskatchewan pick new MPs on Monday",
-      "what": "Byelections (special votes to fill empty seats in Parliament) happen Monday in six ridings, three of them in Quebec. Prime Minister Carney's Liberals hope to win more seats.",
-      "why": "The results show how much support Carney and the Conservatives under Pierre Poilievre really have.",
-      "sides": "No major disagreement on the facts; Liberals hope to grow their seat count, Conservatives aim to hold their ground.",
-      "update": false,
-      "sources": [
-        {"name": "CBC News", "url": "https://www.cbc.ca/news/politics/carney-byelections-saskatchewan-ontario-quebec-9.7404287"},
-        {"name": "The Globe and Mail", "url": "https://www.theglobeandmail.com/politics/article-mark-carney-federal-byelections-december-7-ontario-quebec-saskatchewan/"}
-      ]
-    },
-    {
-      "board": "Tunnel fire in China kills 26",
-      "headline": "Truck fire fills a highway tunnel with smoke in China, killing 26",
-      "what": "A truck's tires caught fire inside a traffic tunnel in Fujian province in China. Thick smoke trapped dozens of people, and 26 died.",
-      "why": "It is one of China's deadliest road disasters this year and raises questions about tunnel safety.",
-      "sides": "No major disagreement.",
-      "update": false,
-      "sources": [
-        {"name": "CBC News", "url": "https://www.cbc.ca/news/world/chinese-traffic-tunnel-fire-9.7449414"},
-        {"name": "NPR", "url": "https://www.ypradio.org/npr-news/2026-12-06/fire-breaks-out-in-chinese-traffic-tunnel-killing-26"}
+        {"name": "Kyiv Independent", "url": "https://kyivindependent.com/russian-attacks-kill-13-and-injure-62-over-past-day-as-drones-target-crowd-near-christmas-tree/"}
       ]
     }
   ],
   "quick_hits": [
-    "Iran's army says one more tanker hit a sea mine and caught fire near the Strait of Hormuz; this has not been checked by anyone outside Iran (Daily Sabah, ANI).",
-    "Big week for money: the US Federal Reserve (America's central bank) decides on rates Wednesday, and new US price numbers come Thursday (Investing.com).",
-    "Hanukkah continues across Canada, with leaders sending holiday wishes to Jewish communities (PMO, CTV)."
+    "Canada joins about 20 countries promising to board (stop and search) more of Russia's shadow fleet, old oil tankers that dodge sanctions (punishments) (Naval News, gCaptain).",
+    "Still coming: six Canadian byelections Monday and a likely Bank of Canada rate hike Wednesday."
   ],
-  "big_picture": "Israel may get a new leader for the first time in years, while Canadians brace for higher borrowing costs."
+  "big_picture": "Israel's new government is down to the wire tonight, while the war in Ukraine grinds on."
 }
