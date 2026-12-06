@@ -1,35 +1,51 @@
 {
-  "edition": "Midday",
-  "generated": "2026-12-06T17:40:00Z",
-  "title": "Midday Brief — Sun 6 Dec",
+  "edition": "Evening",
+  "generated": "2026-12-06T23:40:00Z",
+  "title": "Evening Brief — Sun 6 Dec",
   "stories": [
     {
-      "board": "Eisenkot delays Israel government announcement",
-      "headline": "Eisenkot holds off on telling Herzog he has a government",
-      "what": "Gadi Eisenkot planned to tell President Herzog at 3 p.m. that he has a government, but pushed it to this evening. Ultra-Orthodox (very religious Jewish) parties want a full army exemption for yeshiva (religious school) students.",
-      "why": "His deadline is midnight tonight; if he misses it he must ask Herzog for up to 14 more days.",
-      "sides": "No major disagreement on the facts; Eisenkot's allies say a deal is close, while his rivals say his coalition is shaky.",
+      "board": "Eisenkot forms Israel's new government",
+      "headline": "Eisenkot tells Herzog he has formed a government, with hours to spare",
+      "what": "Gadi Eisenkot told President Herzog tonight that he has formed Israel's next government, less than three hours before his deadline. The swearing-in (official start) is planned for Wednesday, but the ultra-Orthodox (very religious Jewish) UTJ party has still not fully signed on.",
+      "why": "If parliament approves it, Benjamin Netanyahu will no longer be prime minister.",
+      "sides": "Eisenkot's allies, like Yair Lapid, cheered; Netanyahu's Likud party says the coalition (team of parties) leans on Arab parties it calls terror supporters and says it will never accept it.",
       "update": true,
       "sources": [
-        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/hyghwjmxql"},
-        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/hkptlzzx7g"}
+        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/h1lglemgxx"},
+        {"name": "Times of Israel", "url": "https://www.timesofisrael.com/with-hours-to-spare-eisenkot-announces-he-has-formed-a-government-paving-the-way-to-oust-netanyahu"},
+        {"name": "Haaretz", "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-06/ty-article/.premium/likud-and-netanyahu-allies-attack-eisenkot-after-he-says-he-formed-a-government/000001a2-4ccb-d3d1-a3a3-efdbd7730000"}
       ]
     },
     {
-      "board": "Russian attacks kill 13 across Ukraine",
-      "headline": "Russian drones and shells kill 13 people in Ukraine in one day",
-      "what": "Russian attacks killed 13 people and hurt 62 in several regions of Ukraine. One drone hit a crowd near a Christmas tree in Zaporizhzhia, hurting five, including two small children.",
-      "why": "It shows the war is still deadly for ordinary people as the holidays begin.",
-      "sides": "No major disagreement on the facts; Ukraine's President Zelensky called it an attack on children.",
+      "board": "US jet downed by own side near Iran",
+      "headline": "US F-16 fighter jet went down after being targeted by another US aircraft",
+      "what": "The US military says an F-16 went down Friday near the Strait of Hormuz (the narrow sea path by Iran) after another American aircraft wrongly targeted it. The pilot jumped out safely and is in good condition.",
+      "why": "It shows how tense and confusing the fighting with Iran still is.",
+      "sides": "No major disagreement on the facts; the Pentagon now calls this 'incorrect targeting' instead of 'friendly fire'.",
       "update": false,
       "sources": [
-        {"name": "Kyiv Independent", "url": "https://kyivindependent.com/russian-attacks-kill-13-and-injure-62-over-past-day-as-drones-target-crowd-near-christmas-tree/"}
+        {"name": "AP via WSAW", "url": "https://www.wsaw.com/2026/12/06/us-military-says-f-16-went-down-mideast-after-incorrect-targeting-by-another-us-aircraft/"},
+        {"name": "Washington Examiner", "url": "https://www.washingtonexaminer.com/policy/defense/4824546/f-16-downed-incorrect-targeting-us-aircraft/"},
+        {"name": "The Hill", "url": "https://thehill.com/policy/defense/6262469-centcom-confirms-us-f16-friendly-fire/"}
+      ]
+    },
+    {
+      "board": "Tornadoes hit the US South",
+      "headline": "Tornadoes tear through Arkansas, Mississippi, Louisiana and Texas",
+      "what": "Twisters (tornadoes) damaged homes across the southern US today and hurt several people, some badly, in Siloam Springs, Arkansas. About 4.8 million people were under a tornado watch, and tens of thousands lost power.",
+      "why": "Big December tornadoes are unusual, and the storm is moving east toward Atlanta and Tennessee.",
+      "sides": "No major disagreement.",
+      "update": false,
+      "sources": [
+        {"name": "NBC News via Yahoo", "url": "https://www.yahoo.com/news/weather-news/article/twisters-batter-the-south-with-significant-damage-as-48-million-remain-under-tornado-watch-205932578.html"},
+        {"name": "Bay Area Brief (CBS, Weather.com)", "url": "https://thebayareabrief.com/articles/south-tornado-watches-louisiana-mississippi-alabama-dec-6-2026"}
       ]
     }
   ],
   "quick_hits": [
-    "Canada joins about 20 countries promising to board (stop and search) more of Russia's shadow fleet, old oil tankers that dodge sanctions (punishments) (Naval News, gCaptain).",
+    "Canada's army is sending a team to Rankin Inlet, Nunavut, to help fix ongoing power outages in the Arctic cold (CBC).",
+    "A new COVID variant (version of the virus) called Perijove is spreading in the US and many other countries this winter (Today, The Hill).",
     "Still coming: six Canadian byelections Monday and a likely Bank of Canada rate hike Wednesday."
   ],
-  "big_picture": "Israel's new government is down to the wire tonight, while the war in Ukraine grinds on."
+  "big_picture": "Israel is on the edge of a new leader after years of Netanyahu, while the US conflict with Iran keeps bringing surprises."
 }
