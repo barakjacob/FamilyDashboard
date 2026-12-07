@@ -1,38 +1,64 @@
 {
-  "edition": "Midday",
-  "generated": "2026-12-07T17:32:00Z",
-  "title": "Midday Brief — Mon 7 Dec",
+  "edition": "Evening",
+  "generated": "2026-12-07T23:45:00Z",
+  "title": "Evening Brief — Mon 7 Dec",
   "stories": [
     {
-      "board": "Nvidia and Tesla drag stocks down",
-      "headline": "Nvidia falls about 7 percent after a late report; Tesla slides too",
-      "what": "Nvidia, the giant AI chip maker, missed the deadline for its quarterly report and said its money controls (checks that keep the books honest) had serious weak spots. Its stock fell about 7 percent today, and Tesla fell about 11 percent at the open after its SpaceX merger talks ended.",
-      "why": "Both are huge companies held in many savings and retirement plans, so their drops pull the whole market down.",
-      "sides": "No major disagreement.",
-      "update": true,
+      "board": "US government could shut down Friday",
+      "headline": "Congress has until Friday night to pay for the US government",
+      "what": "US government money runs out at 11:59 p.m. Friday, December 11. Democrats want the new funding bill to block money for fighting Iran unless Congress votes to allow it. Today Trump warned a shutdown would force troops home from Asia, Europe and Africa and stop foreign aid.",
+      "why": "A shutdown (when many government offices close because there is no money) would hit workers, travel and services, and is tied to the war with Iran.",
+      "sides": "Republican leaders say Democrats are using the deadline as leverage (pressure) and want a clean bill; Democrats say Congress must approve any war. Some senators in both parties say a deal into March is taking shape.",
+      "update": false,
       "sources": [
-        {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-7-delayed-10-143400075.html"},
-        {"name": "Nasdaq", "url": "https://www.nasdaq.com/articles/nvidia-just-admitted-its-financial-controls-failed-and-delayed-its-10-q-heres-what"},
-        {"name": "The Next Web", "url": "https://thenextweb.com/news/nvidia-material-weaknesses-10-q-delay-puri-board-investigation"}
+        {"name": "Fox News", "url": "https://www.foxnews.com/politics/trump-warns-democrats-forcing-government-shutdown-would-trigger-overseas-troop-withdrawals-halt-foreign-aid"},
+        {"name": "HNGN", "url": "https://www.hngn.com/articles/274070/20261207/iran-war-limits-emerge-price-shutdown-deal.htm"},
+        {"name": "FinChannel", "url": "https://finchannel.com/government-shutdown-deadline-nears-as-congress-ties-funding-talks-to-iran-war-limits/144355/americas/white-house-en/2026/12/"}
       ]
     },
     {
-      "board": "Schumer to retire from Senate after 2028",
-      "headline": "Top Senate Democrat Chuck Schumer will not run again in 2028",
-      "what": "Chuck Schumer, 76, the leader of Democrats in the US Senate, said he will not seek re-election in 2028. He said he wants to leave on his own terms after almost 50 years in Congress.",
-      "why": "It starts a race to replace one of the most powerful Democrats in America.",
+      "board": "Israel fight over Iran strike claim",
+      "headline": "Defense minister says Eisenkot rushed his government to stop an Iran strike; Herzog denies it",
+      "what": "Defense Minister Israel Katz said Gadi Eisenkot hurried to announce his new government to block a joint Israel-US strike on Iran, and that President Herzog had asked him to wait. Herzog's office said that is not true, and Eisenkot's party called it a lie. The Knesset (Israel's parliament) must vote on the new government by Monday, December 14; Eisenkot aims for Thursday.",
+      "why": "It decides who leads Israel, and the fight now touches a possible attack on Iran.",
+      "sides": "Netanyahu's camp says Eisenkot put politics before security; Eisenkot's side says he supports joint action against Iran and the claim is false.",
+      "update": true,
+      "sources": [
+        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/bycjnxegxg"},
+        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/hjmkmk4lqg"},
+        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/sk5yfi4xql"}
+      ]
+    },
+    {
+      "board": "AI found weak spots in internet locks",
+      "headline": "OpenAI and Anthropic say their AI found flaws in some internet encryption",
+      "what": "Unreleased AI models at both companies separately found weaknesses in some of the math that keeps internet data secret (encryption). They say there is no immediate danger, newer post-quantum standards (new locks built for future super-computers) are not affected, and they told the US government.",
+      "why": "Banks, shopping and messages all rely on these locks, so big tech firms are now rushing to switch to newer ones.",
       "sides": "No major disagreement.",
       "update": false,
       "sources": [
-        {"name": "Fox News", "url": "https://www.foxnews.com/politics/chuck-schumer-retire-2028-nearly-50-years-congress"},
-        {"name": "CBS News", "url": "https://www.cbsnews.com/news/chuck-schumer-retiring-2028-senate-democrats/"},
-        {"name": "The Hill", "url": "https://thehill.com/homenews/senate/6261878-chuck-schumer-announces-retirement/"}
+        {"name": "Forbes", "url": "https://www.forbes.com/sites/jonmarkman/2026/12/07/openai-and-anthropic-confirm-ai-found-flaws-in-internet-cryptography/"},
+        {"name": "Latin Times", "url": "https://www.latintimes.com/nsa-ai-cryptography-research-limits-602327"},
+        {"name": "TokenPost", "url": "https://tokenpost.com/news/technology/70587"}
+      ]
+    },
+    {
+      "board": "US measles cases highest since 1991",
+      "headline": "CDC warns about measles as US cases near 7,000 this year",
+      "what": "The CDC (the US health agency) put out a health warning after more measles deaths, including children in New York and Indiana. There have been nearly 7,000 cases in 2026, the most in one year since 1991.",
+      "why": "Measles spreads very easily, and holiday travel could spread it more; the MMR vaccine protects against it.",
+      "sides": "No major disagreement on the numbers; critics fault Health Secretary RFK Jr.'s handling of the outbreak, and he pushes back.",
+      "update": false,
+      "sources": [
+        {"name": "AHA News", "url": "https://www.aha.org/news/headline/2026-12-07-cdc-issues-health-advisory-after-two-more-us-measles-deaths-reported"},
+        {"name": "Townhall", "url": "https://townhall.com/news/frank-camp/2026/12/05/cdc-warns-of-holiday-measles-surge-as-rfk-jr-pushes-back-on-outbreak-criticism-n2687566"}
       ]
     }
   ],
   "quick_hits": [
-    "Israel: Eisenkot says he will swear in his government even without the ultra-Orthodox UTJ party; the vote is still expected Thursday at the earliest (Ynetnews, JNS).",
-    "Big Wednesday ahead: both the US Federal Reserve and the Bank of Canada announce interest rate decisions (StockTitan, Canadian Press)."
+    "Stocks closed lower: Nasdaq down 1.5 percent, S&P 500 down 1 percent, Dow down 0.7 percent; Tesla fell about 10 percent and Nvidia about 6 percent (AP, Kiplinger).",
+    "Toronto Police held their sixth yearly menorah lighting; Jewish leaders asked the city to make it safe for every family to show a menorah in the window (JNS).",
+    "Results from Canada's six byelections come in tonight after polls close."
   ],
-  "big_picture": "A rough day for big tech stocks, with interest rate decisions and Israel's government vote still coming later this week."
+  "big_picture": "A tense week: a US shutdown deadline Friday, Israel's government vote by next Monday, and rate decisions in Canada and the US on Wednesday."
 }
