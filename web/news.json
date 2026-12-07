@@ -1,51 +1,51 @@
 {
-  "edition": "Evening",
-  "generated": "2026-12-06T23:40:00Z",
-  "title": "Evening Brief — Sun 6 Dec",
+  "edition": "Morning",
+  "generated": "2026-12-07T13:40:00Z",
+  "title": "Morning Brief — Mon 7 Dec",
   "stories": [
     {
-      "board": "Eisenkot forms Israel's new government",
-      "headline": "Eisenkot tells Herzog he has formed a government, with hours to spare",
-      "what": "Gadi Eisenkot told President Herzog tonight that he has formed Israel's next government, less than three hours before his deadline. The swearing-in (official start) is planned for Wednesday, but the ultra-Orthodox (very religious Jewish) UTJ party has still not fully signed on.",
-      "why": "If parliament approves it, Benjamin Netanyahu will no longer be prime minister.",
-      "sides": "Eisenkot's allies, like Yair Lapid, cheered; Netanyahu's Likud party says the coalition (team of parties) leans on Arab parties it calls terror supporters and says it will never accept it.",
+      "board": "Israel's new government start pushed to Thursday",
+      "headline": "Eisenkot's government will not be sworn in before Thursday",
+      "what": "Gadi Eisenkot formed a government last night, but the swearing-in (official start) is now expected Thursday at the earliest, not Wednesday. Talks with the ultra-Orthodox (very religious Jewish) UTJ party are still going, and UTJ reportedly warned it could vote against him if he moves ahead without a deal.",
+      "why": "The vote in parliament decides whether Netanyahu stops being prime minister.",
+      "sides": "Supporters like J Street call it a historic chance to turn the page; critics like Likud and the ZOA say leaning on Arab parties is dangerous.",
       "update": true,
       "sources": [
-        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/h1lglemgxx"},
-        {"name": "Times of Israel", "url": "https://www.timesofisrael.com/with-hours-to-spare-eisenkot-announces-he-has-formed-a-government-paving-the-way-to-oust-netanyahu"},
-        {"name": "Haaretz", "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-06/ty-article/.premium/likud-and-netanyahu-allies-attack-eisenkot-after-he-says-he-formed-a-government/000001a2-4ccb-d3d1-a3a3-efdbd7730000"}
+        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/hjmkmk4lqg"},
+        {"name": "Times of Israel", "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-government-wont-be-sworn-in-before-thursday-reports-say"},
+        {"name": "Haaretz", "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-07/ty-article/.premium/eisenkot-government-not-expected-to-be-sworn-in-before-thursday/000001a2-4fd7-dd6d-adb6-6fffbb700000"}
       ]
     },
     {
-      "board": "US jet downed by own side near Iran",
-      "headline": "US F-16 fighter jet went down after being targeted by another US aircraft",
-      "what": "The US military says an F-16 went down Friday near the Strait of Hormuz (the narrow sea path by Iran) after another American aircraft wrongly targeted it. The pilot jumped out safely and is in good condition.",
-      "why": "It shows how tense and confusing the fighting with Iran still is.",
-      "sides": "No major disagreement on the facts; the Pentagon now calls this 'incorrect targeting' instead of 'friendly fire'.",
-      "update": false,
-      "sources": [
-        {"name": "AP via WSAW", "url": "https://www.wsaw.com/2026/12/06/us-military-says-f-16-went-down-mideast-after-incorrect-targeting-by-another-us-aircraft/"},
-        {"name": "Washington Examiner", "url": "https://www.washingtonexaminer.com/policy/defense/4824546/f-16-downed-incorrect-targeting-us-aircraft/"},
-        {"name": "The Hill", "url": "https://thehill.com/policy/defense/6262469-centcom-confirms-us-f16-friendly-fire/"}
-      ]
-    },
-    {
-      "board": "Tornadoes hit the US South",
-      "headline": "Tornadoes tear through Arkansas, Mississippi, Louisiana and Texas",
-      "what": "Twisters (tornadoes) damaged homes across the southern US today and hurt several people, some badly, in Siloam Springs, Arkansas. About 4.8 million people were under a tornado watch, and tens of thousands lost power.",
-      "why": "Big December tornadoes are unusual, and the storm is moving east toward Atlanta and Tennessee.",
+      "board": "Canadians vote in six byelections today",
+      "headline": "Six federal byelections in Ontario, Quebec and Saskatchewan",
+      "what": "Voters in six ridings (voting areas), including Scarborough North and Brantford–Brant South in Ontario, pick new MPs today. The results will not change the Liberals' majority (more than half the seats).",
+      "why": "They are a test of how voters feel about each party leader, especially Pierre Poilievre and new NDP leader Avi Lewis.",
       "sides": "No major disagreement.",
       "update": false,
       "sources": [
-        {"name": "NBC News via Yahoo", "url": "https://www.yahoo.com/news/weather-news/article/twisters-batter-the-south-with-significant-damage-as-48-million-remain-under-tornado-watch-205932578.html"},
-        {"name": "Bay Area Brief (CBS, Weather.com)", "url": "https://thebayareabrief.com/articles/south-tornado-watches-louisiana-mississippi-alabama-dec-6-2026"}
+        {"name": "CP24 (Canadian Press)", "url": "https://www.cp24.com/news/canada/2026/12/07/voters-head-to-polls-in-six-byelections-with-tests-for-all-leaders-on-the-ballot/"},
+        {"name": "National Observer", "url": "https://www.nationalobserver.com/2026/12/07/news/voters-head-polls-six-byelections-tests-all-leaders-ballot"}
+      ]
+    },
+    {
+      "board": "Tesla and SpaceX call off giant merger",
+      "headline": "Tesla and SpaceX end talks to join into one company",
+      "what": "Elon Musk's two companies said this morning they could not agree on terms, especially valuation (how much each is worth). Tesla's stock fell about 9 to 11 percent before the market opened.",
+      "why": "It would have been the biggest company deal ever, and many people own Tesla shares through savings plans.",
+      "sides": "No major disagreement.",
+      "update": false,
+      "sources": [
+        {"name": "Fox Business", "url": "https://www.foxbusiness.com/markets/tesla-spacex-end-talks-combine-companies-over-core-disagreement"},
+        {"name": "NBC News", "url": "https://www.nbcnews.com/business/corporations/tesla-spacex-end-merger-talks-largest-deal-time-rcna613248"},
+        {"name": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-07/tesla-ends-talks-to-combine-with-spacex-unable-to-agree-terms"}
       ]
     }
   ],
   "quick_hits": [
-    "Canada's army is sending a team to Rankin Inlet, Nunavut, to help fix ongoing power outages in the Arctic cold (CBC).",
-    "A new COVID variant (version of the virus) called Perijove is spreading in the US and many other countries this winter (Today, The Hill).",
-    "Still coming: six Canadian byelections Monday and a likely Bank of Canada rate hike Wednesday."
+    "PM Carney meets the premiers in Mississauga today about removing trade barriers between provinces (Canadian Press).",
+    "The Bank of Canada is expected to raise its key interest rate to 2.75 percent on Wednesday (CTV).",
+    "Arkansas declared a state of emergency after weekend tornadoes; the storms are moving east (NBC, ABC)."
   ],
-  "big_picture": "Israel is on the edge of a new leader after years of Netanyahu, while the US conflict with Iran keeps bringing surprises."
+  "big_picture": "A busy week of votes: Canadian byelections today, a rate decision Wednesday, and Israel's new government as soon as Thursday."
 }
