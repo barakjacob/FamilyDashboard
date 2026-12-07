@@ -1,51 +1,38 @@
 {
-  "edition": "Morning",
-  "generated": "2026-12-07T13:40:00Z",
-  "title": "Morning Brief — Mon 7 Dec",
+  "edition": "Midday",
+  "generated": "2026-12-07T17:32:00Z",
+  "title": "Midday Brief — Mon 7 Dec",
   "stories": [
     {
-      "board": "Israel's new government start pushed to Thursday",
-      "headline": "Eisenkot's government will not be sworn in before Thursday",
-      "what": "Gadi Eisenkot formed a government last night, but the swearing-in (official start) is now expected Thursday at the earliest, not Wednesday. Talks with the ultra-Orthodox (very religious Jewish) UTJ party are still going, and UTJ reportedly warned it could vote against him if he moves ahead without a deal.",
-      "why": "The vote in parliament decides whether Netanyahu stops being prime minister.",
-      "sides": "Supporters like J Street call it a historic chance to turn the page; critics like Likud and the ZOA say leaning on Arab parties is dangerous.",
+      "board": "Nvidia and Tesla drag stocks down",
+      "headline": "Nvidia falls about 7 percent after a late report; Tesla slides too",
+      "what": "Nvidia, the giant AI chip maker, missed the deadline for its quarterly report and said its money controls (checks that keep the books honest) had serious weak spots. Its stock fell about 7 percent today, and Tesla fell about 11 percent at the open after its SpaceX merger talks ended.",
+      "why": "Both are huge companies held in many savings and retirement plans, so their drops pull the whole market down.",
+      "sides": "No major disagreement.",
       "update": true,
       "sources": [
-        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/hjmkmk4lqg"},
-        {"name": "Times of Israel", "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-government-wont-be-sworn-in-before-thursday-reports-say"},
-        {"name": "Haaretz", "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-07/ty-article/.premium/eisenkot-government-not-expected-to-be-sworn-in-before-thursday/000001a2-4fd7-dd6d-adb6-6fffbb700000"}
+        {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-7-delayed-10-143400075.html"},
+        {"name": "Nasdaq", "url": "https://www.nasdaq.com/articles/nvidia-just-admitted-its-financial-controls-failed-and-delayed-its-10-q-heres-what"},
+        {"name": "The Next Web", "url": "https://thenextweb.com/news/nvidia-material-weaknesses-10-q-delay-puri-board-investigation"}
       ]
     },
     {
-      "board": "Canadians vote in six byelections today",
-      "headline": "Six federal byelections in Ontario, Quebec and Saskatchewan",
-      "what": "Voters in six ridings (voting areas), including Scarborough North and Brantford–Brant South in Ontario, pick new MPs today. The results will not change the Liberals' majority (more than half the seats).",
-      "why": "They are a test of how voters feel about each party leader, especially Pierre Poilievre and new NDP leader Avi Lewis.",
+      "board": "Schumer to retire from Senate after 2028",
+      "headline": "Top Senate Democrat Chuck Schumer will not run again in 2028",
+      "what": "Chuck Schumer, 76, the leader of Democrats in the US Senate, said he will not seek re-election in 2028. He said he wants to leave on his own terms after almost 50 years in Congress.",
+      "why": "It starts a race to replace one of the most powerful Democrats in America.",
       "sides": "No major disagreement.",
       "update": false,
       "sources": [
-        {"name": "CP24 (Canadian Press)", "url": "https://www.cp24.com/news/canada/2026/12/07/voters-head-to-polls-in-six-byelections-with-tests-for-all-leaders-on-the-ballot/"},
-        {"name": "National Observer", "url": "https://www.nationalobserver.com/2026/12/07/news/voters-head-polls-six-byelections-tests-all-leaders-ballot"}
-      ]
-    },
-    {
-      "board": "Tesla and SpaceX call off giant merger",
-      "headline": "Tesla and SpaceX end talks to join into one company",
-      "what": "Elon Musk's two companies said this morning they could not agree on terms, especially valuation (how much each is worth). Tesla's stock fell about 9 to 11 percent before the market opened.",
-      "why": "It would have been the biggest company deal ever, and many people own Tesla shares through savings plans.",
-      "sides": "No major disagreement.",
-      "update": false,
-      "sources": [
-        {"name": "Fox Business", "url": "https://www.foxbusiness.com/markets/tesla-spacex-end-talks-combine-companies-over-core-disagreement"},
-        {"name": "NBC News", "url": "https://www.nbcnews.com/business/corporations/tesla-spacex-end-merger-talks-largest-deal-time-rcna613248"},
-        {"name": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-07/tesla-ends-talks-to-combine-with-spacex-unable-to-agree-terms"}
+        {"name": "Fox News", "url": "https://www.foxnews.com/politics/chuck-schumer-retire-2028-nearly-50-years-congress"},
+        {"name": "CBS News", "url": "https://www.cbsnews.com/news/chuck-schumer-retiring-2028-senate-democrats/"},
+        {"name": "The Hill", "url": "https://thehill.com/homenews/senate/6261878-chuck-schumer-announces-retirement/"}
       ]
     }
   ],
   "quick_hits": [
-    "PM Carney meets the premiers in Mississauga today about removing trade barriers between provinces (Canadian Press).",
-    "The Bank of Canada is expected to raise its key interest rate to 2.75 percent on Wednesday (CTV).",
-    "Arkansas declared a state of emergency after weekend tornadoes; the storms are moving east (NBC, ABC)."
+    "Israel: Eisenkot says he will swear in his government even without the ultra-Orthodox UTJ party; the vote is still expected Thursday at the earliest (Ynetnews, JNS).",
+    "Big Wednesday ahead: both the US Federal Reserve and the Bank of Canada announce interest rate decisions (StockTitan, Canadian Press)."
   ],
-  "big_picture": "A busy week of votes: Canadian byelections today, a rate decision Wednesday, and Israel's new government as soon as Thursday."
+  "big_picture": "A rough day for big tech stocks, with interest rate decisions and Israel's government vote still coming later this week."
 }
