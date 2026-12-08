@@ -1,64 +1,67 @@
 {
-  "edition": "Evening",
-  "generated": "2026-12-07T23:45:00Z",
-  "title": "Evening Brief — Mon 7 Dec",
+  "edition": "Morning",
+  "generated": "2026-12-08T13:25:32Z",
+  "title": "Morning Brief — Tue 8 Dec",
   "stories": [
     {
-      "board": "US government could shut down Friday",
-      "headline": "Congress has until Friday night to pay for the US government",
-      "what": "US government money runs out at 11:59 p.m. Friday, December 11. Democrats want the new funding bill to block money for fighting Iran unless Congress votes to allow it. Today Trump warned a shutdown would force troops home from Asia, Europe and Africa and stop foreign aid.",
-      "why": "A shutdown (when many government offices close because there is no money) would hit workers, travel and services, and is tied to the war with Iran.",
-      "sides": "Republican leaders say Democrats are using the deadline as leverage (pressure) and want a clean bill; Democrats say Congress must approve any war. Some senators in both parties say a deal into March is taking shape.",
+      "board": "Liberals take two seats in byelections",
+      "headline": "Carney's Liberals win two new seats in Monday's byelections",
+      "what": "Canada held six byelections (special votes to fill empty seats) on Monday. The Liberals took Brantford-Brant South in Ontario from the Conservatives and Saint-Hyacinthe-Bagot-Acton in Quebec from the Bloc Quebecois. The NDP kept its Montreal seat, and the Conservatives led early in Yorkton-Melville, Saskatchewan.",
+      "why": "Winning seats from other parties gives Carney more strength in Parliament and is a warning sign for Conservative leader Pierre Poilievre.",
+      "sides": "No major disagreement on the results; reports call Brantford a blow to Poilievre, who has said he will still lead his party into the next election.",
       "update": false,
       "sources": [
-        {"name": "Fox News", "url": "https://www.foxnews.com/politics/trump-warns-democrats-forcing-government-shutdown-would-trigger-overseas-troop-withdrawals-halt-foreign-aid"},
-        {"name": "HNGN", "url": "https://www.hngn.com/articles/274070/20261207/iran-war-limits-emerge-price-shutdown-deal.htm"},
-        {"name": "FinChannel", "url": "https://finchannel.com/government-shutdown-deadline-nears-as-congress-ties-funding-talks-to-iran-war-limits/144355/americas/white-house-en/2026/12/"}
+        {
+          "name": "Global News (Canadian Press)",
+          "url": "https://globalnews.ca/news/12183250/byelections-2026-results/"
+        }
       ]
     },
     {
-      "board": "Israel fight over Iran strike claim",
-      "headline": "Defense minister says Eisenkot rushed his government to stop an Iran strike; Herzog denies it",
-      "what": "Defense Minister Israel Katz said Gadi Eisenkot hurried to announce his new government to block a joint Israel-US strike on Iran, and that President Herzog had asked him to wait. Herzog's office said that is not true, and Eisenkot's party called it a lie. The Knesset (Israel's parliament) must vote on the new government by Monday, December 14; Eisenkot aims for Thursday.",
-      "why": "It decides who leads Israel, and the fight now touches a possible attack on Iran.",
-      "sides": "Netanyahu's camp says Eisenkot put politics before security; Eisenkot's side says he supports joint action against Iran and the claim is false.",
+      "board": "US shutdown deal taking shape, not done",
+      "headline": "A possible deal to keep the US government open is taking shape, but it is not done",
+      "what": "US government money runs out Friday night. Some senators are working on a deal that would stop money for offensive (attacking) operations against Iran, plus extra money to refill weapons stocks. No written deal yet, and the White House has not said if Trump would sign it.",
+      "why": "Without a deal, many government offices close, and the fight is tied to the war with Iran.",
+      "sides": "Some Democrats and Republican Sen. Josh Hawley call the idea workable; Speaker Mike Johnson does not want to tie the president's hands and House Republicans want a clean bill. Trump warns a shutdown would pull troops home.",
       "update": true,
       "sources": [
-        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/bycjnxegxg"},
-        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/hjmkmk4lqg"},
-        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/sk5yfi4xql"}
+        {
+          "name": "USA Today (via Yahoo)",
+          "url": "https://www.yahoo.com/news/politics/articles/lawmakers-race-reach-deal-iran-100817061.html"
+        },
+        {
+          "name": "Just Security",
+          "url": "https://www.justsecurity.org/177080/early-edition-december-8-2026/"
+        }
       ]
     },
     {
-      "board": "AI found weak spots in internet locks",
-      "headline": "OpenAI and Anthropic say their AI found flaws in some internet encryption",
-      "what": "Unreleased AI models at both companies separately found weaknesses in some of the math that keeps internet data secret (encryption). They say there is no immediate danger, newer post-quantum standards (new locks built for future super-computers) are not affected, and they told the US government.",
-      "why": "Banks, shopping and messages all rely on these locks, so big tech firms are now rushing to switch to newer ones.",
-      "sides": "No major disagreement.",
-      "update": false,
+      "board": "Eisenkot gains ultra-Orthodox help before Thursday vote",
+      "headline": "A key rabbi steps aside, helping Eisenkot's bid to replace Netanyahu",
+      "what": "A senior ultra-Orthodox (very strictly religious) rabbi who opposed joining Eisenkot's government said he will follow another rabbi who supports joining. Talks with the UTJ party are moving ahead but nothing is signed. The Knesset (Israel's parliament) is expected to vote Thursday.",
+      "why": "Eisenkot likely needs these votes to win; if he fails, Netanyahu could get another chance.",
+      "sides": "Eisenkot's camp and UTJ sources say talks are making big progress; a Ynetnews analysis warns that giving in on army-service exemptions for religious students could anger his own voters.",
+      "update": true,
       "sources": [
-        {"name": "Forbes", "url": "https://www.forbes.com/sites/jonmarkman/2026/12/07/openai-and-anthropic-confirm-ai-found-flaws-in-internet-cryptography/"},
-        {"name": "Latin Times", "url": "https://www.latintimes.com/nsa-ai-cryptography-research-limits-602327"},
-        {"name": "TokenPost", "url": "https://tokenpost.com/news/technology/70587"}
-      ]
-    },
-    {
-      "board": "US measles cases highest since 1991",
-      "headline": "CDC warns about measles as US cases near 7,000 this year",
-      "what": "The CDC (the US health agency) put out a health warning after more measles deaths, including children in New York and Indiana. There have been nearly 7,000 cases in 2026, the most in one year since 1991.",
-      "why": "Measles spreads very easily, and holiday travel could spread it more; the MMR vaccine protects against it.",
-      "sides": "No major disagreement on the numbers; critics fault Health Secretary RFK Jr.'s handling of the outbreak, and he pushes back.",
-      "update": false,
-      "sources": [
-        {"name": "AHA News", "url": "https://www.aha.org/news/headline/2026-12-07-cdc-issues-health-advisory-after-two-more-us-measles-deaths-reported"},
-        {"name": "Townhall", "url": "https://townhall.com/news/frank-camp/2026/12/05/cdc-warns-of-holiday-measles-surge-as-rfk-jr-pushes-back-on-outbreak-criticism-n2687566"}
+        {
+          "name": "Ynetnews",
+          "url": "https://www.ynetnews.com/article/b1uhxehx7g"
+        },
+        {
+          "name": "Ynetnews",
+          "url": "https://www.ynetnews.com/article/rjyhqongxg"
+        },
+        {
+          "name": "Ynetnews",
+          "url": "https://www.ynetnews.com/opinions-analysis/article/s1xlgesemg"
+        }
       ]
     }
   ],
   "quick_hits": [
-    "Stocks closed lower: Nasdaq down 1.5 percent, S&P 500 down 1 percent, Dow down 0.7 percent; Tesla fell about 10 percent and Nvidia about 6 percent (AP, Kiplinger).",
-    "Toronto Police held their sixth yearly menorah lighting; Jewish leaders asked the city to make it safe for every family to show a menorah in the window (JNS).",
-    "Results from Canada's six byelections come in tonight after polls close."
+    "US stock futures are up this morning after two days of tech selling; the Federal Reserve (the US central bank) announces its interest rate decision Wednesday (Yahoo Finance).",
+    "CNN reports, via Ynetnews, that the US military called off a big planned Iran operation days before it was to start; the US military says it remains ready for any mission.",
+    "Israel's army sees no urgent need to strike Iran right now, but its chief wants a joint attack with the US as soon as possible (Ynetnews)."
   ],
-  "big_picture": "A tense week: a US shutdown deadline Friday, Israel's government vote by next Monday, and rate decisions in Canada and the US on Wednesday."
+  "big_picture": "Today is about who holds power: Carney grows stronger in Canada, Eisenkot races for votes in Israel, and the US Congress has four days to agree on money and the Iran war."
 }
