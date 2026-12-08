@@ -1,49 +1,50 @@
 {
-  "edition": "Midday",
-  "generated": "2026-12-08T17:26:30Z",
-  "title": "Midday Brief — Tue 8 Dec",
+  "edition": "Evening",
+  "generated": "2026-12-08T23:25:39Z",
+  "title": "Evening Brief — Tue 8 Dec",
   "stories": [
     {
-      "board": "Byelections final: Liberals up two, lose Montreal",
-      "headline": "Final byelection count: Liberals win two seats but lose one in Montreal to the NDP",
-      "what": "Correction to this morning: the NDP won both Montreal seats, including one the Liberals held for 10 years. The Liberals still took two seats from the Conservatives and the Bloc, and the Conservatives kept Yorkton-Melville in Saskatchewan.",
-      "why": "Carney's party is still a bit stronger, but losing in Montreal shows some voters are unhappy.",
-      "sides": "No major disagreement on the results; Carney says he accepts them with gratitude and humility and that there are lessons to learn, after being asked about his new climate direction.",
+      "board": "Netanyahu vows fight as Eisenkot vote nears",
+      "headline": "Netanyahu calls for protests as Eisenkot gets close to replacing him",
+      "what": "Gadi Eisenkot says he has formed a government, and the Knesset (Israel's parliament) may vote Thursday or Sunday. Talks with the ultra-Orthodox (very strictly religious) UTJ party made big progress but nothing is signed. Netanyahu asked people to protest at the Knesset Wednesday.",
+      "why": "If the vote passes, Israel gets a new prime minister after many years of Netanyahu.",
+      "sides": "Eisenkot's side says a new government is needed; Netanyahu calls it a fraudulent government and says he will lead a strong opposition if it wins.",
       "update": true,
       "sources": [
-        { "name": "Canadian Press (via Yahoo News Canada)", "url": "https://ca.news.yahoo.com/liberals-accept-byelection-results-gratitude-143828159.html" },
-        { "name": "CTV News Regina", "url": "https://www.ctvnews.ca/regina/article/yorkton-melville-remains-conservative-stronghold-with-pohl-victory/" }
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/9rowtjree" },
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/r1c22trlmg" },
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/hyhxwpreme" }
       ]
     },
     {
-      "board": "Qatar gas ship hit near Iran",
-      "headline": "A big Qatari gas ship is hit and catches fire in the Strait of Hormuz",
-      "what": "Late Monday a Qatari ship carrying LNG (super-cold natural gas) was hit by something and caught fire in the Strait of Hormuz (a narrow sea path next to Iran). No one was hurt. It is the second gas ship hit there in under a week.",
-      "why": "Much of the world's oil and gas passes through this path, so attacks can push energy prices up.",
-      "sides": "Qatar blames Iran and calls it a serious escalation; Iran has not admitted it and says ships there are hitting sea mines. Trump said Monday Iran is at the end of the road and the US no longer needs a deal.",
+      "board": "House shows plan to fund government to March",
+      "headline": "House Republicans unveil a short bill to stop a US shutdown",
+      "what": "House leaders showed a bill to keep the US government paid for until March 19. The Senate is still working on a bigger deal, and the money runs out at midnight Friday.",
+      "why": "Without a deal, many US government offices close on Saturday.",
+      "sides": "House Speaker Mike Johnson calls his bill the simplest way to avoid a shutdown; Senate Democrats want limits on money for the Iran war, and Republican leader John Thune says the White House is open to some limits.",
+      "update": true,
+      "sources": [
+        { "name": "CBS News", "url": "https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/" },
+        { "name": "Fox News", "url": "https://www.foxnews.com/politics/senate-gop-takes-risky-bet-dems-holiday-shutdown-deadline-looms-its-gamble" }
+      ]
+    },
+    {
+      "board": "Microsoft boss warns AI slipping out of control",
+      "headline": "Microsoft's president warns AI is moving too fast to keep people safe",
+      "what": "Microsoft president Brad Smith wrote that AI is slipping beyond our control. He asked for US laws so the government tests the most powerful AI before release and can stop or delay risky ones.",
+      "why": "It is rare for a giant tech company to ask the government for tighter rules on its own business.",
+      "sides": "ABC News focuses on the safety warning and recent AI-linked cyberattacks (computer break-ins); the Daily Caller points out Microsoft made the warning a day after a new AI deal with OpenAI and Nvidia.",
       "update": false,
       "sources": [
-        { "name": "Seatrade Maritime", "url": "https://www.seatrade-maritime.com/security/qatar-calls-attack-on-lng-carrier-umm-slal-a-dangerous-escalation-" },
-        { "name": "Al-Monitor", "url": "https://www.al-monitor.com/originals/2026/12/qatar-blames-iran-lng-tanker-attack-strait-hormuz-exports-lag" },
-        { "name": "Breitbart", "url": "https://www.breitbart.com/politics/2026/12/07/trump-tehran-no-need-deal-iran-anymore/" }
-      ]
-    },
-    {
-      "board": "Senate delays shutdown vote, Friday deadline nears",
-      "headline": "The Senate puts off a test vote as the US shutdown deadline gets closer",
-      "what": "The Senate delayed Monday's first vote on a bill to keep the US government open, and no new date is set. House Republicans are getting ready a smaller bill that would pay for the government until March 19.",
-      "why": "If nothing passes by Friday night, many US government offices close on Saturday.",
-      "sides": "Senate leaders want a bigger deal that limits money for the Iran war; House Republicans want a simple short bill. Republican leader John Thune says a deal is close but he needs a partner.",
-      "update": true,
-      "sources": [
-        { "name": "USA Today Network (via Yahoo)", "url": "https://www.yahoo.com/news/politics/articles/government-shutdown-2026-next-senate-145220666.html" },
-        { "name": "Fox News", "url": "https://www.foxnews.com/politics/senate-gop-takes-risky-bet-dems-holiday-shutdown-deadline-looms-its-gamble" }
+        { "name": "ABC News", "url": "https://abcnews.com/GMA/News/microsoft-president-warns-ai-slipping-control/story?id=138743253" },
+        { "name": "Daily Caller", "url": "https://dailycaller.com/2026/12/08/microsoft-ai-slipping-control-brad-smith-openai-nvidia" }
       ]
     }
   ],
   "quick_hits": [
-    "US stocks are flat at midday before Wednesday's Federal Reserve (US central bank) rate decision; Tesla is down again after its merger talks with SpaceX ended (Motley Fool).",
-    "Canada's premiers (provincial leaders) meet in Toronto today, mostly about trade between provinces (Global News, Canadian Press)."
+    "US stocks closed higher as tech stocks bounced back, ahead of Wednesday's Federal Reserve (US central bank) interest rate decision (Yahoo Finance).",
+    "Ynetnews reports a senior US Democrat's plan to cut some military aid to Israel if Netanyahu is still in power when the new Congress starts January 3 (Ynetnews).",
+    "Survivors of the Belleville, Ontario synagogue shooting spoke at Queen's Park, asking for action against antisemitism (hate against Jews) (CTV News)."
   ],
-  "big_picture": "Since this morning: Canada's vote results are clearer, tension with Iran is growing at sea, and the US shutdown deadline is three days away."
+  "big_picture": "Tonight the focus is on big changes that are close but not done: a possible new leader in Israel, a US shutdown deadline Friday, and loud calls for rules on AI."
 }
