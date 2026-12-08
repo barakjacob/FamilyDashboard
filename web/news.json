@@ -1,67 +1,49 @@
 {
-  "edition": "Morning",
-  "generated": "2026-12-08T13:25:32Z",
-  "title": "Morning Brief — Tue 8 Dec",
+  "edition": "Midday",
+  "generated": "2026-12-08T17:26:30Z",
+  "title": "Midday Brief — Tue 8 Dec",
   "stories": [
     {
-      "board": "Liberals take two seats in byelections",
-      "headline": "Carney's Liberals win two new seats in Monday's byelections",
-      "what": "Canada held six byelections (special votes to fill empty seats) on Monday. The Liberals took Brantford-Brant South in Ontario from the Conservatives and Saint-Hyacinthe-Bagot-Acton in Quebec from the Bloc Quebecois. The NDP kept its Montreal seat, and the Conservatives led early in Yorkton-Melville, Saskatchewan.",
-      "why": "Winning seats from other parties gives Carney more strength in Parliament and is a warning sign for Conservative leader Pierre Poilievre.",
-      "sides": "No major disagreement on the results; reports call Brantford a blow to Poilievre, who has said he will still lead his party into the next election.",
+      "board": "Byelections final: Liberals up two, lose Montreal",
+      "headline": "Final byelection count: Liberals win two seats but lose one in Montreal to the NDP",
+      "what": "Correction to this morning: the NDP won both Montreal seats, including one the Liberals held for 10 years. The Liberals still took two seats from the Conservatives and the Bloc, and the Conservatives kept Yorkton-Melville in Saskatchewan.",
+      "why": "Carney's party is still a bit stronger, but losing in Montreal shows some voters are unhappy.",
+      "sides": "No major disagreement on the results; Carney says he accepts them with gratitude and humility and that there are lessons to learn, after being asked about his new climate direction.",
+      "update": true,
+      "sources": [
+        { "name": "Canadian Press (via Yahoo News Canada)", "url": "https://ca.news.yahoo.com/liberals-accept-byelection-results-gratitude-143828159.html" },
+        { "name": "CTV News Regina", "url": "https://www.ctvnews.ca/regina/article/yorkton-melville-remains-conservative-stronghold-with-pohl-victory/" }
+      ]
+    },
+    {
+      "board": "Qatar gas ship hit near Iran",
+      "headline": "A big Qatari gas ship is hit and catches fire in the Strait of Hormuz",
+      "what": "Late Monday a Qatari ship carrying LNG (super-cold natural gas) was hit by something and caught fire in the Strait of Hormuz (a narrow sea path next to Iran). No one was hurt. It is the second gas ship hit there in under a week.",
+      "why": "Much of the world's oil and gas passes through this path, so attacks can push energy prices up.",
+      "sides": "Qatar blames Iran and calls it a serious escalation; Iran has not admitted it and says ships there are hitting sea mines. Trump said Monday Iran is at the end of the road and the US no longer needs a deal.",
       "update": false,
       "sources": [
-        {
-          "name": "Global News (Canadian Press)",
-          "url": "https://globalnews.ca/news/12183250/byelections-2026-results/"
-        }
+        { "name": "Seatrade Maritime", "url": "https://www.seatrade-maritime.com/security/qatar-calls-attack-on-lng-carrier-umm-slal-a-dangerous-escalation-" },
+        { "name": "Al-Monitor", "url": "https://www.al-monitor.com/originals/2026/12/qatar-blames-iran-lng-tanker-attack-strait-hormuz-exports-lag" },
+        { "name": "Breitbart", "url": "https://www.breitbart.com/politics/2026/12/07/trump-tehran-no-need-deal-iran-anymore/" }
       ]
     },
     {
-      "board": "US shutdown deal taking shape, not done",
-      "headline": "A possible deal to keep the US government open is taking shape, but it is not done",
-      "what": "US government money runs out Friday night. Some senators are working on a deal that would stop money for offensive (attacking) operations against Iran, plus extra money to refill weapons stocks. No written deal yet, and the White House has not said if Trump would sign it.",
-      "why": "Without a deal, many government offices close, and the fight is tied to the war with Iran.",
-      "sides": "Some Democrats and Republican Sen. Josh Hawley call the idea workable; Speaker Mike Johnson does not want to tie the president's hands and House Republicans want a clean bill. Trump warns a shutdown would pull troops home.",
+      "board": "Senate delays shutdown vote, Friday deadline nears",
+      "headline": "The Senate puts off a test vote as the US shutdown deadline gets closer",
+      "what": "The Senate delayed Monday's first vote on a bill to keep the US government open, and no new date is set. House Republicans are getting ready a smaller bill that would pay for the government until March 19.",
+      "why": "If nothing passes by Friday night, many US government offices close on Saturday.",
+      "sides": "Senate leaders want a bigger deal that limits money for the Iran war; House Republicans want a simple short bill. Republican leader John Thune says a deal is close but he needs a partner.",
       "update": true,
       "sources": [
-        {
-          "name": "USA Today (via Yahoo)",
-          "url": "https://www.yahoo.com/news/politics/articles/lawmakers-race-reach-deal-iran-100817061.html"
-        },
-        {
-          "name": "Just Security",
-          "url": "https://www.justsecurity.org/177080/early-edition-december-8-2026/"
-        }
-      ]
-    },
-    {
-      "board": "Eisenkot gains ultra-Orthodox help before Thursday vote",
-      "headline": "A key rabbi steps aside, helping Eisenkot's bid to replace Netanyahu",
-      "what": "A senior ultra-Orthodox (very strictly religious) rabbi who opposed joining Eisenkot's government said he will follow another rabbi who supports joining. Talks with the UTJ party are moving ahead but nothing is signed. The Knesset (Israel's parliament) is expected to vote Thursday.",
-      "why": "Eisenkot likely needs these votes to win; if he fails, Netanyahu could get another chance.",
-      "sides": "Eisenkot's camp and UTJ sources say talks are making big progress; a Ynetnews analysis warns that giving in on army-service exemptions for religious students could anger his own voters.",
-      "update": true,
-      "sources": [
-        {
-          "name": "Ynetnews",
-          "url": "https://www.ynetnews.com/article/b1uhxehx7g"
-        },
-        {
-          "name": "Ynetnews",
-          "url": "https://www.ynetnews.com/article/rjyhqongxg"
-        },
-        {
-          "name": "Ynetnews",
-          "url": "https://www.ynetnews.com/opinions-analysis/article/s1xlgesemg"
-        }
+        { "name": "USA Today Network (via Yahoo)", "url": "https://www.yahoo.com/news/politics/articles/government-shutdown-2026-next-senate-145220666.html" },
+        { "name": "Fox News", "url": "https://www.foxnews.com/politics/senate-gop-takes-risky-bet-dems-holiday-shutdown-deadline-looms-its-gamble" }
       ]
     }
   ],
   "quick_hits": [
-    "US stock futures are up this morning after two days of tech selling; the Federal Reserve (the US central bank) announces its interest rate decision Wednesday (Yahoo Finance).",
-    "CNN reports, via Ynetnews, that the US military called off a big planned Iran operation days before it was to start; the US military says it remains ready for any mission.",
-    "Israel's army sees no urgent need to strike Iran right now, but its chief wants a joint attack with the US as soon as possible (Ynetnews)."
+    "US stocks are flat at midday before Wednesday's Federal Reserve (US central bank) rate decision; Tesla is down again after its merger talks with SpaceX ended (Motley Fool).",
+    "Canada's premiers (provincial leaders) meet in Toronto today, mostly about trade between provinces (Global News, Canadian Press)."
   ],
-  "big_picture": "Today is about who holds power: Carney grows stronger in Canada, Eisenkot races for votes in Israel, and the US Congress has four days to agree on money and the Iran war."
+  "big_picture": "Since this morning: Canada's vote results are clearer, tension with Iran is growing at sea, and the US shutdown deadline is three days away."
 }
