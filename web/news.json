@@ -1,62 +1,37 @@
 {
-  "edition": "Morning",
-  "generated": "2026-12-09T13:31:42Z",
-  "title": "Morning Brief — Wed 9 Dec",
+  "edition": "Midday",
+  "generated": "2026-12-09T17:35:00Z",
+  "title": "Midday Brief — Wed 9 Dec",
   "stories": [
     {
-      "board": "Eisenkot signs ultra-Orthodox deal before Thursday vote",
-      "headline": "Eisenkot signs deal with ultra-Orthodox party, vote on new Israeli government set for Thursday",
-      "what": "Gadi Eisenkot signed a coalition (team-up) deal with the ultra-Orthodox (very strictly religious) UTJ party on Wednesday. The Knesset (Israel's parliament) is set to vote on his government at 2 p.m. Thursday.",
-      "why": "If the vote passes, Netanyahu is replaced as prime minister after many years.",
-      "sides": "Eisenkot's side and UTJ say the deal sets up a new government; Netanyahu's camp calls the new government fraudulent, and Ynet says a few lawmakers switching sides could still sink it.",
+      "board": "Bank of Canada raises rate to 2.75%",
+      "headline": "Bank of Canada raises its key interest rate to 2.75%, as expected",
+      "what": "The Bank of Canada raised its rate by a quarter point to 2.75% this morning, its second raise in a row. It dropped its earlier warning that more raises may be needed.",
+      "why": "Mortgages and loans get a bit more expensive, to fight prices that are rising too fast (inflation was 3.1% in October).",
+      "sides": "No major disagreement: most economists expected it; about half think one more raise may come in early 2027.",
       "update": true,
       "sources": [
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/b1jy06iexe" },
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/bybxzdueqg" }
+        { "name": "Bank of Canada", "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/" },
+        { "name": "Reuters via BNN Bloomberg", "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/09/bank-of-canada-hikes-rates-says-it-is-well-placed-to-manage-risks/" }
       ]
     },
     {
-      "board": "Canada and US banks expected to raise rates",
-      "headline": "Bank of Canada and US Federal Reserve expected to raise interest rates today",
-      "what": "The Bank of Canada decides at 9:45 a.m. and is expected to raise its rate to 2.75%. The US Federal Reserve (US central bank) decides later today and is also expected to raise rates.",
-      "why": "Higher rates make loans and mortgages cost more, but are meant to slow rising prices.",
-      "sides": "Banks say they must fight inflation (prices going up) caused partly by high energy costs; President Trump has pushed the Fed to lower rates instead.",
+      "board": "Canada's new foreign plan: rely less on US",
+      "headline": "Canada unveils North Star, its first full foreign policy plan in over 20 years",
+      "what": "Foreign Minister Anita Anand released a plan to sell more to other countries and work more with Europe and other middle powers (mid-sized countries). The goal is to double exports to non-US markets by 2035.",
+      "why": "The US buys over 70% of what Canada sells abroad, so trade fights with the US hurt Canada a lot.",
+      "sides": "The government calls it more independence; Conservatives have long argued fixing trade with the US should come first. Anand says the US is still Canada's most important partner.",
       "update": false,
       "sources": [
-        { "name": "Reuters via Duke FM", "url": "https://duke.fm/2026/12/09/bank-of-canada-widely-expected-to-lift-rates-to-2-75/" },
-        { "name": "ABC News", "url": "https://abcnews.com/Business/federal-reserve-expected-raise-interest-rates-ratcheting-inflation/story?id=138750377" },
-        { "name": "AP via BNN Bloomberg", "url": "https://www.bnnbloomberg.ca/markets/2026/12/09/world-stocks-are-mixed-after-a-rebound-on-wall-street-ahead-of-the-us-feds-rate-decision/" }
-      ]
-    },
-    {
-      "board": "Iran shuts down country to save fuel",
-      "headline": "Iran closes offices and schools for a day because it is running short of gas",
-      "what": "Iran closed government offices and many businesses Wednesday, and schools went online. The US blockade (ships stopping Iran's trade) has stopped its oil sales, and it is short of natural gas for heating.",
-      "why": "It shows the war is badly hurting Iran's economy as winter starts.",
-      "sides": "Iran's government also blamed the flu for the closures; US Treasury Secretary Scott Bessent says Iran's economy is collapsing, a claim not yet confirmed.",
-      "update": false,
-      "sources": [
-        { "name": "Ynetnews", "url": "https://ynetnews.com/article/h1t893lxqe" },
-        { "name": "RTE", "url": "https://www.rte.ie/news/middle-east/2026/1209/1602258-iran-shut-down/" }
-      ]
-    },
-    {
-      "board": "House and Senate split on stopping shutdown",
-      "headline": "House and Senate push different bills as US shutdown deadline nears",
-      "what": "Both the House and the Senate have bills to pay for the US government until March 19, and both plan votes today. The Senate bill adds more money, and Democrats want limits on attack money for the Iran war.",
-      "why": "If nothing passes, many US government offices close on Saturday.",
-      "sides": "House Republicans want a simple short bill; Senate Republicans prefer their own plan, and Senate Democrats say they are very close to a deal with the White House on Iran war limits.",
-      "update": true,
-      "sources": [
-        { "name": "ABC News", "url": "https://abcnews.com/Politics/potential-government-shutdown-funding-deadline-approaches/story?id=138774556" },
-        { "name": "Reuters via Business Recorder", "url": "https://www.brecorder.com/news/40452769/senate-releases-text-of-temporary-spending-bill-to-avert-december-12-us-government-shutdown" }
+        { "name": "AP via WSLS", "url": "https://www.wsls.com/news/world/2026/12/09/canada-unveils-new-foreign-policy-to-cut-us-reliance-building-on-carneys-davos-speech/" },
+        { "name": "Government of Canada", "url": "https://www.canada.ca/en/global-affairs/news/2026/12/remarks-by-the-honourable-anita-anand-minister-of-foreign-affairs-unveiling-north-star-canadas-foreign-policy.html" },
+        { "name": "Western Standard", "url": "https://www.westernstandard.news/canadian/anand-unveils-canadas-first-foreign-policy-overhaul-in-decades/79416" }
       ]
     }
   ],
   "quick_hits": [
-    "Israel's Knesset voted 65-44 to cancel a 2025 Netanyahu-era law that changed how judges are picked (Ynetnews).",
-    "Foreign Affairs Minister Anita Anand is set to present Canada's first big foreign policy plan in over 20 years (Canadian Press).",
-    "A court filing in a lawsuit against OpenAI says the Tumbler Ridge, B.C. school shooter used ChatGPT; OpenAI says the bot refused and urged help many times (Canadian Press)."
+    "Israel: Eisenkot's government vote is Thursday, and four lawmakers' votes are still uncertain, Ynetnews reports (ynetnews.com/article/h10annixxe).",
+    "US: the House votes today on a bill to keep the government open to March 19; the US Federal Reserve announces its rate decision this afternoon."
   ],
-  "big_picture": "Today is a day of big decisions: a likely new government in Israel, higher interest rates in Canada and the US, and a race to stop a US shutdown."
+  "big_picture": "Canada made two big moves today: borrowing costs went up, and the country laid out a plan to depend less on the US."
 }
