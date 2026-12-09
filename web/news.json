@@ -1,37 +1,49 @@
 {
-  "edition": "Midday",
-  "generated": "2026-12-09T17:35:00Z",
-  "title": "Midday Brief — Wed 9 Dec",
+  "edition": "Evening",
+  "generated": "2026-12-09T23:40:00Z",
+  "title": "Evening Brief — Wed 9 Dec",
   "stories": [
     {
-      "board": "Bank of Canada raises rate to 2.75%",
-      "headline": "Bank of Canada raises its key interest rate to 2.75%, as expected",
-      "what": "The Bank of Canada raised its rate by a quarter point to 2.75% this morning, its second raise in a row. It dropped its earlier warning that more raises may be needed.",
-      "why": "Mortgages and loans get a bit more expensive, to fight prices that are rising too fast (inflation was 3.1% in October).",
-      "sides": "No major disagreement: most economists expected it; about half think one more raise may come in early 2027.",
+      "board": "US Fed raises rates; Trump is angry",
+      "headline": "US Federal Reserve raises its key rate to 4–4.25%, and Trump attacks the decision",
+      "what": "The Fed (the US central bank) raised its rate by a quarter point, its second raise this year. Officials think two or three more raises may come in 2027.",
+      "why": "Loans in the US get pricier, to slow prices that keep rising too fast. Canada's central bank did the same this morning.",
+      "sides": "Fed chair Kevin Warsh says fighting inflation comes first; Trump called the move stupid and wants lower rates. Right-leaning and left-leaning outlets report the same facts.",
       "update": true,
       "sources": [
-        { "name": "Bank of Canada", "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/" },
-        { "name": "Reuters via BNN Bloomberg", "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/09/bank-of-canada-hikes-rates-says-it-is-well-placed-to-manage-risks/" }
+        { "name": "Fox Business", "url": "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026" },
+        { "name": "Yahoo Finance", "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html" },
+        { "name": "CNBC", "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html" }
       ]
     },
     {
-      "board": "Canada's new foreign plan: rely less on US",
-      "headline": "Canada unveils North Star, its first full foreign policy plan in over 20 years",
-      "what": "Foreign Minister Anita Anand released a plan to sell more to other countries and work more with Europe and other middle powers (mid-sized countries). The goal is to double exports to non-US markets by 2035.",
-      "why": "The US buys over 70% of what Canada sells abroad, so trade fights with the US hurt Canada a lot.",
-      "sides": "The government calls it more independence; Conservatives have long argued fixing trade with the US should come first. Anand says the US is still Canada's most important partner.",
-      "update": false,
+      "board": "Eisenkot signs deal; Israel vote Thursday",
+      "headline": "Eisenkot signs a deal with the ultra-Orthodox party UTJ; new Israeli government vote set for Thursday 2 p.m.",
+      "what": "Gadi Eisenkot signed a coalition deal (a team-up agreement) with United Torah Judaism this afternoon. The Knesset (Israel's parliament) is set to vote on his government Thursday at 2 p.m. Israel time.",
+      "why": "If it passes, Netanyahu is replaced as prime minister. The vote is very close and a few lawmakers could still sink it.",
+      "sides": "Eisenkot's side says it has the votes; Netanyahu's Likud has urged doubters to vote no. The deal includes a plan to exempt yeshiva students from army service, a long-running fight in Israel.",
+      "update": true,
       "sources": [
-        { "name": "AP via WSLS", "url": "https://www.wsls.com/news/world/2026/12/09/canada-unveils-new-foreign-policy-to-cut-us-reliance-building-on-carneys-davos-speech/" },
-        { "name": "Government of Canada", "url": "https://www.canada.ca/en/global-affairs/news/2026/12/remarks-by-the-honourable-anita-anand-minister-of-foreign-affairs-unveiling-north-star-canadas-foreign-policy.html" },
-        { "name": "Western Standard", "url": "https://www.westernstandard.news/canadian/anand-unveils-canadas-first-foreign-policy-overhaul-in-decades/79416" }
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/b1jy06iexe" },
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/bybxzdueqg" }
+      ]
+    },
+    {
+      "board": "US House passes bill to avoid shutdown",
+      "headline": "US House votes 344–74 to keep the government open until March 19; Senate wants a bigger bill",
+      "what": "The House passed a short-term funding bill before Friday's deadline. The Senate is working on its own, much bigger package, so the two sides still must agree.",
+      "why": "If no bill passes by Friday night, many US government offices close and workers go unpaid.",
+      "sides": "Republican House leaders call their bill the responsible option; senators from both parties are still fighting over money for the Iran conflict.",
+      "update": true,
+      "sources": [
+        { "name": "CBS News", "url": "https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/" },
+        { "name": "Fox News", "url": "https://www.foxnews.com/politics/gop-spending-bill-clears-house-government-barrels-toward-shutdown-before-christmas" }
       ]
     }
   ],
   "quick_hits": [
-    "Israel: Eisenkot's government vote is Thursday, and four lawmakers' votes are still uncertain, Ynetnews reports (ynetnews.com/article/h10annixxe).",
-    "US: the House votes today on a bill to keep the government open to March 19; the US Federal Reserve announces its rate decision this afternoon."
+    "Markets: US stocks ended almost flat after the Fed news; Toronto's TSX rose about 0.7%.",
+    "Iran shut offices and schools today to save gas during a fuel shortage (RFE/RL)."
   ],
-  "big_picture": "Canada made two big moves today: borrowing costs went up, and the country laid out a plan to depend less on the US."
+  "big_picture": "Both Canada and the US raised borrowing costs today, while Israel heads into a knife-edge vote on a new government."
 }
