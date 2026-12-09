@@ -1,50 +1,62 @@
 {
-  "edition": "Evening",
-  "generated": "2026-12-08T23:25:39Z",
-  "title": "Evening Brief — Tue 8 Dec",
+  "edition": "Morning",
+  "generated": "2026-12-09T13:31:42Z",
+  "title": "Morning Brief — Wed 9 Dec",
   "stories": [
     {
-      "board": "Netanyahu vows fight as Eisenkot vote nears",
-      "headline": "Netanyahu calls for protests as Eisenkot gets close to replacing him",
-      "what": "Gadi Eisenkot says he has formed a government, and the Knesset (Israel's parliament) may vote Thursday or Sunday. Talks with the ultra-Orthodox (very strictly religious) UTJ party made big progress but nothing is signed. Netanyahu asked people to protest at the Knesset Wednesday.",
-      "why": "If the vote passes, Israel gets a new prime minister after many years of Netanyahu.",
-      "sides": "Eisenkot's side says a new government is needed; Netanyahu calls it a fraudulent government and says he will lead a strong opposition if it wins.",
+      "board": "Eisenkot signs ultra-Orthodox deal before Thursday vote",
+      "headline": "Eisenkot signs deal with ultra-Orthodox party, vote on new Israeli government set for Thursday",
+      "what": "Gadi Eisenkot signed a coalition (team-up) deal with the ultra-Orthodox (very strictly religious) UTJ party on Wednesday. The Knesset (Israel's parliament) is set to vote on his government at 2 p.m. Thursday.",
+      "why": "If the vote passes, Netanyahu is replaced as prime minister after many years.",
+      "sides": "Eisenkot's side and UTJ say the deal sets up a new government; Netanyahu's camp calls the new government fraudulent, and Ynet says a few lawmakers switching sides could still sink it.",
       "update": true,
       "sources": [
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/9rowtjree" },
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/r1c22trlmg" },
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/hyhxwpreme" }
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/b1jy06iexe" },
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/bybxzdueqg" }
       ]
     },
     {
-      "board": "House shows plan to fund government to March",
-      "headline": "House Republicans unveil a short bill to stop a US shutdown",
-      "what": "House leaders showed a bill to keep the US government paid for until March 19. The Senate is still working on a bigger deal, and the money runs out at midnight Friday.",
-      "why": "Without a deal, many US government offices close on Saturday.",
-      "sides": "House Speaker Mike Johnson calls his bill the simplest way to avoid a shutdown; Senate Democrats want limits on money for the Iran war, and Republican leader John Thune says the White House is open to some limits.",
-      "update": true,
-      "sources": [
-        { "name": "CBS News", "url": "https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/" },
-        { "name": "Fox News", "url": "https://www.foxnews.com/politics/senate-gop-takes-risky-bet-dems-holiday-shutdown-deadline-looms-its-gamble" }
-      ]
-    },
-    {
-      "board": "Microsoft boss warns AI slipping out of control",
-      "headline": "Microsoft's president warns AI is moving too fast to keep people safe",
-      "what": "Microsoft president Brad Smith wrote that AI is slipping beyond our control. He asked for US laws so the government tests the most powerful AI before release and can stop or delay risky ones.",
-      "why": "It is rare for a giant tech company to ask the government for tighter rules on its own business.",
-      "sides": "ABC News focuses on the safety warning and recent AI-linked cyberattacks (computer break-ins); the Daily Caller points out Microsoft made the warning a day after a new AI deal with OpenAI and Nvidia.",
+      "board": "Canada and US banks expected to raise rates",
+      "headline": "Bank of Canada and US Federal Reserve expected to raise interest rates today",
+      "what": "The Bank of Canada decides at 9:45 a.m. and is expected to raise its rate to 2.75%. The US Federal Reserve (US central bank) decides later today and is also expected to raise rates.",
+      "why": "Higher rates make loans and mortgages cost more, but are meant to slow rising prices.",
+      "sides": "Banks say they must fight inflation (prices going up) caused partly by high energy costs; President Trump has pushed the Fed to lower rates instead.",
       "update": false,
       "sources": [
-        { "name": "ABC News", "url": "https://abcnews.com/GMA/News/microsoft-president-warns-ai-slipping-control/story?id=138743253" },
-        { "name": "Daily Caller", "url": "https://dailycaller.com/2026/12/08/microsoft-ai-slipping-control-brad-smith-openai-nvidia" }
+        { "name": "Reuters via Duke FM", "url": "https://duke.fm/2026/12/09/bank-of-canada-widely-expected-to-lift-rates-to-2-75/" },
+        { "name": "ABC News", "url": "https://abcnews.com/Business/federal-reserve-expected-raise-interest-rates-ratcheting-inflation/story?id=138750377" },
+        { "name": "AP via BNN Bloomberg", "url": "https://www.bnnbloomberg.ca/markets/2026/12/09/world-stocks-are-mixed-after-a-rebound-on-wall-street-ahead-of-the-us-feds-rate-decision/" }
+      ]
+    },
+    {
+      "board": "Iran shuts down country to save fuel",
+      "headline": "Iran closes offices and schools for a day because it is running short of gas",
+      "what": "Iran closed government offices and many businesses Wednesday, and schools went online. The US blockade (ships stopping Iran's trade) has stopped its oil sales, and it is short of natural gas for heating.",
+      "why": "It shows the war is badly hurting Iran's economy as winter starts.",
+      "sides": "Iran's government also blamed the flu for the closures; US Treasury Secretary Scott Bessent says Iran's economy is collapsing, a claim not yet confirmed.",
+      "update": false,
+      "sources": [
+        { "name": "Ynetnews", "url": "https://ynetnews.com/article/h1t893lxqe" },
+        { "name": "RTE", "url": "https://www.rte.ie/news/middle-east/2026/1209/1602258-iran-shut-down/" }
+      ]
+    },
+    {
+      "board": "House and Senate split on stopping shutdown",
+      "headline": "House and Senate push different bills as US shutdown deadline nears",
+      "what": "Both the House and the Senate have bills to pay for the US government until March 19, and both plan votes today. The Senate bill adds more money, and Democrats want limits on attack money for the Iran war.",
+      "why": "If nothing passes, many US government offices close on Saturday.",
+      "sides": "House Republicans want a simple short bill; Senate Republicans prefer their own plan, and Senate Democrats say they are very close to a deal with the White House on Iran war limits.",
+      "update": true,
+      "sources": [
+        { "name": "ABC News", "url": "https://abcnews.com/Politics/potential-government-shutdown-funding-deadline-approaches/story?id=138774556" },
+        { "name": "Reuters via Business Recorder", "url": "https://www.brecorder.com/news/40452769/senate-releases-text-of-temporary-spending-bill-to-avert-december-12-us-government-shutdown" }
       ]
     }
   ],
   "quick_hits": [
-    "US stocks closed higher as tech stocks bounced back, ahead of Wednesday's Federal Reserve (US central bank) interest rate decision (Yahoo Finance).",
-    "Ynetnews reports a senior US Democrat's plan to cut some military aid to Israel if Netanyahu is still in power when the new Congress starts January 3 (Ynetnews).",
-    "Survivors of the Belleville, Ontario synagogue shooting spoke at Queen's Park, asking for action against antisemitism (hate against Jews) (CTV News)."
+    "Israel's Knesset voted 65-44 to cancel a 2025 Netanyahu-era law that changed how judges are picked (Ynetnews).",
+    "Foreign Affairs Minister Anita Anand is set to present Canada's first big foreign policy plan in over 20 years (Canadian Press).",
+    "A court filing in a lawsuit against OpenAI says the Tumbler Ridge, B.C. school shooter used ChatGPT; OpenAI says the bot refused and urged help many times (Canadian Press)."
   ],
-  "big_picture": "Tonight the focus is on big changes that are close but not done: a possible new leader in Israel, a US shutdown deadline Friday, and loud calls for rules on AI."
+  "big_picture": "Today is a day of big decisions: a likely new government in Israel, higher interest rates in Canada and the US, and a race to stop a US shutdown."
 }
