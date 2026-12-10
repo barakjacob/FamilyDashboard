@@ -1,62 +1,36 @@
 {
-  "edition": "Morning",
-  "generated": "2026-12-10T13:40:00Z",
-  "title": "Morning Brief — Thu 10 Dec",
+  "edition": "Midday",
+  "generated": "2026-12-10T17:35:00Z",
+  "title": "Midday Brief — Thu 10 Dec",
   "stories": [
     {
-      "board": "Israel votes today on Eisenkot government",
-      "headline": "Israel's Knesset meets this afternoon to vote on Gadi Eisenkot's new government",
-      "what": "The coalition deals (team-up agreements) were made public last night; the ultra-Orthodox party UTJ gets nine posts. If the Knesset (Israel's parliament) approves, Eisenkot and his ministers are sworn in right away.",
-      "why": "A yes vote ends Benjamin Netanyahu's time as prime minister.",
-      "sides": "Eisenkot's side expects to win with help from UTJ and the Arab party Ra'am; Netanyahu calls the result a fraud and vows a comeback, and right-wing groups rallied against the new government.",
-      "update": true,
-      "sources": [
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/rjzmwldlml" },
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/r1171bwx7x" },
-        { "name": "i24NEWS", "url": "https://www.i24news.tv/en/news/israel-election-s-2026/artc-speeches-a-vote-and-an-oath-inside-the-special-knesset-session-to-make-eisenkot-prime-minister-on-thursday" }
-      ]
-    },
-    {
-      "board": "Canada's new plan: sell more beyond US",
-      "headline": "Canada unveils 'North Star', its first big foreign policy plan in over 20 years",
-      "what": "Foreign Minister Anita Anand set a goal to double sales to countries other than the US to 600 billion dollars a year by 2035. PM Carney speaks about the plan in Ottawa this morning.",
-      "why": "About 7 of every 10 dollars of goods Canada sells go to the US, so trouble with the US hurts Canada a lot.",
-      "sides": "The government calls it strategic autonomy (standing more on our own feet); some experts ask whether trade now comes before values, and Conservatives have pushed to fix ties with the US instead.",
-      "update": false,
-      "sources": [
-        { "name": "Hashtag Investing", "url": "https://www.hashtaginvesting.com/blog/carney-government-unveils-first-major-foreign-policy-blueprint-in-over-20-years-vows-to-double-exports-beyond-the-u-s" },
-        { "name": "Prime Minister of Canada", "url": "https://www.pm.gc.ca/en/news/media-advisories/2026/12/09/thursday-december-10-2026" }
-      ]
-    },
-    {
-      "board": "US shutdown deadline Friday; Senate plan fails",
-      "headline": "Senate's big spending package fails 45 to 50; senators turn to the House's short-term bill",
-      "what": "The Senate could not move its large funding package forward last night. It now looks at the House bill that keeps the government open until March 19.",
-      "why": "If nothing passes by Friday midnight, many US government offices close and workers go unpaid.",
-      "sides": "Republican leader John Thune wanted a fast vote; Democrats said they had not seen the bill's text, and money for the Iran conflict is still a fight.",
-      "update": true,
-      "sources": [
-        { "name": "The Fiscal Times", "url": "https://www.thefiscaltimes.com/2026/12/09/House-Passes-Bill-Avert-Shutdown-Senate-Megabill-Fails-Advance" },
-        { "name": "Roll Call", "url": "http://www.rollcall.com/2026/12/10/shutdown-risk-ebbs-as-senate-turns-to-house-passed-funding-bill" }
-      ]
-    },
-    {
-      "board": "Huge AI data center paused; tech stocks dip",
-      "headline": "Nscale pauses a 45 billion dollar data center for AI company Anthropic, and AI stocks slide",
-      "what": "Nscale stopped work on a big West Virginia data center (a building full of computers) because its money is not fully lined up yet. Shares of AI cloud firms like CoreWeave and Nebius fell about 2% before the market opened.",
-      "why": "It makes investors worry that higher interest rates will make it harder to pay for the AI building boom.",
+      "board": "US stocks fall about 2% today",
+      "headline": "Wall Street drops about 2% after inflation news and a day after the Fed raised rates",
+      "what": "By late morning the Dow was down over 1,100 points, and the S&P 500 and Nasdaq fell about 2%. New numbers showed core inflation (price rises, not counting food and fuel) stuck at 2.9% a year; Caterpillar fell 6% after the AI data center pause.",
+      "why": "The Fed (the US central bank) raised interest rates yesterday and hinted at more in 2027, which makes borrowing cost more for families and companies.",
       "sides": "No major disagreement.",
       "update": false,
       "sources": [
-        { "name": "Quartz", "url": "https://qz.com/nscale-pauses-anthropic-data-center-nasdaq-futures-121026" },
-        { "name": "Yahoo Finance", "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-oracle-nebius-stocks-fall-112210287.html" }
+        { "name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html" },
+        { "name": "The Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-midday-dec-10-markets-slide-on-inflation-data-and-caterpillar-falls-6/" }
+      ]
+    },
+    {
+      "board": "Knesset now debating Eisenkot government",
+      "headline": "Israel's Knesset is in a special session; the vote on Eisenkot's government comes tonight",
+      "what": "Speeches have started, with shouting and two lawmakers thrown out. Inside Netanyahu's own Likud party, Nir Barkat now says Netanyahu should step down as party leader.",
+      "why": "If the confidence vote (a vote of trust) passes, Eisenkot becomes prime minister tonight and Netanyahu leaves office.",
+      "sides": "Eisenkot says Israel needs new leaders to move past October 7; Likud lawmakers say he chose Arab-party support over unity.",
+      "update": true,
+      "sources": [
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/skjqdhuexl" },
+        { "name": "Times of Israel", "url": "https://www.timesofisrael.com/knesset-to-vote-on-eisenkots-coalition-today-paving-way-for-new-era-of-israeli-politics/" }
       ]
     }
   ],
   "quick_hits": [
-    "Hackers stole passport details of about 1.7 million travellers from Singapore's Changi Airport; flights are normal (Reuters).",
-    "A wave of cyberattacks hit at least 11 Australian companies; Australia Post says data of 5 million customers was accessed.",
-    "Survivors of the Belleville synagogue shooting asked Queen's Park for more security money for Jewish sites (CBC)."
+    "Nvidia boss Jensen Huang faces a closed-door (secret) hearing with the US House intelligence committee at 2 p.m.; Nvidia stock is down about 4%.",
+    "US shutdown: the Senate still has not voted on the House plan; the money runs out just after midnight Friday."
   ],
-  "big_picture": "Big changes in power and money today: Israel may get a new leader, Canada wants to rely less on the US, and the US races to keep its government open."
+  "big_picture": "Money got more expensive this week, and markets are feeling it, while Israel waits for a new leader tonight."
 }
