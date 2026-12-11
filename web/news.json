@@ -1,50 +1,50 @@
 {
-  "edition": "Evening",
-  "generated": "2026-12-10T23:40:00Z",
-  "title": "Evening Brief — Thu 10 Dec",
+  "edition": "Morning",
+  "generated": "2026-12-11T13:40:00Z",
+  "title": "Morning Brief — Fri 11 Dec",
   "stories": [
     {
-      "board": "Eisenkot is Israel's new prime minister",
-      "headline": "Knesset votes 58 to 50 for Gadi Eisenkot's government; Netanyahu is out",
-      "what": "Tonight Israel's parliament approved Eisenkot as the 15th prime minister. He does not have 61 seats, so he needed the Arab party Ra'am to help; Netanyahu and Eisenkot meet Friday to hand over power.",
-      "why": "Israel has a new leader for the first time since late 2022, who promises a state inquiry (a big official investigation) into October 7.",
-      "sides": "Eisenkot says it is time for healing and unity; Netanyahu says the government will not last a week because it leans on Arab parties.",
-      "update": true,
-      "sources": [
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/sy9fswug7e" },
-        { "name": "JNS", "url": "https://www.jns.org/news/israel-news/edit-hold-hold-knesset-approves-eisenkot-government-ousting-netanyahu" },
-        { "name": "Haaretz", "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-10/ty-article-live/knesset-to-convene-thursday-for-confidence-vote-in-new-govt-headed-by-eisenkot/000001a2-5d87-d619-adb3-7d9f7dd60000" }
-      ]
-    },
-    {
-      "board": "Stocks have worst day in a while",
-      "headline": "S&P 500 ends down 2.9% and the Dow drops almost 1,600 points",
-      "what": "Almost every big US stock fell. Prices in November were 3.7% higher than a year ago, and the Fed (the US central bank) says it may raise rates two more times next year.",
-      "why": "Higher rates make mortgages and loans cost more, so home builder and tech stocks fell hard.",
-      "sides": "No major disagreement.",
-      "update": true,
-      "sources": [
-        { "name": "AP via Spectrum News", "url": "https://spectrumlocalnews.com/us/snplus/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high" },
-        { "name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html" }
-      ]
-    },
-    {
-      "board": "Carney: Canada will hit back at hackers",
-      "headline": "Canada launches a new spy plan and says it will strike back at cyberattacks",
-      "what": "PM Carney released Canada's Intelligence Strategy, letting CSIS (Canada's spy agency) collect secrets abroad, with 6 billion dollars over 10 years. He said if a country hacks Canada, 'we will attack you.'",
-      "why": "A hack last week hit about 4,600 people and groups through a Global Affairs Canada system.",
-      "sides": "No major disagreement reported yet.",
+      "board": "India's Modi visits Canada to seek trade deal",
+      "headline": "Indian PM Narendra Modi arrives in Toronto for a two-day visit",
+      "what": "Modi comes to Toronto today and Ottawa tomorrow, his first official Canada trip in over 10 years. Both countries hope to say a trade deal (an agreement to buy and sell more from each other) is finished.",
+      "why": "Canada and India stopped getting along in 2023, and Canada wants more trade partners besides the US.",
+      "sides": "The government and India's envoy praise a reset; more than 60 Sikh groups object and plan protests at Modi's Rogers Centre rally, which Carney will skip.",
       "update": false,
       "sources": [
-        { "name": "Prime Minister of Canada", "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/10/prime-minister-carney-launches-canadas-intelligence-strategy" },
-        { "name": "BNN Bloomberg (Canadian Press)", "url": "https://www.bnnbloomberg.ca/business/technology/2026/12/10/we-will-attack-you-pm-carney-says-canada-will-hit-back-at-cyberattacks/" }
+        { "name": "Reuters via Yahoo News Canada", "url": "https://ca.news.yahoo.com/modi-seek-trade-deal-canada-110452894.html" },
+        { "name": "Prime Minister of Canada", "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/04/prime-minister-carney-welcome-prime-minister-india-narendra-modi" }
+      ]
+    },
+    {
+      "board": "Netanyahu hands power to Eisenkot, vows fight",
+      "headline": "Eisenkot and Netanyahu hold a short handover meeting with no ceremony",
+      "what": "New PM Gadi Eisenkot met Netanyahu at the Prime Minister's Office in Jerusalem today. Netanyahu promised a 'strong, nationalist and determined opposition' (the side that is not in charge) to bring the new government down.",
+      "why": "This is the first day of Israel's new leadership after Thursday's 58 to 50 vote.",
+      "sides": "Netanyahu's ministers call the government illegitimate because it leans on an Arab party; Eisenkot's side says legitimacy is decided at the ballot box.",
+      "update": true,
+      "sources": [
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/sjcopdteqg" },
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/ryim8vdeqe" }
+      ]
+    },
+    {
+      "board": "Oil price falls on hopes Iran war ends",
+      "headline": "Oil drops to its lowest since August as hopes rise for calm with Iran",
+      "what": "Brent oil fell as much as 6% to under 85 dollars a barrel. The US House voted 213 to 208 to tell Trump to stop fighting Iran unless Congress agrees, and Netanyahu is out in Israel.",
+      "why": "Cheaper oil can mean cheaper gas and help bring down prices (inflation).",
+      "sides": "Democrats and 4 Republicans say only Congress can start a war; most Republicans say limits would weaken the US and help Iran. The vote does not end the war by itself.",
+      "update": false,
+      "sources": [
+        { "name": "Reuters via Euronext", "url": "https://live.euronext.com/en/financial-news/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster" },
+        { "name": "Quartz", "url": "https://qz.com/oil-prices-fall-iran-de-escalation-brent-surplus-121126" },
+        { "name": "CBS News", "url": "https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/" },
+        { "name": "Fox News", "url": "https://www.foxnews.com/politics/house-passes-fourth-iran-war-powers-resolution-effort-limit-trumps-authority" }
       ]
     }
   ],
   "quick_hits": [
-    "US shutdown: Senate leader Thune says a shutdown is all but avoided, but the Senate vote on the House plan may slip to Friday or Saturday (ABC, Fox).",
-    "Nvidia's Jensen Huang had his secret hearing with US lawmakers about chip smuggling to China; Nvidia stock fell 5.5% (CBS, AP).",
-    "Jewish leaders asked Toronto to make it safe for families to show menorahs in their windows this Hanukkah (JNS)."
+    "US shutdown: the Senate is set to vote today on the House funding bill as the deadline arrives (NPR, The Hill).",
+    "US stock futures are a little higher this morning after Thursday's near 3% drop on rate-hike and AI worries (Yahoo Finance)."
   ],
-  "big_picture": "A day of big changes: Israel has a new leader, money is getting pricier, and Canada is getting tougher on spies and hackers."
+  "big_picture": "New leaders and new deals: Israel starts fresh, Canada reaches out to India, and hopes of calm with Iran push oil down."
 }
