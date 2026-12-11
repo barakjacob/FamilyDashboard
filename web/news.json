@@ -1,48 +1,61 @@
 {
-  "edition": "Midday",
-  "generated": "2026-12-11T17:26:00Z",
-  "title": "Midday Brief — Fri 11 Dec",
+  "edition": "Evening",
+  "generated": "2026-12-11T23:26:00Z",
+  "title": "Evening Brief — Fri 11 Dec",
   "stories": [
     {
-      "board": "US Senate races shutdown deadline at midnight",
-      "headline": "US Senate votes today on a short plan to keep the government open",
-      "what": "The Senate holds a test vote today on the House plan, which passed 344 to 74. It pays for most of the government until March 19, 2027. Money runs out at midnight tonight.",
-      "why": "If one senator drags it out, there could be a short shutdown (government offices closing) this weekend.",
-      "sides": "Both parties mostly back this short plan; a bigger bill failed after Republican splits and Democrats asking to limit money for the Iran war.",
+      "board": "US Senate clears big vote to avoid shutdown",
+      "headline": "US Senate moves the short money plan forward, with a final vote due tonight",
+      "what": "Senators voted 85 to 14 to move the House plan ahead. It pays for most of the government until March 19. A final vote is expected before money runs out at midnight.",
+      "why": "If it passes, US government offices stay open through the holidays.",
+      "sides": "Both parties mostly back it; a bigger year-end bill stalled over money for the Iran war, and Republican leader Thune said he was disappointed they did not do more.",
       "update": true,
       "sources": [
-        { "name": "ABC News", "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823" },
-        { "name": "NPR", "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote" },
-        { "name": "Washington Times", "url": "https://www.washingtontimes.com/news/2026/dec/9/government-shutdown-looms-senate-test-vote-year-end-megabill-fails/" }
+        { "name": "CBS News", "url": "https://www.cbsnews.com/news/government-shutdown-senate-house/" },
+        { "name": "NPR via WUNC", "url": "https://www.wunc.org/news/2026-12-11/senate-inches-closer-to-a-vote-to-avoid-an-end-of-day-government-shutdown" },
+        { "name": "Fox News", "url": "https://www.foxnews.com/live-news/senate-house-votes-avoid-government-shutdown-midnight-deadline-12-11-26" }
       ]
     },
     {
-      "board": "Stocks bounce back as oil keeps falling",
-      "headline": "US stocks climb a little after Thursday's big drop",
-      "what": "By late morning the Dow was up about 0.7% after falling more than 1,500 points Thursday. Oil fell about 5% more, to its lowest in four months.",
-      "why": "Prices are still rising 3.7% a year (inflation), so interest rates (the cost of borrowing) may keep going up.",
+      "board": "Stocks end their worst week in months",
+      "headline": "Tech stocks bounce Friday, but the market still lost about 3% this week",
+      "what": "The Nasdaq (a group of mostly tech stocks) rose 1.1% today and the S&P 500 rose 0.3%, while the Dow slipped 0.3%. For the week, the S&P 500 fell 3.2% and the Dow fell 3.5%.",
+      "why": "A rise in interest rates (the cost of borrowing) and worries about AI spending shook investors, while cheaper oil helped airlines.",
       "sides": "No major disagreement.",
       "update": true,
       "sources": [
-        { "name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html" },
-        { "name": "AP via BNN Bloomberg", "url": "https://www.bnnbloomberg.ca/markets/2026/12/11/world-shares-sink-after-inflation-report-sends-us-stocks-tumbling-while-brent-crude-falls-5/" }
+        { "name": "AP via Yahoo Finance", "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html" }
       ]
     },
     {
-      "board": "Iran shuts country again to save fuel",
-      "headline": "Iran closes the country for a second day this week, and Houthis threaten Saudi Arabia",
-      "what": "Iran told people to stay off work today to save fuel, after doing the same Wednesday. The Houthis (an armed group in Yemen backed by Iran) told people to leave towers in Riyadh's money district.",
-      "why": "It shows the war and sanctions (punishments that block trade) are squeezing Iran, and the fighting is spreading near Saudi Arabia.",
-      "sides": "The US says sanctions have crushed Iran's economy; Iran's leaders say they expected them and can cope.",
-      "update": false,
+      "board": "World leaders welcome Israel's new prime minister",
+      "headline": "About 30 countries congratulate new Israeli PM Gadi Eisenkot",
+      "what": "The US, Canada, France, Britain, India and many others sent good wishes, and Trump invited Eisenkot to the White House. Turkey sent nothing and Russia sent only a short telegram (written message).",
+      "why": "Israel's friends seem ready to work with the new government, but an Israeli diplomat says the goodwill comes with conditions.",
+      "sides": "Allies welcome the change; Netanyahu and right-wing leaders like Smotrich and Ben-Gvir say they will fight to bring the new government down.",
+      "update": true,
       "sources": [
-        { "name": "CBS News", "url": "https://www.cbsnews.com/news/iran-saudi-arabia-houthis-second-shutdown-threaten-financial-district/" }
+        { "name": "Ynetnews", "url": "https://ynetnews.com/article/hyye619lmg" },
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/r1171bwx7x" }
+      ]
+    },
+    {
+      "board": "Modi rallies in Toronto as protesters gather",
+      "headline": "India's Modi holds a big Toronto rally tonight, with a trade deal expected in Ottawa",
+      "what": "Modi landed at Pearson today for his first official Canada visit in over 10 years and holds a rally at Rogers Centre. Sikh groups planned protests outside, and police warned of downtown road closures.",
+      "why": "Canada and India plan to say they have finished talks on a trade deal (a deal to buy and sell more from each other), with signing next year.",
+      "sides": "The government says better ties help jobs and trade; over 60 groups wrote to Carney objecting to warming up to India so soon. Carney is skipping the rally.",
+      "update": true,
+      "sources": [
+        { "name": "Reuters via SRN News", "url": "https://srnnews.com/modi-to-seek-trade-deal-in-canada-as-carney-skips-rally-and-sikhs-plan-protests/" },
+        { "name": "CTV News", "url": "https://www.ctvnews.ca/politics/article/indian-pm-modi-lands-in-toronto-ahead-of-rally-at-rogers-centre-thousands-expected/" }
       ]
     }
   ],
   "quick_hits": [
-    "Modi is in Toronto today with a big Rogers Centre rally tonight; Canada and India are expected to announce a trade deal Saturday in Ottawa (AP).",
-    "Montreal's Temple Emanu-El-Beth Sholom, attacked three times in a year and a half, says its fear has not gone away (Ynetnews)."
+    "Houthis (an Iran-backed group in Yemen) now call Saudi Arabia's Jeddah port a target and told people to leave (Khaleej Times).",
+    "Iran declared Saturday a holiday too, to save energy, and Saudi Arabia's crown prince cancelled his G20 trip to watch over security (Khaleej Times).",
+    "Oil fell about 6% today to its lowest in four months on hopes the Iran war winds down (AP)."
   ],
-  "big_picture": "A waiting day: the US races a shutdown clock, markets catch their breath, and pressure grows on Iran."
+  "big_picture": "A shaky week ends calmer: the US is set to dodge a shutdown, markets steady, and Israel and Canada welcome new partners."
 }
