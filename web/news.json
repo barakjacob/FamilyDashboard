@@ -1,50 +1,48 @@
 {
-  "edition": "Morning",
-  "generated": "2026-12-11T13:40:00Z",
-  "title": "Morning Brief — Fri 11 Dec",
+  "edition": "Midday",
+  "generated": "2026-12-11T17:26:00Z",
+  "title": "Midday Brief — Fri 11 Dec",
   "stories": [
     {
-      "board": "India's Modi visits Canada to seek trade deal",
-      "headline": "Indian PM Narendra Modi arrives in Toronto for a two-day visit",
-      "what": "Modi comes to Toronto today and Ottawa tomorrow, his first official Canada trip in over 10 years. Both countries hope to say a trade deal (an agreement to buy and sell more from each other) is finished.",
-      "why": "Canada and India stopped getting along in 2023, and Canada wants more trade partners besides the US.",
-      "sides": "The government and India's envoy praise a reset; more than 60 Sikh groups object and plan protests at Modi's Rogers Centre rally, which Carney will skip.",
-      "update": false,
-      "sources": [
-        { "name": "Reuters via Yahoo News Canada", "url": "https://ca.news.yahoo.com/modi-seek-trade-deal-canada-110452894.html" },
-        { "name": "Prime Minister of Canada", "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/04/prime-minister-carney-welcome-prime-minister-india-narendra-modi" }
-      ]
-    },
-    {
-      "board": "Netanyahu hands power to Eisenkot, vows fight",
-      "headline": "Eisenkot and Netanyahu hold a short handover meeting with no ceremony",
-      "what": "New PM Gadi Eisenkot met Netanyahu at the Prime Minister's Office in Jerusalem today. Netanyahu promised a 'strong, nationalist and determined opposition' (the side that is not in charge) to bring the new government down.",
-      "why": "This is the first day of Israel's new leadership after Thursday's 58 to 50 vote.",
-      "sides": "Netanyahu's ministers call the government illegitimate because it leans on an Arab party; Eisenkot's side says legitimacy is decided at the ballot box.",
+      "board": "US Senate races shutdown deadline at midnight",
+      "headline": "US Senate votes today on a short plan to keep the government open",
+      "what": "The Senate holds a test vote today on the House plan, which passed 344 to 74. It pays for most of the government until March 19, 2027. Money runs out at midnight tonight.",
+      "why": "If one senator drags it out, there could be a short shutdown (government offices closing) this weekend.",
+      "sides": "Both parties mostly back this short plan; a bigger bill failed after Republican splits and Democrats asking to limit money for the Iran war.",
       "update": true,
       "sources": [
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/sjcopdteqg" },
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/ryim8vdeqe" }
+        { "name": "ABC News", "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823" },
+        { "name": "NPR", "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote" },
+        { "name": "Washington Times", "url": "https://www.washingtontimes.com/news/2026/dec/9/government-shutdown-looms-senate-test-vote-year-end-megabill-fails/" }
       ]
     },
     {
-      "board": "Oil price falls on hopes Iran war ends",
-      "headline": "Oil drops to its lowest since August as hopes rise for calm with Iran",
-      "what": "Brent oil fell as much as 6% to under 85 dollars a barrel. The US House voted 213 to 208 to tell Trump to stop fighting Iran unless Congress agrees, and Netanyahu is out in Israel.",
-      "why": "Cheaper oil can mean cheaper gas and help bring down prices (inflation).",
-      "sides": "Democrats and 4 Republicans say only Congress can start a war; most Republicans say limits would weaken the US and help Iran. The vote does not end the war by itself.",
+      "board": "Stocks bounce back as oil keeps falling",
+      "headline": "US stocks climb a little after Thursday's big drop",
+      "what": "By late morning the Dow was up about 0.7% after falling more than 1,500 points Thursday. Oil fell about 5% more, to its lowest in four months.",
+      "why": "Prices are still rising 3.7% a year (inflation), so interest rates (the cost of borrowing) may keep going up.",
+      "sides": "No major disagreement.",
+      "update": true,
+      "sources": [
+        { "name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html" },
+        { "name": "AP via BNN Bloomberg", "url": "https://www.bnnbloomberg.ca/markets/2026/12/11/world-shares-sink-after-inflation-report-sends-us-stocks-tumbling-while-brent-crude-falls-5/" }
+      ]
+    },
+    {
+      "board": "Iran shuts country again to save fuel",
+      "headline": "Iran closes the country for a second day this week, and Houthis threaten Saudi Arabia",
+      "what": "Iran told people to stay off work today to save fuel, after doing the same Wednesday. The Houthis (an armed group in Yemen backed by Iran) told people to leave towers in Riyadh's money district.",
+      "why": "It shows the war and sanctions (punishments that block trade) are squeezing Iran, and the fighting is spreading near Saudi Arabia.",
+      "sides": "The US says sanctions have crushed Iran's economy; Iran's leaders say they expected them and can cope.",
       "update": false,
       "sources": [
-        { "name": "Reuters via Euronext", "url": "https://live.euronext.com/en/financial-news/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster" },
-        { "name": "Quartz", "url": "https://qz.com/oil-prices-fall-iran-de-escalation-brent-surplus-121126" },
-        { "name": "CBS News", "url": "https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/" },
-        { "name": "Fox News", "url": "https://www.foxnews.com/politics/house-passes-fourth-iran-war-powers-resolution-effort-limit-trumps-authority" }
+        { "name": "CBS News", "url": "https://www.cbsnews.com/news/iran-saudi-arabia-houthis-second-shutdown-threaten-financial-district/" }
       ]
     }
   ],
   "quick_hits": [
-    "US shutdown: the Senate is set to vote today on the House funding bill as the deadline arrives (NPR, The Hill).",
-    "US stock futures are a little higher this morning after Thursday's near 3% drop on rate-hike and AI worries (Yahoo Finance)."
+    "Modi is in Toronto today with a big Rogers Centre rally tonight; Canada and India are expected to announce a trade deal Saturday in Ottawa (AP).",
+    "Montreal's Temple Emanu-El-Beth Sholom, attacked three times in a year and a half, says its fear has not gone away (Ynetnews)."
   ],
-  "big_picture": "New leaders and new deals: Israel starts fresh, Canada reaches out to India, and hopes of calm with Iran push oil down."
+  "big_picture": "A waiting day: the US races a shutdown clock, markets catch their breath, and pressure grows on Iran."
 }
