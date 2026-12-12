@@ -1,36 +1,47 @@
 {
-  "edition": "Midday",
-  "generated": "2026-12-12T17:25:53Z",
-  "title": "Midday Brief — Sat 12 Dec",
+  "edition": "Evening",
+  "generated": "2026-12-12T23:26:02Z",
+  "title": "Evening Brief — Sat 12 Dec",
   "stories": [
     {
-      "board": "Milwaukee mosque gunman and victim named",
-      "headline": "News reports name the Milwaukee mosque gunman and the young guard he killed",
-      "what": "Sources say the gunman was Kaiden Fitterer, 19. The man killed was David Alston, 21, who helped keep the mosque safe. Police say they saw a video that may show the attack was livestreamed (shown live online), but have not confirmed it.",
-      "why": "Police still call it a targeted attack, and the FBI is helping to find out why it happened.",
-      "sides": "No major disagreement on the new facts; Muslim group CAIR calls Alston a hero.",
+      "board": "Canada and India finish big trade deal",
+      "headline": "Carney and Modi finish talks on a trade deal and sign defence agreements",
+      "what": "Canada and India agreed to cut or remove tariffs (taxes on goods from another country) on more than 95% of their trade. They also signed deals to work together on defence (the military) and new ideas.",
+      "why": "Trade between the two countries could more than double by 2030, after years of bad relations.",
+      "sides": "The government calls it a deep new partnership; Sikh groups protested on Parliament Hill, still upset over the 2023 killing of a Sikh activist that Canada linked to India.",
       "update": true,
       "sources": [
-        { "name": "USA Today via Detroit News", "url": "https://www.detroitnews.com/story/news/nation/2026/12/12/milwaukee-mosque-shooting-suspect-identified/93206740007/" },
-        { "name": "ABC News", "url": "https://abcnews.com/US/1-dead-1-injured-shooting-islamic-center-milwaukee/story?id=138857329" }
+        { "name": "BNN Bloomberg (Canadian Press)", "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/12/canada-india-conclude-trade-talks-ink-defence-deal-as-narendra-modi-visits-ottawa/" },
+        { "name": "CBS News (AP)", "url": "https://www.cbsnews.com/news/canada-india-free-trade-deal-tariffs/" }
       ]
     },
     {
-      "board": "Israel picks Ron Prosor as new US ambassador",
-      "headline": "New Israeli PM Eisenkot names Ron Prosor as ambassador to the United States",
-      "what": "Prosor, 68, is now Israel's ambassador (top diplomat) in Germany and once served at the UN. He replaces Yechiel Leiter, who is stepping down.",
-      "why": "America is Israel's most important friend, so this is one of the new government's biggest jobs to fill.",
-      "sides": "No major disagreement; Eisenkot called the US alliance a cornerstone of Israel's safety.",
+      "board": "Russia offers holiday pauses in Ukraine war",
+      "headline": "After deadly bus attacks, Russia says it will pause fighting over the holidays",
+      "what": "Russian strikes on two buses in Zaporizhzhia killed at least 26 people. Russia then said it would stop fighting Dec 31 to Jan 2 and Jan 6 to 8. Ukraine wants Dec 24 to 26 added too.",
+      "why": "It could be the first real break in fighting in a long time, and both sides also agreed to swap 3,404 prisoners of war.",
+      "sides": "No major disagreement on the facts; Zelensky called the bus attack deliberate, and Carney called it unconscionable (very wrong).",
+      "update": true,
+      "sources": [
+        { "name": "Kyiv Post", "url": "https://www.kyivpost.com/post/92766" },
+        { "name": "Kyiv Independent", "url": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/" }
+      ]
+    },
+    {
+      "board": "Rival rallies in Tel Aviv over new government",
+      "headline": "Netanyahu supporters and hostage families hold rival rallies in Tel Aviv",
+      "what": "Ynet reports Netanyahu supporters blocked a Tel Aviv highway and clashed with police at a big march against new PM Gadi Eisenkot. Nearby, hostage families held a rally backing the new government.",
+      "why": "It shows Israel is still deeply split after the change of prime minister.",
+      "sides": "Netanyahu's camp opposes the new leaders; hostage families say \"Yes to change, no to hate.\"",
       "update": false,
       "sources": [
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/rj1egwixml" },
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/sjcopdteqg" }
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/rkuuqlseqg" }
       ]
     }
   ],
   "quick_hits": [
-    "Carney meets Modi in Ottawa at 3 p.m. today; the end of trade talks is expected to be announced (PMO, AFP).",
-    "Iran's Revolutionary Guard says a giant oil tanker hit a mine (a hidden sea bomb) in the Strait of Hormuz; not yet confirmed by others (Dawn)."
+    "Israel's new government is expected on Monday to approve an official inquiry (a deep investigation) into the October 7 attack (Ynetnews).",
+    "Milwaukee mourns David Alston, 21, a volunteer guard killed in Friday's attack on an Islamic centre (NBC News)."
   ],
-  "big_picture": "A quiet Saturday so far: new details in the Milwaukee attack, Israel's new government fills key jobs, and all eyes turn to Carney and Modi this afternoon."
+  "big_picture": "A day of deals and pauses: Canada and India make up on trade, and Russia offers holiday breaks in the war, while Israel stays divided."
 }
