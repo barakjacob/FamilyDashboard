@@ -1,61 +1,62 @@
 {
-  "edition": "Evening",
-  "generated": "2026-12-11T23:26:00Z",
-  "title": "Evening Brief — Fri 11 Dec",
+  "edition": "Morning",
+  "generated": "2026-12-12T13:26:00Z",
+  "title": "Morning Brief — Sat 12 Dec",
   "stories": [
     {
-      "board": "US Senate clears big vote to avoid shutdown",
-      "headline": "US Senate moves the short money plan forward, with a final vote due tonight",
-      "what": "Senators voted 85 to 14 to move the House plan ahead. It pays for most of the government until March 19. A final vote is expected before money runs out at midnight.",
-      "why": "If it passes, US government offices stay open through the holidays.",
-      "sides": "Both parties mostly back it; a bigger year-end bill stalled over money for the Iran war, and Republican leader Thune said he was disappointed they did not do more.",
-      "update": true,
+      "board": "Gunman attacks Milwaukee mosque, guard killed",
+      "headline": "A 19-year-old gunman attacked a Milwaukee Islamic centre during Friday prayers",
+      "what": "One person, a volunteer security guard, was killed and another was hurt at the Islamic Dawah Center. An armed person shot the gunman, who later died. Police say some of his gear showed swastikas (a Nazi hate symbol).",
+      "why": "Police call it a targeted attack on the Muslim community, and the FBI is helping investigate.",
+      "sides": "All sides condemned it; Democrats and Muslim groups like CAIR link it to a wider rise in anti-Muslim hate and call for gun limits, while Fox coverage focused on the police account and the bystander who stopped the shooter.",
+      "update": false,
       "sources": [
-        { "name": "CBS News", "url": "https://www.cbsnews.com/news/government-shutdown-senate-house/" },
-        { "name": "NPR via WUNC", "url": "https://www.wunc.org/news/2026-12-11/senate-inches-closer-to-a-vote-to-avoid-an-end-of-day-government-shutdown" },
-        { "name": "Fox News", "url": "https://www.foxnews.com/live-news/senate-house-votes-avoid-government-shutdown-midnight-deadline-12-11-26" }
+        { "name": "AP via Chicago Sun-Times", "url": "https://chicago.suntimes.com/news/2026/12/11/shooting-at-milwaukee-mosque-leaves-2-dead-including-the-suspected-shooter-ap" },
+        { "name": "Fox News", "url": "https://www.foxnews.com/us/shooting-milwaukee-islamic-center-leaves-2-dead-including-suspected-shooter" },
+        { "name": "Wisconsin Examiner", "url": "https://wisconsinexaminer.com/2026/12/11/two-dead-after-milwaukee-mosque-attacked-by-gunman-in-tactical-gear/" }
       ]
     },
     {
-      "board": "Stocks end their worst week in months",
-      "headline": "Tech stocks bounce Friday, but the market still lost about 3% this week",
-      "what": "The Nasdaq (a group of mostly tech stocks) rose 1.1% today and the S&P 500 rose 0.3%, while the Dow slipped 0.3%. For the week, the S&P 500 fell 3.2% and the Dow fell 3.5%.",
-      "why": "A rise in interest rates (the cost of borrowing) and worries about AI spending shook investors, while cheaper oil helped airlines.",
-      "sides": "No major disagreement.",
+      "board": "Modi meets Carney in Ottawa; trade deal expected",
+      "headline": "After a big Toronto rally, Modi meets Carney in Ottawa today to seal a trade deal",
+      "what": "Modi spoke to thousands at Rogers Centre last night while hundreds of Sikh protesters gathered outside. Today he meets Carney in Ottawa, with a signing ceremony expected for a trade deal.",
+      "why": "Both countries want to more than double trade (buying and selling) to 70 billion dollars by 2030, after years of bad relations.",
+      "sides": "The government says it means jobs and trade; Sikh groups say Canada is moving too fast after the 2023 killing of Hardeep Singh Nijjar, which Ottawa linked to India.",
       "update": true,
       "sources": [
-        { "name": "AP via Yahoo Finance", "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html" }
+        { "name": "AFP via A News", "url": "https://www.anews.com.tr/diplomacy/2026/12/12/india-pm-to-meet-carney-eyeing-canada-trade-deal-as-ties-warm" },
+        { "name": "Particle", "url": "https://particle.news/story/modi-begins-canada-visit-to-push-c70-billion-trade-deal" }
       ]
     },
     {
-      "board": "World leaders welcome Israel's new prime minister",
-      "headline": "About 30 countries congratulate new Israeli PM Gadi Eisenkot",
-      "what": "The US, Canada, France, Britain, India and many others sent good wishes, and Trump invited Eisenkot to the White House. Turkey sent nothing and Russia sent only a short telegram (written message).",
-      "why": "Israel's friends seem ready to work with the new government, but an Israeli diplomat says the goodwill comes with conditions.",
-      "sides": "Allies welcome the change; Netanyahu and right-wing leaders like Smotrich and Ben-Gvir say they will fight to bring the new government down.",
-      "update": true,
+      "board": "Kyiv car bomb, bus strike kill 24",
+      "headline": "A car bomb in Kyiv killed a top Ukrainian general, and a Russian missile hit a bus",
+      "what": "Brig. Gen. Serhii Sirchenko and three others died in a car bombing in central Kyiv on Friday. A Russian missile hit a bus in Zaporizhzhia, killing 20 people and hurting 11, including a child.",
+      "why": "It is one of the deadliest days in a while and shows the war is still very violent.",
+      "sides": "No major disagreement; Ukraine blames Russia, and Russia has not commented.",
+      "update": false,
       "sources": [
-        { "name": "Ynetnews", "url": "https://ynetnews.com/article/hyye619lmg" },
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/r1171bwx7x" }
+        { "name": "AP via ABC7", "url": "https://abc7ny.com/post/ukraine-russia-war-news-today-kyiv-car-bomb-kills-general-3-others-20-killed-missile-strike-bus/20147922/" },
+        { "name": "CTV News", "url": "https://www.ctvnews.ca/world/russia-ukraine-war/article/car-bomb-kills-senior-ukrainian-military-commander-in-kyiv/" }
       ]
     },
     {
-      "board": "Modi rallies in Toronto as protesters gather",
-      "headline": "India's Modi holds a big Toronto rally tonight, with a trade deal expected in Ottawa",
-      "what": "Modi landed at Pearson today for his first official Canada visit in over 10 years and holds a rally at Rogers Centre. Sikh groups planned protests outside, and police warned of downtown road closures.",
-      "why": "Canada and India plan to say they have finished talks on a trade deal (a deal to buy and sell more from each other), with signing next year.",
-      "sides": "The government says better ties help jobs and trade; over 60 groups wrote to Carney objecting to warming up to India so soon. Carney is skipping the rally.",
+      "board": "US shutdown avoided; funding bill goes to Trump",
+      "headline": "The US Senate passed the short money plan, so the government stays open",
+      "what": "Senators voted 82 to 14 last night, just before the midnight deadline. The bill pays for most of the government until March 19 and now goes to Trump to sign.",
+      "why": "Government workers keep getting paid and offices stay open over the holidays.",
+      "sides": "Some Republicans wanted a longer plan; some Democrats called it a blank check (free hand) for Trump's Iran war, though 67 billion dollars in extra war money was left out.",
       "update": true,
       "sources": [
-        { "name": "Reuters via SRN News", "url": "https://srnnews.com/modi-to-seek-trade-deal-in-canada-as-carney-skips-rally-and-sikhs-plan-protests/" },
-        { "name": "CTV News", "url": "https://www.ctvnews.ca/politics/article/indian-pm-modi-lands-in-toronto-ahead-of-rally-at-rogers-centre-thousands-expected/" }
+        { "name": "Fox News", "url": "https://www.foxnews.com/live-news/senate-house-votes-avoid-government-shutdown-midnight-deadline-12-11-26" },
+        { "name": "Government Executive", "url": "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/" }
       ]
     }
   ],
   "quick_hits": [
-    "Houthis (an Iran-backed group in Yemen) now call Saudi Arabia's Jeddah port a target and told people to leave (Khaleej Times).",
-    "Iran declared Saturday a holiday too, to save energy, and Saudi Arabia's crown prince cancelled his G20 trip to watch over security (Khaleej Times).",
-    "Oil fell about 6% today to its lowest in four months on hopes the Iran war winds down (AP)."
+    "Morocco's king welcomed Israel's new prime minister Gadi Eisenkot, who has Moroccan roots (Ynetnews).",
+    "A tanker was hit by an unknown object leaving the Strait of Hormuz; all crew are safe (UKMTO via Times of Israel).",
+    "Trump says a nuclear energy deal with Saudi Arabia depends on Saudi Arabia making peace with Israel (Ynetnews)."
   ],
-  "big_picture": "A shaky week ends calmer: the US is set to dodge a shutdown, markets steady, and Israel and Canada welcome new partners."
+  "big_picture": "A hard Friday of violence in Milwaukee and Ukraine, while Washington avoided a shutdown and Canada and India mend ties."
 }
