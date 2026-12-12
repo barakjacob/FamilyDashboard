@@ -1,62 +1,36 @@
 {
-  "edition": "Morning",
-  "generated": "2026-12-12T13:26:00Z",
-  "title": "Morning Brief — Sat 12 Dec",
+  "edition": "Midday",
+  "generated": "2026-12-12T17:25:53Z",
+  "title": "Midday Brief — Sat 12 Dec",
   "stories": [
     {
-      "board": "Gunman attacks Milwaukee mosque, guard killed",
-      "headline": "A 19-year-old gunman attacked a Milwaukee Islamic centre during Friday prayers",
-      "what": "One person, a volunteer security guard, was killed and another was hurt at the Islamic Dawah Center. An armed person shot the gunman, who later died. Police say some of his gear showed swastikas (a Nazi hate symbol).",
-      "why": "Police call it a targeted attack on the Muslim community, and the FBI is helping investigate.",
-      "sides": "All sides condemned it; Democrats and Muslim groups like CAIR link it to a wider rise in anti-Muslim hate and call for gun limits, while Fox coverage focused on the police account and the bystander who stopped the shooter.",
-      "update": false,
-      "sources": [
-        { "name": "AP via Chicago Sun-Times", "url": "https://chicago.suntimes.com/news/2026/12/11/shooting-at-milwaukee-mosque-leaves-2-dead-including-the-suspected-shooter-ap" },
-        { "name": "Fox News", "url": "https://www.foxnews.com/us/shooting-milwaukee-islamic-center-leaves-2-dead-including-suspected-shooter" },
-        { "name": "Wisconsin Examiner", "url": "https://wisconsinexaminer.com/2026/12/11/two-dead-after-milwaukee-mosque-attacked-by-gunman-in-tactical-gear/" }
-      ]
-    },
-    {
-      "board": "Modi meets Carney in Ottawa; trade deal expected",
-      "headline": "After a big Toronto rally, Modi meets Carney in Ottawa today to seal a trade deal",
-      "what": "Modi spoke to thousands at Rogers Centre last night while hundreds of Sikh protesters gathered outside. Today he meets Carney in Ottawa, with a signing ceremony expected for a trade deal.",
-      "why": "Both countries want to more than double trade (buying and selling) to 70 billion dollars by 2030, after years of bad relations.",
-      "sides": "The government says it means jobs and trade; Sikh groups say Canada is moving too fast after the 2023 killing of Hardeep Singh Nijjar, which Ottawa linked to India.",
+      "board": "Milwaukee mosque gunman and victim named",
+      "headline": "News reports name the Milwaukee mosque gunman and the young guard he killed",
+      "what": "Sources say the gunman was Kaiden Fitterer, 19. The man killed was David Alston, 21, who helped keep the mosque safe. Police say they saw a video that may show the attack was livestreamed (shown live online), but have not confirmed it.",
+      "why": "Police still call it a targeted attack, and the FBI is helping to find out why it happened.",
+      "sides": "No major disagreement on the new facts; Muslim group CAIR calls Alston a hero.",
       "update": true,
       "sources": [
-        { "name": "AFP via A News", "url": "https://www.anews.com.tr/diplomacy/2026/12/12/india-pm-to-meet-carney-eyeing-canada-trade-deal-as-ties-warm" },
-        { "name": "Particle", "url": "https://particle.news/story/modi-begins-canada-visit-to-push-c70-billion-trade-deal" }
+        { "name": "USA Today via Detroit News", "url": "https://www.detroitnews.com/story/news/nation/2026/12/12/milwaukee-mosque-shooting-suspect-identified/93206740007/" },
+        { "name": "ABC News", "url": "https://abcnews.com/US/1-dead-1-injured-shooting-islamic-center-milwaukee/story?id=138857329" }
       ]
     },
     {
-      "board": "Kyiv car bomb, bus strike kill 24",
-      "headline": "A car bomb in Kyiv killed a top Ukrainian general, and a Russian missile hit a bus",
-      "what": "Brig. Gen. Serhii Sirchenko and three others died in a car bombing in central Kyiv on Friday. A Russian missile hit a bus in Zaporizhzhia, killing 20 people and hurting 11, including a child.",
-      "why": "It is one of the deadliest days in a while and shows the war is still very violent.",
-      "sides": "No major disagreement; Ukraine blames Russia, and Russia has not commented.",
+      "board": "Israel picks Ron Prosor as new US ambassador",
+      "headline": "New Israeli PM Eisenkot names Ron Prosor as ambassador to the United States",
+      "what": "Prosor, 68, is now Israel's ambassador (top diplomat) in Germany and once served at the UN. He replaces Yechiel Leiter, who is stepping down.",
+      "why": "America is Israel's most important friend, so this is one of the new government's biggest jobs to fill.",
+      "sides": "No major disagreement; Eisenkot called the US alliance a cornerstone of Israel's safety.",
       "update": false,
       "sources": [
-        { "name": "AP via ABC7", "url": "https://abc7ny.com/post/ukraine-russia-war-news-today-kyiv-car-bomb-kills-general-3-others-20-killed-missile-strike-bus/20147922/" },
-        { "name": "CTV News", "url": "https://www.ctvnews.ca/world/russia-ukraine-war/article/car-bomb-kills-senior-ukrainian-military-commander-in-kyiv/" }
-      ]
-    },
-    {
-      "board": "US shutdown avoided; funding bill goes to Trump",
-      "headline": "The US Senate passed the short money plan, so the government stays open",
-      "what": "Senators voted 82 to 14 last night, just before the midnight deadline. The bill pays for most of the government until March 19 and now goes to Trump to sign.",
-      "why": "Government workers keep getting paid and offices stay open over the holidays.",
-      "sides": "Some Republicans wanted a longer plan; some Democrats called it a blank check (free hand) for Trump's Iran war, though 67 billion dollars in extra war money was left out.",
-      "update": true,
-      "sources": [
-        { "name": "Fox News", "url": "https://www.foxnews.com/live-news/senate-house-votes-avoid-government-shutdown-midnight-deadline-12-11-26" },
-        { "name": "Government Executive", "url": "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/" }
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/rj1egwixml" },
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/sjcopdteqg" }
       ]
     }
   ],
   "quick_hits": [
-    "Morocco's king welcomed Israel's new prime minister Gadi Eisenkot, who has Moroccan roots (Ynetnews).",
-    "A tanker was hit by an unknown object leaving the Strait of Hormuz; all crew are safe (UKMTO via Times of Israel).",
-    "Trump says a nuclear energy deal with Saudi Arabia depends on Saudi Arabia making peace with Israel (Ynetnews)."
+    "Carney meets Modi in Ottawa at 3 p.m. today; the end of trade talks is expected to be announced (PMO, AFP).",
+    "Iran's Revolutionary Guard says a giant oil tanker hit a mine (a hidden sea bomb) in the Strait of Hormuz; not yet confirmed by others (Dawn)."
   ],
-  "big_picture": "A hard Friday of violence in Milwaukee and Ukraine, while Washington avoided a shutdown and Canada and India mend ties."
+  "big_picture": "A quiet Saturday so far: new details in the Milwaukee attack, Israel's new government fills key jobs, and all eyes turn to Carney and Modi this afternoon."
 }
