@@ -1,50 +1,47 @@
 {
-  "edition": "Morning",
-  "generated": "2026-12-13T13:40:00Z",
-  "title": "Morning Brief — Sun 13 Dec",
+  "edition": "Midday",
+  "generated": "2026-12-13T17:30:00Z",
+  "title": "Midday Brief — Sun 13 Dec",
   "stories": [
     {
-      "board": "Huge factory blast in Serbia kills 11",
-      "headline": "Explosions at a Serbian explosives factory kill at least 11 and hurt more than 1,700",
-      "what": "Early Saturday, a big blast and then smaller ones flattened the Prva Iskra factory in Baric, near Belgrade. The whole town of about 6,000 people was told to leave, and its drinking water is unsafe.",
-      "why": "It is one of Europe's worst factory disasters in years, and 41 children are among the hurt.",
-      "sides": "No major disagreement; the cause is not known yet, and Serbia's defence minister has not ruled out sabotage (someone doing it on purpose).",
-      "update": false,
-      "sources": [
-        { "name": "PBS NewsHour (AP)", "url": "https://www.pbs.org/newshour/world/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-over-1700" },
-        { "name": "Fox News", "url": "https://www.foxnews.com/world/massive-factory-blasts-kill-least-11-injure-more-1600-officials-refuse-rule-out-sabotage" }
-      ]
-    },
-    {
-      "board": "Last US House races end the midterms",
-      "headline": "Republicans win Louisiana's two runoffs, the last US House races of 2026",
-      "what": "Republicans Gabe Firment and Blake Miguez won runoffs (second-round votes) in Louisiana. That makes the final count 260 Democrats and 175 Republicans in the House.",
-      "why": "Democrats take a big majority in the House in January, so they can block or push laws against Trump.",
-      "sides": "CBS calls it a small bright spot in a brutal year for Republicans; Fox calls it a late win that helps the party rebuild.",
-      "update": false,
-      "sources": [
-        { "name": "Yahoo News (Reuters)", "url": "https://www.yahoo.com/news/politics/articles/louisiana-runoffs-settle-final-balance-110339909.html" },
-        { "name": "CBS News", "url": "https://www.cbsnews.com/news/louisiana-house-runoffs-republicans-win-midterm-seats/" },
-        { "name": "Fox News", "url": "https://www.foxnews.com/politics/2a-champion-defeats-dem-slavery-jab-maga-republicans-final-midterm-showdown" }
-      ]
-    },
-    {
-      "board": "Israel to approve October 7 inquiry Monday",
-      "headline": "Eisenkot tells Israel's top judge the October 7 inquiry will be set up on Monday",
-      "what": "Ynet reports PM Gadi Eisenkot told Chief Justice Isaac Amit the cabinet will approve a state commission of inquiry (an independent investigation) on Monday. Amit will pick its five members, and it will look at 2014 until now.",
-      "why": "It would finally give official answers about the failures behind the October 7 attack, including during Eisenkot's own time as army chief.",
-      "sides": "Netanyahu's former government wanted a different kind of panel; bereaved families and survivors pushed for this independent one.",
+      "board": "Serbia blast deaths rise to 13",
+      "headline": "Death toll from Serbia's explosives factory blast rises to 13",
+      "what": "Rescuers found more bodies at the Prva Iskra factory near Belgrade, so 13 people are now dead and more than 1,700 hurt. Serbia has added more guards at its military sites.",
+      "why": "The cause is still unknown, and Serbia is acting as if sabotage (someone doing it on purpose) is possible.",
+      "sides": "No major disagreement; officials still have not said what caused the blasts.",
       "update": true,
       "sources": [
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/b1l4nj2xxe" },
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/hksv00fsexe" }
+        { "name": "CBC News", "url": "https://www.cbc.ca/news/world/serbia-explosives-factory-blast-death-toll-9.7459608" },
+        { "name": "CBS News", "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/" }
+      ]
+    },
+    {
+      "board": "Pro-Netanyahu protest turns violent, 30 arrested",
+      "headline": "Netanyahu supporters block Tel Aviv highway for five hours; 30 arrested, five police hurt",
+      "what": "Thousands protesting the new Eisenkot government blocked the Ayalon Highway on Saturday night. Police used water cannons and arrested 30 people, and video shows protesters kicking and punching an officer.",
+      "why": "It shows how angry and split Israel is just days after Netanyahu lost power.",
+      "sides": "Netanyahu said 'We've only just begun' and Ben-Gvir joined the protest; police say protesters attacked officers and a journalist.",
+      "update": false,
+      "sources": [
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/rkuuqlseqg" },
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/bkmbyjogxg" }
+      ]
+    },
+    {
+      "board": "Carney heads to G20 at Trump's Florida club",
+      "headline": "Carney arrives in Florida for the G20 summit at Trump's Doral golf club",
+      "what": "World leaders meet near Miami on Monday and Tuesday. Carney may see Trump there, but no one-on-one meeting is set, and Canada's team keeps working on trade talks.",
+      "why": "US-Canada trade is still stuck, and US Secretary of State Rubio says he does not expect a deal at the summit.",
+      "sides": "No major disagreement.",
+      "update": false,
+      "sources": [
+        { "name": "AP (via WSLS)", "url": "https://www.wsls.com/business/2026/12/13/canadas-carney-stood-up-to-trump-now-hes-bringing-the-global-clout-that-followed-to-the-g20/" }
       ]
     }
   ],
   "quick_hits": [
-    "Police say Friday's shooting at a Milwaukee Islamic centre was a targeted attack on Muslims; the 19-year-old attacker wore armour with a swastika (CBS News, AP).",
-    "Carney flies to Miami today to speak to US business leaders, a day after the Canada-India trade deal, which still needs Parliament's approval (PMO).",
-    "Canadian Jewish groups told Ottawa that Jewish charities are losing their charity status at a much higher rate than others (The CJN)."
+    "Police in St. Petersburg, Florida arrested a man for setting a fire at a Jewish-owned restaurant during Hanukkah; the motive is still being checked (Fox 13).",
+    "A 25-year-old in Texas was arrested after threatening to attack a San Antonio synagogue in a chat with an AI chatbot (Ynetnews)."
   ],
-  "big_picture": "A sad weekend abroad with Serbia's blast, while the US settles its new Congress and Israel moves to investigate October 7."
+  "big_picture": "Serbia counts its losses, Israel's political fight spills into the streets, and Carney gets ready to face Trump at the G20."
 }
