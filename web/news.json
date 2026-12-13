@@ -1,47 +1,60 @@
 {
-  "edition": "Midday",
-  "generated": "2026-12-13T17:30:00Z",
-  "title": "Midday Brief — Sun 13 Dec",
+  "edition": "Evening",
+  "generated": "2026-12-13T23:40:00Z",
+  "title": "Evening Brief — Sun 13 Dec",
   "stories": [
     {
-      "board": "Serbia blast deaths rise to 13",
-      "headline": "Death toll from Serbia's explosives factory blast rises to 13",
-      "what": "Rescuers found more bodies at the Prva Iskra factory near Belgrade, so 13 people are now dead and more than 1,700 hurt. Serbia has added more guards at its military sites.",
-      "why": "The cause is still unknown, and Serbia is acting as if sabotage (someone doing it on purpose) is possible.",
-      "sides": "No major disagreement; officials still have not said what caused the blasts.",
-      "update": true,
-      "sources": [
-        { "name": "CBC News", "url": "https://www.cbc.ca/news/world/serbia-explosives-factory-blast-death-toll-9.7459608" },
-        { "name": "CBS News", "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/" }
-      ]
-    },
-    {
-      "board": "Pro-Netanyahu protest turns violent, 30 arrested",
-      "headline": "Netanyahu supporters block Tel Aviv highway for five hours; 30 arrested, five police hurt",
-      "what": "Thousands protesting the new Eisenkot government blocked the Ayalon Highway on Saturday night. Police used water cannons and arrested 30 people, and video shows protesters kicking and punching an officer.",
-      "why": "It shows how angry and split Israel is just days after Netanyahu lost power.",
-      "sides": "Netanyahu said 'We've only just begun' and Ben-Gvir joined the protest; police say protesters attacked officers and a journalist.",
+      "board": "Iran says 5 tankers hit mines; US disagrees",
+      "headline": "Iran says five oil tankers hit sea mines in the Strait of Hormuz; the US says that is not true",
+      "what": "Iran's Revolutionary Guard (Iran's powerful military force) says five tankers hit mines and caught fire on Saturday night and Sunday. The US rejects the claim.",
+      "why": "A lot of the world's oil goes through this narrow waterway, so trouble there can push up fuel prices.",
+      "sides": "Iran says ships on 'unauthorised routes' hit mines; the US military disputes it. The claims have not been checked by anyone else yet.",
       "update": false,
       "sources": [
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/rkuuqlseqg" },
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/bkmbyjogxg" }
+        { "name": "Gulf News (fact check)", "url": "https://gulfnews.com/world/mena/fact-check-iran-reports-five-tankers-hit-mines-in-hormuz-us-disputes-irgc-claim-1.500782480" },
+        { "name": "CNBC", "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html" }
       ]
     },
     {
-      "board": "Carney heads to G20 at Trump's Florida club",
-      "headline": "Carney arrives in Florida for the G20 summit at Trump's Doral golf club",
-      "what": "World leaders meet near Miami on Monday and Tuesday. Carney may see Trump there, but no one-on-one meeting is set, and Canada's team keeps working on trade talks.",
-      "why": "US-Canada trade is still stuck, and US Secretary of State Rubio says he does not expect a deal at the summit.",
+      "board": "Israel's new government changes course on day one",
+      "headline": "Eisenkot government sends ambassadors back to Spain and Ireland and arrests first Haredi draft dodger",
+      "what": "New Foreign Minister Lapid said Israel's ambassador will return to Spain and Israel wants to reopen its embassy in Ireland. Police also arrested the first ultra-Orthodox man who skipped army service under the new government.",
+      "why": "It shows the new government is quickly changing Netanyahu's policies at home and abroad.",
+      "sides": "Lapid says 'the era of boycotts is over'; ultra-Orthodox minister Goldknopf called the arrest 'a disgrace in a Jewish state'.",
+      "update": false,
+      "sources": [
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/hkay2e2exx" },
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/bk3mx82l7g" }
+      ]
+    },
+    {
+      "board": "Israel gets its first woman finance minister",
+      "headline": "Liran Avisar Ben-Horin becomes Israel's first female finance minister",
+      "what": "She took office on Sunday and promised to end Israel's economic isolation (being cut off from other countries). Her first job is a 2027 budget plan in about two weeks.",
+      "why": "Her choices will decide taxes and spending for millions of Israelis.",
       "sides": "No major disagreement.",
       "update": false,
       "sources": [
-        { "name": "AP (via WSLS)", "url": "https://www.wsls.com/business/2026/12/13/canadas-carney-stood-up-to-trump-now-hes-bringing-the-global-clout-that-followed-to-the-g20/" }
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/business/article/bjhsibneql" }
+      ]
+    },
+    {
+      "board": "Rallies across US for killed chef Jacky Liang",
+      "headline": "More than 100 rallies across the US honour Jacky Liang, a chef beaten to death on the New York subway",
+      "what": "Liang, 42, was attacked by a group of young people on Nov. 25 and died Dec. 4. A 17-year-old charged with murder is due in court on Monday.",
+      "why": "Many people are worried about safety on the subway and about attacks on Asian Americans.",
+      "sides": "No major disagreement; China has asked that the suspects be punished severely.",
+      "update": false,
+      "sources": [
+        { "name": "AP (via ABC News)", "url": "https://abcnews.com/US/wireStory/nationwide-rallies-honor-chinese-immigrant-killed-youths-brutal-138873663" },
+        { "name": "NPR", "url": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally" }
       ]
     }
   ],
   "quick_hits": [
-    "Police in St. Petersburg, Florida arrested a man for setting a fire at a Jewish-owned restaurant during Hanukkah; the motive is still being checked (Fox 13).",
-    "A 25-year-old in Texas was arrested after threatening to attack a San Antonio synagogue in a chat with an AI chatbot (Ynetnews)."
+    "US stocks fell last week (S&P 500 down about 3%) after the Fed raised interest rates; Oracle reports earnings Monday (Beansprout).",
+    "Saudi Arabia's defence minister plans to ask Trump to calm tensions with Iran, Axios reports (Khaleej Times).",
+    "Carney is in Florida for the G20 summit, which starts Monday at Trump's Doral club (CBC)."
   ],
-  "big_picture": "Serbia counts its losses, Israel's political fight spills into the streets, and Carney gets ready to face Trump at the G20."
+  "big_picture": "Danger rises around Iran's oil waters, while Israel's new government moves fast to change direction."
 }
