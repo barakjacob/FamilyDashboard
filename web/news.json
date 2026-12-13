@@ -1,47 +1,50 @@
 {
-  "edition": "Evening",
-  "generated": "2026-12-12T23:26:02Z",
-  "title": "Evening Brief — Sat 12 Dec",
+  "edition": "Morning",
+  "generated": "2026-12-13T13:40:00Z",
+  "title": "Morning Brief — Sun 13 Dec",
   "stories": [
     {
-      "board": "Canada and India finish big trade deal",
-      "headline": "Carney and Modi finish talks on a trade deal and sign defence agreements",
-      "what": "Canada and India agreed to cut or remove tariffs (taxes on goods from another country) on more than 95% of their trade. They also signed deals to work together on defence (the military) and new ideas.",
-      "why": "Trade between the two countries could more than double by 2030, after years of bad relations.",
-      "sides": "The government calls it a deep new partnership; Sikh groups protested on Parliament Hill, still upset over the 2023 killing of a Sikh activist that Canada linked to India.",
-      "update": true,
-      "sources": [
-        { "name": "BNN Bloomberg (Canadian Press)", "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/12/canada-india-conclude-trade-talks-ink-defence-deal-as-narendra-modi-visits-ottawa/" },
-        { "name": "CBS News (AP)", "url": "https://www.cbsnews.com/news/canada-india-free-trade-deal-tariffs/" }
-      ]
-    },
-    {
-      "board": "Russia offers holiday pauses in Ukraine war",
-      "headline": "After deadly bus attacks, Russia says it will pause fighting over the holidays",
-      "what": "Russian strikes on two buses in Zaporizhzhia killed at least 26 people. Russia then said it would stop fighting Dec 31 to Jan 2 and Jan 6 to 8. Ukraine wants Dec 24 to 26 added too.",
-      "why": "It could be the first real break in fighting in a long time, and both sides also agreed to swap 3,404 prisoners of war.",
-      "sides": "No major disagreement on the facts; Zelensky called the bus attack deliberate, and Carney called it unconscionable (very wrong).",
-      "update": true,
-      "sources": [
-        { "name": "Kyiv Post", "url": "https://www.kyivpost.com/post/92766" },
-        { "name": "Kyiv Independent", "url": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/" }
-      ]
-    },
-    {
-      "board": "Rival rallies in Tel Aviv over new government",
-      "headline": "Netanyahu supporters and hostage families hold rival rallies in Tel Aviv",
-      "what": "Ynet reports Netanyahu supporters blocked a Tel Aviv highway and clashed with police at a big march against new PM Gadi Eisenkot. Nearby, hostage families held a rally backing the new government.",
-      "why": "It shows Israel is still deeply split after the change of prime minister.",
-      "sides": "Netanyahu's camp opposes the new leaders; hostage families say \"Yes to change, no to hate.\"",
+      "board": "Huge factory blast in Serbia kills 11",
+      "headline": "Explosions at a Serbian explosives factory kill at least 11 and hurt more than 1,700",
+      "what": "Early Saturday, a big blast and then smaller ones flattened the Prva Iskra factory in Baric, near Belgrade. The whole town of about 6,000 people was told to leave, and its drinking water is unsafe.",
+      "why": "It is one of Europe's worst factory disasters in years, and 41 children are among the hurt.",
+      "sides": "No major disagreement; the cause is not known yet, and Serbia's defence minister has not ruled out sabotage (someone doing it on purpose).",
       "update": false,
       "sources": [
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/rkuuqlseqg" }
+        { "name": "PBS NewsHour (AP)", "url": "https://www.pbs.org/newshour/world/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-over-1700" },
+        { "name": "Fox News", "url": "https://www.foxnews.com/world/massive-factory-blasts-kill-least-11-injure-more-1600-officials-refuse-rule-out-sabotage" }
+      ]
+    },
+    {
+      "board": "Last US House races end the midterms",
+      "headline": "Republicans win Louisiana's two runoffs, the last US House races of 2026",
+      "what": "Republicans Gabe Firment and Blake Miguez won runoffs (second-round votes) in Louisiana. That makes the final count 260 Democrats and 175 Republicans in the House.",
+      "why": "Democrats take a big majority in the House in January, so they can block or push laws against Trump.",
+      "sides": "CBS calls it a small bright spot in a brutal year for Republicans; Fox calls it a late win that helps the party rebuild.",
+      "update": false,
+      "sources": [
+        { "name": "Yahoo News (Reuters)", "url": "https://www.yahoo.com/news/politics/articles/louisiana-runoffs-settle-final-balance-110339909.html" },
+        { "name": "CBS News", "url": "https://www.cbsnews.com/news/louisiana-house-runoffs-republicans-win-midterm-seats/" },
+        { "name": "Fox News", "url": "https://www.foxnews.com/politics/2a-champion-defeats-dem-slavery-jab-maga-republicans-final-midterm-showdown" }
+      ]
+    },
+    {
+      "board": "Israel to approve October 7 inquiry Monday",
+      "headline": "Eisenkot tells Israel's top judge the October 7 inquiry will be set up on Monday",
+      "what": "Ynet reports PM Gadi Eisenkot told Chief Justice Isaac Amit the cabinet will approve a state commission of inquiry (an independent investigation) on Monday. Amit will pick its five members, and it will look at 2014 until now.",
+      "why": "It would finally give official answers about the failures behind the October 7 attack, including during Eisenkot's own time as army chief.",
+      "sides": "Netanyahu's former government wanted a different kind of panel; bereaved families and survivors pushed for this independent one.",
+      "update": true,
+      "sources": [
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/b1l4nj2xxe" },
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/hksv00fsexe" }
       ]
     }
   ],
   "quick_hits": [
-    "Israel's new government is expected on Monday to approve an official inquiry (a deep investigation) into the October 7 attack (Ynetnews).",
-    "Milwaukee mourns David Alston, 21, a volunteer guard killed in Friday's attack on an Islamic centre (NBC News)."
+    "Police say Friday's shooting at a Milwaukee Islamic centre was a targeted attack on Muslims; the 19-year-old attacker wore armour with a swastika (CBS News, AP).",
+    "Carney flies to Miami today to speak to US business leaders, a day after the Canada-India trade deal, which still needs Parliament's approval (PMO).",
+    "Canadian Jewish groups told Ottawa that Jewish charities are losing their charity status at a much higher rate than others (The CJN)."
   ],
-  "big_picture": "A day of deals and pauses: Canada and India make up on trade, and Russia offers holiday breaks in the war, while Israel stays divided."
+  "big_picture": "A sad weekend abroad with Serbia's blast, while the US settles its new Congress and Israel moves to investigate October 7."
 }
