@@ -1,61 +1,36 @@
 {
-  "edition": "Morning",
-  "generated": "2026-12-14T13:40:00Z",
-  "title": "Morning Brief — Mon 14 Dec",
+  "edition": "Midday",
+  "generated": "2026-12-14T17:35:00Z",
+  "title": "Midday Brief — Mon 14 Dec",
   "stories": [
     {
-      "board": "Former PM Paul Martin dies at 88",
-      "headline": "Paul Martin, Canada's prime minister from 2003 to 2006, has died at 88",
-      "what": "His family shared the news on Sunday afternoon. Before leading the country, he was Jean Chrétien's finance minister (the person in charge of the government's money).",
-      "why": "He was Canada's 21st prime minister and a big name in Canadian politics for decades.",
-      "sides": "No major disagreement.",
-      "update": false,
-      "sources": [
-        { "name": "Global News", "url": "https://globalnews.ca/news/12190999/paul-martin-death/" },
-        { "name": "CTV News", "url": "https://www.ctvnews.ca/politics/article/former-prime-minister-paul-martin-dies-at-age-88/" }
-      ]
-    },
-    {
-      "board": "Iran drones hit at Kuwait; tanker fire confirmed",
-      "headline": "Kuwait shoots down drones as Iran targets a US-used air base; one tanker fire is confirmed",
-      "what": "Iran says it struck a communications centre at a Kuwait air base used by the US; Kuwait says it shot the drones down. A UK shipping office confirmed one tanker was hit and caught fire near Oman.",
-      "why": "Attacks are spreading beyond the sea lane, which can push up oil and fuel prices.",
-      "sides": "Iran says five tankers hit mines; the US military says no ships hit mines in the main lanes. Kuwait, Saudi Arabia and the UAE condemned the drone attack.",
+      "board": "G20 talks begin; Vietnam trade deal expected",
+      "headline": "Trump opens the G20 in Florida, with a trade deal with Vietnam expected",
+      "what": "Leaders began their first meeting Monday. US trade chief Greer said Vietnam would cut tariffs (taxes on imports) to zero on US factory goods and almost all US farm goods.",
+      "why": "Canada still faces a planned 50% US tariff on cars, so trade talks here matter for Canadian jobs.",
+      "sides": "No major left-right split on the facts; coverage focuses on who is missing: Ukraine and South Africa were not invited, and Putin joins only by video.",
       "update": true,
       "sources": [
-        { "name": "Arab News (Reuters/AFP)", "url": "https://www.arabnews.com/middle-east/tanker-struck-in-hormuz-as-kuwait-responds-to-hostile-drone-attacks-3016381" },
-        { "name": "Baird Maritime (Reuters)", "url": "https://www.bairdmaritime.com/security/incidents/acts-of-war/hormuz-clash-of-claims-iran-says-five-tankers-struck-mines-us-says-no-ships-were-hit" }
+        { "name": "NewsLooks", "url": "https://www.newslooks.com/trump-kicks-off-florida-g20-summit-with-trade-ai-and-ukraine-in-focus/" },
+        { "name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/article/g20-summit-kicks-off-in-miami-with-a-vietnam-trade-deal-expected-and-another-trump-xi-meeting-100000131.html" },
+        { "name": "ABC News", "url": "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178" }
       ]
     },
     {
-      "board": "Israel approves October 7 inquiry",
-      "headline": "Israel's cabinet votes unanimously for an official inquiry into the October 7 attack",
-      "what": "In its first regular meeting, Eisenkot's government set up a five-member state commission (an official investigation panel). Both Netanyahu and Eisenkot are expected to be questioned.",
-      "why": "Families of victims pushed for this for over three years to find out what went wrong.",
-      "sides": "Lapid said it is 'far too late' but welcome; some families fear a cover-up, and health officials criticised leaving out care of the wounded.",
+      "board": "Israel sends ambassadors back to Spain, Ireland",
+      "headline": "New Foreign Minister Lapid ends Israel's boycott of Spain and Ireland",
+      "what": "Lapid said Israel will send its ambassador back to Madrid and try to reopen its embassy (official office in another country) in Dublin. He said 'the entire policy of boycotts ends today.'",
+      "why": "Israel had pulled back after both countries recognised a Palestinian state; this is a big change under the new government.",
+      "sides": "No major disagreement in coverage so far.",
       "update": false,
       "sources": [
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/hk500jnalmg" },
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/bketggpemg" }
-      ]
-    },
-    {
-      "board": "G20 opens at Trump's Florida golf club",
-      "headline": "World leaders, including Carney and Xi, meet at Trump's Doral resort for the G20",
-      "what": "The two-day summit (big meeting of top countries) runs Monday and Tuesday. Trump and China's Xi plan a small dinner Tuesday; their trade truce (a pause in the tariff fight) ends Jan. 10.",
-      "why": "Deals made here could change tariffs (taxes on imports) that affect prices in Canada and the US.",
-      "sides": "Fox frames it as a test of Trump's trade plans on his own turf; others point out South Africa and Ukraine were not invited and Putin joins only by video.",
-      "update": false,
-      "sources": [
-        { "name": "Fox News", "url": "https://www.foxnews.com/politics/trump-brings-world-leaders-onto-his-home-turf-trade-fights-old-feuds-far-from-settled" },
-        { "name": "MercoPress", "url": "https://en.mercopress.com/2026/12/14/trump-hosts-g20-at-his-doral-club-with-xi-meeting-in-focus" },
-        { "name": "NPR via BPR", "url": "https://www.bpr.org/2026-12-14/trump-to-host-g20-global-summit-in-doral" }
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/hkay2e2exx" }
       ]
     }
   ],
   "quick_hits": [
-    "US stock futures are a little higher after last week's AI-stock selloff; Oracle and Micron report earnings this week (Reuters via KELO).",
-    "Thirty people were arrested after a pro-Netanyahu protest blocked Tel Aviv's main highway for about five hours on Saturday night (Ynetnews)."
+    "US stocks are mostly steady after last week's AI-stock drop; Oracle reports earnings after the close today (AP via BNN Bloomberg).",
+    "Anthropic shares rose in early trading even as up to 303 million more shares can now be sold (Reuters)."
   ],
-  "big_picture": "Canada mourns a former leader, while world leaders meet in Florida as trouble near Iran spreads."
+  "big_picture": "Trade talk fills the G20's first day, while Israel's new government quickly changes course abroad."
 }
