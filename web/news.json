@@ -1,60 +1,61 @@
 {
-  "edition": "Evening",
-  "generated": "2026-12-13T23:40:00Z",
-  "title": "Evening Brief — Sun 13 Dec",
+  "edition": "Morning",
+  "generated": "2026-12-14T13:40:00Z",
+  "title": "Morning Brief — Mon 14 Dec",
   "stories": [
     {
-      "board": "Iran says 5 tankers hit mines; US disagrees",
-      "headline": "Iran says five oil tankers hit sea mines in the Strait of Hormuz; the US says that is not true",
-      "what": "Iran's Revolutionary Guard (Iran's powerful military force) says five tankers hit mines and caught fire on Saturday night and Sunday. The US rejects the claim.",
-      "why": "A lot of the world's oil goes through this narrow waterway, so trouble there can push up fuel prices.",
-      "sides": "Iran says ships on 'unauthorised routes' hit mines; the US military disputes it. The claims have not been checked by anyone else yet.",
-      "update": false,
-      "sources": [
-        { "name": "Gulf News (fact check)", "url": "https://gulfnews.com/world/mena/fact-check-iran-reports-five-tankers-hit-mines-in-hormuz-us-disputes-irgc-claim-1.500782480" },
-        { "name": "CNBC", "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html" }
-      ]
-    },
-    {
-      "board": "Israel's new government changes course on day one",
-      "headline": "Eisenkot government sends ambassadors back to Spain and Ireland and arrests first Haredi draft dodger",
-      "what": "New Foreign Minister Lapid said Israel's ambassador will return to Spain and Israel wants to reopen its embassy in Ireland. Police also arrested the first ultra-Orthodox man who skipped army service under the new government.",
-      "why": "It shows the new government is quickly changing Netanyahu's policies at home and abroad.",
-      "sides": "Lapid says 'the era of boycotts is over'; ultra-Orthodox minister Goldknopf called the arrest 'a disgrace in a Jewish state'.",
-      "update": false,
-      "sources": [
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/hkay2e2exx" },
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/bk3mx82l7g" }
-      ]
-    },
-    {
-      "board": "Israel gets its first woman finance minister",
-      "headline": "Liran Avisar Ben-Horin becomes Israel's first female finance minister",
-      "what": "She took office on Sunday and promised to end Israel's economic isolation (being cut off from other countries). Her first job is a 2027 budget plan in about two weeks.",
-      "why": "Her choices will decide taxes and spending for millions of Israelis.",
+      "board": "Former PM Paul Martin dies at 88",
+      "headline": "Paul Martin, Canada's prime minister from 2003 to 2006, has died at 88",
+      "what": "His family shared the news on Sunday afternoon. Before leading the country, he was Jean Chrétien's finance minister (the person in charge of the government's money).",
+      "why": "He was Canada's 21st prime minister and a big name in Canadian politics for decades.",
       "sides": "No major disagreement.",
       "update": false,
       "sources": [
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/business/article/bjhsibneql" }
+        { "name": "Global News", "url": "https://globalnews.ca/news/12190999/paul-martin-death/" },
+        { "name": "CTV News", "url": "https://www.ctvnews.ca/politics/article/former-prime-minister-paul-martin-dies-at-age-88/" }
       ]
     },
     {
-      "board": "Rallies across US for killed chef Jacky Liang",
-      "headline": "More than 100 rallies across the US honour Jacky Liang, a chef beaten to death on the New York subway",
-      "what": "Liang, 42, was attacked by a group of young people on Nov. 25 and died Dec. 4. A 17-year-old charged with murder is due in court on Monday.",
-      "why": "Many people are worried about safety on the subway and about attacks on Asian Americans.",
-      "sides": "No major disagreement; China has asked that the suspects be punished severely.",
+      "board": "Iran drones hit at Kuwait; tanker fire confirmed",
+      "headline": "Kuwait shoots down drones as Iran targets a US-used air base; one tanker fire is confirmed",
+      "what": "Iran says it struck a communications centre at a Kuwait air base used by the US; Kuwait says it shot the drones down. A UK shipping office confirmed one tanker was hit and caught fire near Oman.",
+      "why": "Attacks are spreading beyond the sea lane, which can push up oil and fuel prices.",
+      "sides": "Iran says five tankers hit mines; the US military says no ships hit mines in the main lanes. Kuwait, Saudi Arabia and the UAE condemned the drone attack.",
+      "update": true,
+      "sources": [
+        { "name": "Arab News (Reuters/AFP)", "url": "https://www.arabnews.com/middle-east/tanker-struck-in-hormuz-as-kuwait-responds-to-hostile-drone-attacks-3016381" },
+        { "name": "Baird Maritime (Reuters)", "url": "https://www.bairdmaritime.com/security/incidents/acts-of-war/hormuz-clash-of-claims-iran-says-five-tankers-struck-mines-us-says-no-ships-were-hit" }
+      ]
+    },
+    {
+      "board": "Israel approves October 7 inquiry",
+      "headline": "Israel's cabinet votes unanimously for an official inquiry into the October 7 attack",
+      "what": "In its first regular meeting, Eisenkot's government set up a five-member state commission (an official investigation panel). Both Netanyahu and Eisenkot are expected to be questioned.",
+      "why": "Families of victims pushed for this for over three years to find out what went wrong.",
+      "sides": "Lapid said it is 'far too late' but welcome; some families fear a cover-up, and health officials criticised leaving out care of the wounded.",
       "update": false,
       "sources": [
-        { "name": "AP (via ABC News)", "url": "https://abcnews.com/US/wireStory/nationwide-rallies-honor-chinese-immigrant-killed-youths-brutal-138873663" },
-        { "name": "NPR", "url": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally" }
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/hk500jnalmg" },
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/bketggpemg" }
+      ]
+    },
+    {
+      "board": "G20 opens at Trump's Florida golf club",
+      "headline": "World leaders, including Carney and Xi, meet at Trump's Doral resort for the G20",
+      "what": "The two-day summit (big meeting of top countries) runs Monday and Tuesday. Trump and China's Xi plan a small dinner Tuesday; their trade truce (a pause in the tariff fight) ends Jan. 10.",
+      "why": "Deals made here could change tariffs (taxes on imports) that affect prices in Canada and the US.",
+      "sides": "Fox frames it as a test of Trump's trade plans on his own turf; others point out South Africa and Ukraine were not invited and Putin joins only by video.",
+      "update": false,
+      "sources": [
+        { "name": "Fox News", "url": "https://www.foxnews.com/politics/trump-brings-world-leaders-onto-his-home-turf-trade-fights-old-feuds-far-from-settled" },
+        { "name": "MercoPress", "url": "https://en.mercopress.com/2026/12/14/trump-hosts-g20-at-his-doral-club-with-xi-meeting-in-focus" },
+        { "name": "NPR via BPR", "url": "https://www.bpr.org/2026-12-14/trump-to-host-g20-global-summit-in-doral" }
       ]
     }
   ],
   "quick_hits": [
-    "US stocks fell last week (S&P 500 down about 3%) after the Fed raised interest rates; Oracle reports earnings Monday (Beansprout).",
-    "Saudi Arabia's defence minister plans to ask Trump to calm tensions with Iran, Axios reports (Khaleej Times).",
-    "Carney is in Florida for the G20 summit, which starts Monday at Trump's Doral club (CBC)."
+    "US stock futures are a little higher after last week's AI-stock selloff; Oracle and Micron report earnings this week (Reuters via KELO).",
+    "Thirty people were arrested after a pro-Netanyahu protest blocked Tel Aviv's main highway for about five hours on Saturday night (Ynetnews)."
   ],
-  "big_picture": "Danger rises around Iran's oil waters, while Israel's new government moves fast to change direction."
+  "big_picture": "Canada mourns a former leader, while world leaders meet in Florida as trouble near Iran spreads."
 }
