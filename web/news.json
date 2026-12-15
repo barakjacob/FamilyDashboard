@@ -1,48 +1,59 @@
 {
-  "edition": "Midday",
-  "generated": "2026-12-15T17:35:00Z",
-  "title": "Midday Brief — Tue 15 Dec",
+  "edition": "Evening",
+  "generated": "2026-12-15T23:40:00Z",
+  "title": "Evening Brief — Tue 15 Dec",
   "stories": [
     {
-      "board": "Jerusalem tower fire probed as possible arson",
-      "headline": "Police check if a big fire at a Jerusalem tower was arson (set on purpose)",
-      "what": "Monday night a fire spread through Migdal Ha'ir, a 20-floor tower in central Jerusalem. Firefighters rescued 82 people; 2 are badly hurt and 8 moderately hurt. No one died.",
-      "why": "Investigators found flammable (easy to burn) material, and the building had no fire safety approval since 2016.",
+      "board": "Dow drops 786 points on rate-hike fears",
+      "headline": "US stocks fall hard; the Dow and Nasdaq are now down for 2026",
+      "what": "The Dow fell 786 points (1.6%) and the S&P 500 fell 1.3%. A top Fed official said prices are rising too fast and rates may need to go up again next year. Canada's TSX fell 0.5%, its fourth loss in a row.",
+      "why": "Higher interest rates (the cost of borrowing money) make loans, mortgages and business costs more expensive.",
       "sides": "No major disagreement.",
       "update": false,
       "sources": [
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/hk2dmyceml" },
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/b1axn0tgqg" }
+        { "name": "The Company Chronicle", "url": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026" },
+        { "name": "Alain Guillot market recap", "url": "https://www.alainguillot.com/stock-market-recap-december-15-2026/" }
       ]
     },
     {
-      "board": "Carney: no bad deal to stop auto tariffs",
-      "headline": "Carney says Canada will not sign a bad trade deal, even with a 50% car tariff coming",
-      "what": "At the G20 in Florida, Carney said Canada will not sign a deal that hurts its car industry. The US plans 50% tariffs (extra taxes on imports) on Canadian cars, parts and steel from Jan. 1.",
-      "why": "Many Ontario jobs depend on selling cars and steel to the US, and there are only about two weeks left.",
-      "sides": "US trade chief Jamieson Greer only said 'We'll see' about a deal; Poilievre's Conservatives have criticized how Carney handles the talks.",
-      "update": false,
+      "board": "Carney: US trade talks stuck in place",
+      "headline": "As the G20 ends, Carney says Canada-US trade talks have barely moved",
+      "what": "Carney said talks are in about the same place as a month ago and need a few more rounds. Trump spent much of the summit focused on China's leader Xi Jinping.",
+      "why": "US tariffs (extra taxes) of 50% on Canadian cars, parts and steel are set to start Jan. 1.",
+      "sides": "Trade Minister LeBlanc called the talks constructive (helpful); Conservatives have criticized how Carney handles the talks.",
+      "update": true,
       "sources": [
-        { "name": "CBC via Yahoo News Canada", "url": "https://ca.news.yahoo.com/carney-says-wont-sign-bad-153840536.html" },
-        { "name": "KelownaNow", "url": "https://www.nowmediacities.com/news/5-things-you-need-to-know-this-morning-dec-15-2026/" }
+        { "name": "Canada News Media", "url": "https://canadanewsmedia.ca/carney-says-canada-u-s-talks-stalled-as-trump-courts-xi" }
       ]
     },
     {
-      "board": "El Al jet clips Delta plane at JFK",
-      "headline": "An El Al plane and a Delta Connection plane touched tails at New York's JFK airport",
-      "what": "Just after midnight, the El Al jet going to Tel Aviv hit the tail of an Endeavor Air plane while being towed. Three people had minor injuries; the El Al flight was cancelled.",
-      "why": "The two planes carried 310 people; officials are still looking for the cause.",
-      "sides": "No major disagreement; El Al said safety was never at risk.",
+      "board": "Eisenkot's first security meeting focuses on Iran",
+      "headline": "Israel's new prime minister holds his first security cabinet meeting",
+      "what": "PM Gadi Eisenkot met top ministers for two hours about Gaza, Lebanon, Syria and mostly Iran. He is expected to visit Trump in Florida next week.",
+      "why": "It is the first big test of how the new government will handle Israel's security.",
+      "sides": "No major disagreement on the meeting; Netanyahu's supporters keep protesting against the new government.",
       "update": false,
       "sources": [
-        { "name": "FOX 5 New York", "url": "https://www.fox5ny.com/news/jfk-airport-plane-collision-el-al-endeavor-air" },
-        { "name": "Axios", "url": "https://www.axios.com/2026/12/15/jfk-airport-planes-collide-clips" }
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/bkgoyzjwmx" },
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/rkuuqlseqg" }
+      ]
+    },
+    {
+      "board": "Ottawa accepts plan to fight antisemitism",
+      "headline": "Ottawa says yes to a new council's ideas for fighting hate, including anti-Jewish hate",
+      "what": "Carney's inclusion council asked for more meetings on rising antisemitism (hate against Jews) and research on campus antisemitism. Heritage Minister Marc Miller said Ottawa accepts and will act in early 2027.",
+      "why": "Anti-Jewish incidents in Canada have been rising, and this council replaced the special antisemitism envoy job.",
+      "sides": "Conservatives and some community groups say the council is unrepresentative and too slow; the government says it is acting.",
+      "update": false,
+      "sources": [
+        { "name": "CP24 (Canadian Press)", "url": "https://www.cp24.com/news/canada/2026/12/15/carneys-inclusion-council-calls-for-co-ordinated-efforts-to-combat-hate/" }
       ]
     }
   ],
   "quick_hits": [
-    "US stocks are mixed this morning: Oracle jumped almost 10% after strong AI cloud sales, but Bitcoin fell again, near $45,000.",
-    "Prices businesses pay rose 4.9% in a year (the PPI report), which could keep interest rates high."
+    "Trump and Xi met for dinner tonight in Florida; no deal yet on their trade truce (pause in the trade fight), which ends Jan. 10.",
+    "The EU's top diplomat said she will drop a plan that could have cut Israel out of a big EU science program (Ynetnews).",
+    "Ottawa released a cyber plan (to protect computers from hackers) after hackers stole about 125,000 Global Affairs files."
   ],
-  "big_picture": "Safety scares in Jerusalem and New York, while Canada's trade deadline gets closer."
+  "big_picture": "Worries about prices and interest rates hit markets, while Canada still waits on a US trade deal."
 }
