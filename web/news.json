@@ -1,62 +1,50 @@
 {
-  "edition": "Evening",
-  "generated": "2026-12-14T23:40:00Z",
-  "title": "Evening Brief — Mon 14 Dec",
+  "edition": "Morning",
+  "generated": "2026-12-15T13:25:00Z",
+  "title": "Morning Brief — Tue 15 Dec",
   "stories": [
     {
-      "board": "Trump says Russia agrees to Christmas ceasefire",
-      "headline": "At the G20, Trump says Putin agreed to stop fighting in Ukraine on Dec. 24, 25 and 26",
-      "what": "Trump told G20 leaders he had just spoken with Putin and Russia agreed to a full ceasefire (a pause in fighting) over Christmas. Last week only New Year and Orthodox Christmas dates were agreed.",
-      "why": "It would be the first break in the war on Ukraine's Christmas, but it is not final until both countries confirm it.",
-      "sides": "Outlets agree on what Trump said; Ukraine has not yet commented on today's news, and Putin added that Ukraine's leaders must 'confirm their legitimacy' (show they are the rightful government).",
+      "board": "Israel approves official October 7 investigation",
+      "headline": "Israel's new government sets up a state commission (an official, independent investigation) into the October 7 attack",
+      "what": "Prime Minister Gadi Eisenkot's cabinet all voted yes on Monday, 1,164 days after the Hamas attack. Five members picked by the chief justice will look at what went wrong, from 2014 to January 2026.",
+      "why": "Families have waited years to learn why Israel was not ready; a first report is due within one year and a final one within two.",
+      "sides": "Victims' families welcomed it; Itamar Ben-Gvir strongly opposed it and a Likud lawmaker said he will not cooperate. The cabinet chose to leave out Qatar's role.",
+      "update": false,
+      "sources": [
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/h1bir86gqx" },
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/b1l4nj2xxe" }
+      ]
+    },
+    {
+      "board": "Russia orders Christmas pause in Ukraine fighting",
+      "headline": "Russia confirms a ceasefire (a pause in fighting) in Ukraine from Dec. 24 to 26",
+      "what": "After Trump announced it at the G20, US envoy Jared Kushner and Russia's defense ministry confirmed the Christmas pause. With the New Year and Orthodox Christmas pauses, it adds up to about nine days of no fighting.",
+      "why": "It would be the longest break in the war in a long time and could help peace talks.",
+      "sides": "No major disagreement on the facts; Ukraine had earlier said it would respect holiday pauses, but many worry whether they will hold.",
       "update": true,
       "sources": [
-        { "name": "ABC News", "url": "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178" },
-        { "name": "Euronews", "url": "https://www.euronews.com/2026/12/11/trump-says-putin-has-agreed-to-festive-truces-in-ukraine-and-a-prisoner-swap" },
-        { "name": "Axios", "url": "https://www.axios.com/2026/12/11/trump-putin-ukraine-ceasefire-holidays" },
-        { "name": "Miami Herald via Spokesman-Review", "url": "https://www.spokesman.com/stories/2026/dec/14/global-leaders-weigh-trade-deals-war-and-ai-at-tru/" }
+        { "name": "Axios", "url": "https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump" },
+        { "name": "Fox News", "url": "https://www.foxnews.com/politics/trump-announces-traditional-christmas-ceasefire-russia-ukraine-war" },
+        { "name": "Kyiv Post", "url": "https://www.kyivpost.com/post/92962" }
       ]
     },
     {
-      "board": "Stocks drop 1%; Oracle beats forecasts",
-      "headline": "US stocks fall again, then Oracle's strong results lift its shares after the close",
-      "what": "The Dow, S&P 500 and Nasdaq each fell about 1% as tech and chip stocks slid. After the bell, Oracle earned more than experts expected ($22.1 billion in sales) and its stock rose about 4%.",
-      "why": "Investors are nervous about AI companies; Oracle is a big test of whether AI spending is paying off.",
+      "board": "US stocks fall into a correction",
+      "headline": "The S&P 500 is now more than 10% below its record, called a correction (a big drop)",
+      "what": "The S&P 500 fell 1.2% Monday to 6,984, about 10.7% below its October high. Bitcoin dropped below $45,000 for the first time in over two years. Futures are up a little this morning.",
+      "why": "Many people's savings and retirement money are in these stocks, and investors are worried about AI spending and higher interest rates.",
       "sides": "No major disagreement.",
-      "update": false,
+      "update": true,
       "sources": [
-        { "name": "Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-s-and-p-500-sinks-1-as-oracle-earnings-raise-the-stakes-for-micron-and-the-ai-trade/" },
-        { "name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/article/oracle-beats-on-earnings-and-revenue-210729373.html" }
-      ]
-    },
-    {
-      "board": "China earthquake kills at least 62",
-      "headline": "Earthquake in northwest China kills at least 62 people",
-      "what": "A strong earthquake hit Gansu province early Monday. At least 62 people died and 121 were hurt; rescuers are searching rubble (broken pieces of buildings) in freezing cold.",
-      "why": "It is one of China's deadliest quakes in years, and dozens of people may still be trapped.",
-      "sides": "No major disagreement.",
-      "update": false,
-      "sources": [
-        { "name": "AP via Irish Examiner", "url": "https://www.irishexaminer.com/world/arid-41950057.html" },
-        { "name": "Fox News", "url": "https://www.foxnews.com/world/china-earthquake-kills-dozens-gansu-province-rescue-efforts" }
-      ]
-    },
-    {
-      "board": "Instagram, Facebook, WhatsApp went down worldwide",
-      "headline": "Meta's apps stopped working for many people around the world",
-      "what": "Instagram, Facebook and WhatsApp had problems in Asia, Europe and North America on Monday. Meta says it is fixed and said sorry, but has not explained the cause.",
-      "why": "Billions of people use these apps to talk to family and run businesses.",
-      "sides": "No major disagreement.",
-      "update": false,
-      "sources": [
-        { "name": "Quartz", "url": "https://qz.com/meta-facebook-instagram-whatsapp-outage-recovery-121426" }
+        { "name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-rise-p-500-120705070.html" },
+        { "name": "AOL / Yahoo Finance", "url": "https://www.aol.com/articles/stock-market-today-dow-p-093033000.html" }
       ]
     }
   ],
   "quick_hits": [
-    "Trump said he believes Saudi Arabia will join the Abraham Accords (peace deals with Israel) 'hopefully soon' (Ynetnews).",
-    "Russia and Ukraine plan to swap 3,404 prisoners, about Dec. 15 to 16 (Euronews).",
-    "Boeing shares fell about 5% after a planned engine fix failed testing (Motley Fool)."
+    "At the G20 in Miami, Carney said 'all of us are under attack' and warned about AI used in cyberattacks (computer attacks) (CTV News).",
+    "Trump hosts China's leader Xi Jinping for dinner in Florida tonight; their trade truce ends Jan. 10.",
+    "Canada's new foreign policy plan aims to double exports to countries other than the US by 2035 (The Hub)."
   ],
-  "big_picture": "Hopes for a Christmas pause in Ukraine grow, while markets stay jumpy about AI."
+  "big_picture": "A big week for peace hopes and accountability, while money markets stay nervous."
 }
