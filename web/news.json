@@ -1,50 +1,48 @@
 {
-  "edition": "Morning",
-  "generated": "2026-12-15T13:25:00Z",
-  "title": "Morning Brief — Tue 15 Dec",
+  "edition": "Midday",
+  "generated": "2026-12-15T17:35:00Z",
+  "title": "Midday Brief — Tue 15 Dec",
   "stories": [
     {
-      "board": "Israel approves official October 7 investigation",
-      "headline": "Israel's new government sets up a state commission (an official, independent investigation) into the October 7 attack",
-      "what": "Prime Minister Gadi Eisenkot's cabinet all voted yes on Monday, 1,164 days after the Hamas attack. Five members picked by the chief justice will look at what went wrong, from 2014 to January 2026.",
-      "why": "Families have waited years to learn why Israel was not ready; a first report is due within one year and a final one within two.",
-      "sides": "Victims' families welcomed it; Itamar Ben-Gvir strongly opposed it and a Likud lawmaker said he will not cooperate. The cabinet chose to leave out Qatar's role.",
+      "board": "Jerusalem tower fire probed as possible arson",
+      "headline": "Police check if a big fire at a Jerusalem tower was arson (set on purpose)",
+      "what": "Monday night a fire spread through Migdal Ha'ir, a 20-floor tower in central Jerusalem. Firefighters rescued 82 people; 2 are badly hurt and 8 moderately hurt. No one died.",
+      "why": "Investigators found flammable (easy to burn) material, and the building had no fire safety approval since 2016.",
+      "sides": "No major disagreement.",
       "update": false,
       "sources": [
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/h1bir86gqx" },
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/b1l4nj2xxe" }
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/hk2dmyceml" },
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/b1axn0tgqg" }
       ]
     },
     {
-      "board": "Russia orders Christmas pause in Ukraine fighting",
-      "headline": "Russia confirms a ceasefire (a pause in fighting) in Ukraine from Dec. 24 to 26",
-      "what": "After Trump announced it at the G20, US envoy Jared Kushner and Russia's defense ministry confirmed the Christmas pause. With the New Year and Orthodox Christmas pauses, it adds up to about nine days of no fighting.",
-      "why": "It would be the longest break in the war in a long time and could help peace talks.",
-      "sides": "No major disagreement on the facts; Ukraine had earlier said it would respect holiday pauses, but many worry whether they will hold.",
-      "update": true,
+      "board": "Carney: no bad deal to stop auto tariffs",
+      "headline": "Carney says Canada will not sign a bad trade deal, even with a 50% car tariff coming",
+      "what": "At the G20 in Florida, Carney said Canada will not sign a deal that hurts its car industry. The US plans 50% tariffs (extra taxes on imports) on Canadian cars, parts and steel from Jan. 1.",
+      "why": "Many Ontario jobs depend on selling cars and steel to the US, and there are only about two weeks left.",
+      "sides": "US trade chief Jamieson Greer only said 'We'll see' about a deal; Poilievre's Conservatives have criticized how Carney handles the talks.",
+      "update": false,
       "sources": [
-        { "name": "Axios", "url": "https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump" },
-        { "name": "Fox News", "url": "https://www.foxnews.com/politics/trump-announces-traditional-christmas-ceasefire-russia-ukraine-war" },
-        { "name": "Kyiv Post", "url": "https://www.kyivpost.com/post/92962" }
+        { "name": "CBC via Yahoo News Canada", "url": "https://ca.news.yahoo.com/carney-says-wont-sign-bad-153840536.html" },
+        { "name": "KelownaNow", "url": "https://www.nowmediacities.com/news/5-things-you-need-to-know-this-morning-dec-15-2026/" }
       ]
     },
     {
-      "board": "US stocks fall into a correction",
-      "headline": "The S&P 500 is now more than 10% below its record, called a correction (a big drop)",
-      "what": "The S&P 500 fell 1.2% Monday to 6,984, about 10.7% below its October high. Bitcoin dropped below $45,000 for the first time in over two years. Futures are up a little this morning.",
-      "why": "Many people's savings and retirement money are in these stocks, and investors are worried about AI spending and higher interest rates.",
-      "sides": "No major disagreement.",
-      "update": true,
+      "board": "El Al jet clips Delta plane at JFK",
+      "headline": "An El Al plane and a Delta Connection plane touched tails at New York's JFK airport",
+      "what": "Just after midnight, the El Al jet going to Tel Aviv hit the tail of an Endeavor Air plane while being towed. Three people had minor injuries; the El Al flight was cancelled.",
+      "why": "The two planes carried 310 people; officials are still looking for the cause.",
+      "sides": "No major disagreement; El Al said safety was never at risk.",
+      "update": false,
       "sources": [
-        { "name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-rise-p-500-120705070.html" },
-        { "name": "AOL / Yahoo Finance", "url": "https://www.aol.com/articles/stock-market-today-dow-p-093033000.html" }
+        { "name": "FOX 5 New York", "url": "https://www.fox5ny.com/news/jfk-airport-plane-collision-el-al-endeavor-air" },
+        { "name": "Axios", "url": "https://www.axios.com/2026/12/15/jfk-airport-planes-collide-clips" }
       ]
     }
   ],
   "quick_hits": [
-    "At the G20 in Miami, Carney said 'all of us are under attack' and warned about AI used in cyberattacks (computer attacks) (CTV News).",
-    "Trump hosts China's leader Xi Jinping for dinner in Florida tonight; their trade truce ends Jan. 10.",
-    "Canada's new foreign policy plan aims to double exports to countries other than the US by 2035 (The Hub)."
+    "US stocks are mixed this morning: Oracle jumped almost 10% after strong AI cloud sales, but Bitcoin fell again, near $45,000.",
+    "Prices businesses pay rose 4.9% in a year (the PPI report), which could keep interest rates high."
   ],
-  "big_picture": "A big week for peace hopes and accountability, while money markets stay nervous."
+  "big_picture": "Safety scares in Jerusalem and New York, while Canada's trade deadline gets closer."
 }
