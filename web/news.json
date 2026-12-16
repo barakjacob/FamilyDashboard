@@ -1,60 +1,47 @@
 {
-  "edition": "Morning",
-  "generated": "2026-12-16T13:26:33Z",
-  "title": "Morning Brief — Wed 16 Dec",
+  "edition": "Midday",
+  "generated": "2026-12-16T17:35:00Z",
+  "title": "Midday Brief — Wed 16 Dec",
   "stories": [
     {
-      "board": "Zelensky offers to quit if war ends",
-      "headline": "Ukraine's leader says he would step down if Russia stops the war",
-      "what": "Zelensky said he would leave office and not run again if that ended the war. A vote would need a 60 to 90 day ceasefire (a pause in fighting) first.",
-      "why": "Putin keeps saying Ukraine's government is not legitimate (properly chosen), and uses that to avoid peace talks.",
-      "sides": "Putin says Ukraine needs a new government before any deal; Trump wants Zelensky to meet Putin in Moscow, which Zelensky refused.",
+      "board": "Four states sue to pause powerful AI",
+      "headline": "Four US states go to court to stop the most powerful AI from being built",
+      "what": "Rhode Island, New Hampshire, Kentucky and New Mexico sued OpenAI, Anthropic, Google, Meta, SpaceX and others. They want new high-risk AI stopped until companies prove it is safe.",
+      "why": "If a judge agrees, work on the newest AI in the US could slow down.",
+      "sides": "The states (led by both parties) call it an immediate danger; the companies have not yet answered in court.",
       "update": false,
       "sources": [
-        { "name": "Defense News (Reuters)", "url": "https://www.defensenews.com/global/europe/2026/12/16/zelenskyy-says-he-would-be-willing-to-step-down-if-russia-ends-the-war/" }
+        { "name": "Washington Examiner", "url": "https://www.washingtonexaminer.com/policy/technology/4835848/four-states-sue-stop-training-frontier-ai-models/" },
+        { "name": "The Hill", "url": "https://thehill.com/policy/technology/6284603-states-sue-ai-companies/" }
       ]
     },
     {
-      "board": "Eisenkot vows crackdown on violent protests",
-      "headline": "Israel's new PM promises to stop violent protests against his government",
-      "what": "Protesters blocked roads in Jerusalem overnight and attacked drivers. Days earlier, a pro-Netanyahu protest closed a Tel Aviv highway for five hours and 30 people were arrested.",
-      "why": "Israel's new government is days old, and the protests are a test of keeping order.",
-      "sides": "The government says violence is a red line (a line you must not cross); Netanyahu's Likud says police are too rough and unfair to them.",
+      "board": "Border agent charged with murder in Minneapolis",
+      "headline": "A US Border Patrol agent is charged with murder for killing nurse Alex Pretti",
+      "what": "Minnesota prosecutors charged agent Jesus Ochoa with second-degree murder for the January shooting of Pretti during immigration protests. A judge set bail at $1 million; he is not in custody.",
+      "why": "It is rare for a state to charge a federal agent, and it could become a big fight in court.",
+      "sides": "Prosecutors and many Democrats say it is justice; the US Justice Department says the state has no right to charge him and the case belongs in federal court.",
       "update": false,
       "sources": [
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/rkuuqlseqg" },
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/h1u29yhgxl" },
-        { "name": "Reuters World News Summary (Devdiscourse)", "url": "https://www.devdiscourse.com/article/international/4022124-reuters-world-news-summary" }
+        { "name": "CBS News", "url": "https://www.cbsnews.com/news/border-patrol-agent-charged-alex-pretti-shooting-death-minneapolis/" },
+        { "name": "Fox News", "url": "https://www.foxnews.com/us/border-patrol-agent-charged-murder-fatal-shooting-alex-pretti-during-minnesota-operation" }
       ]
     },
     {
-      "board": "Trump: Canada deal 'probably' coming",
-      "headline": "Trump says the US will probably make a trade deal with Canada",
-      "what": "Trump said a deal will probably happen but must be fair, and said Canada has ripped off the US. Carney says talks have not moved since the APEC summit.",
-      "why": "If there is no deal by Jan. 1, US tariffs (extra taxes) on Canadian cars could go from 25% to 50%.",
-      "sides": "No major disagreement on the facts; the two leaders sound different, with Trump hopeful and Carney saying nothing has changed.",
-      "update": true,
-      "sources": [
-        { "name": "Global News", "url": "https://globalnews.ca/news/12194087/donald-trump-trade-deal-canada-mark-carney-no-progress/" }
-      ]
-    },
-    {
-      "board": "Nvidia boss scandal grows; Trump tells Xi",
-      "headline": "Questions grow around Nvidia CEO Jensen Huang, and Trump talks about it with China's leader",
-      "what": "Huang told a secret hearing in Congress he had affairs with foreign people, and New York is reportedly investigating Nvidia. Trump said he talked about it with Xi Jinping.",
-      "why": "Nvidia makes the chips that power AI, and its shares help move the whole stock market.",
-      "sides": "Trump defends Huang and says the fuss hurts the US economy; Republican Rep. John Moolenaar wants tighter limits on AI chips going to China.",
+      "board": "Eisenkot asks Netanyahu to leave PM home",
+      "headline": "Israel's new PM asks Netanyahu to move out and reviews his family's guards",
+      "what": "Eisenkot's office asked Netanyahu to leave the official Jerusalem apartment and ordered a review of security (bodyguards) for his wife and sons.",
+      "why": "It is a new sign of the sharp fight between the new government and Netanyahu's camp.",
+      "sides": "Eisenkot's side says special treatment must end; Netanyahu's office says Iran threatens the family and calls it political revenge.",
       "update": false,
       "sources": [
-        { "name": "Investing.com (Reuters)", "url": "https://investing.com/news/stock-market-news/how-nvidia-ceo-jensen-huang-got-entangled-in-china-chip-and-spy-scandal-5089594" },
-        { "name": "Reuters World News Summary (Devdiscourse)", "url": "https://www.devdiscourse.com/article/international/4022124-reuters-world-news-summary" }
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/h1mh2f1zxl" }
       ]
     }
   ],
   "quick_hits": [
-    "A Russian missile attack on Kyiv killed at least 7 people, while Ukraine and Russia hold their biggest prisoner swap yet.",
-    "US stock futures (early bets on today's prices) are up as AI stocks bounce back, after the Dow fell five days in a row.",
-    "North Korea fired several short-range missiles, the second week in a row."
+    "A grand jury (a group of citizens who decide if there is enough proof to charge someone) refused to charge ex-FBI boss James Comey in a leak case.",
+    "Canada's main stock index (the TSX) is down about 166 points at midday, led by energy and mining stocks."
   ],
-  "big_picture": "Leaders everywhere are under pressure: war talks in Ukraine, street protests in Israel, and a ticking Jan. 1 trade deadline for Canada."
+  "big_picture": "Courts are in the spotlight today: states taking on AI giants, and a state charging a federal agent."
 }
