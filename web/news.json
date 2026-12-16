@@ -1,59 +1,60 @@
 {
-  "edition": "Evening",
-  "generated": "2026-12-15T23:40:00Z",
-  "title": "Evening Brief — Tue 15 Dec",
+  "edition": "Morning",
+  "generated": "2026-12-16T13:26:33Z",
+  "title": "Morning Brief — Wed 16 Dec",
   "stories": [
     {
-      "board": "Dow drops 786 points on rate-hike fears",
-      "headline": "US stocks fall hard; the Dow and Nasdaq are now down for 2026",
-      "what": "The Dow fell 786 points (1.6%) and the S&P 500 fell 1.3%. A top Fed official said prices are rising too fast and rates may need to go up again next year. Canada's TSX fell 0.5%, its fourth loss in a row.",
-      "why": "Higher interest rates (the cost of borrowing money) make loans, mortgages and business costs more expensive.",
-      "sides": "No major disagreement.",
+      "board": "Zelensky offers to quit if war ends",
+      "headline": "Ukraine's leader says he would step down if Russia stops the war",
+      "what": "Zelensky said he would leave office and not run again if that ended the war. A vote would need a 60 to 90 day ceasefire (a pause in fighting) first.",
+      "why": "Putin keeps saying Ukraine's government is not legitimate (properly chosen), and uses that to avoid peace talks.",
+      "sides": "Putin says Ukraine needs a new government before any deal; Trump wants Zelensky to meet Putin in Moscow, which Zelensky refused.",
       "update": false,
       "sources": [
-        { "name": "The Company Chronicle", "url": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026" },
-        { "name": "Alain Guillot market recap", "url": "https://www.alainguillot.com/stock-market-recap-december-15-2026/" }
+        { "name": "Defense News (Reuters)", "url": "https://www.defensenews.com/global/europe/2026/12/16/zelenskyy-says-he-would-be-willing-to-step-down-if-russia-ends-the-war/" }
       ]
     },
     {
-      "board": "Carney: US trade talks stuck in place",
-      "headline": "As the G20 ends, Carney says Canada-US trade talks have barely moved",
-      "what": "Carney said talks are in about the same place as a month ago and need a few more rounds. Trump spent much of the summit focused on China's leader Xi Jinping.",
-      "why": "US tariffs (extra taxes) of 50% on Canadian cars, parts and steel are set to start Jan. 1.",
-      "sides": "Trade Minister LeBlanc called the talks constructive (helpful); Conservatives have criticized how Carney handles the talks.",
+      "board": "Eisenkot vows crackdown on violent protests",
+      "headline": "Israel's new PM promises to stop violent protests against his government",
+      "what": "Protesters blocked roads in Jerusalem overnight and attacked drivers. Days earlier, a pro-Netanyahu protest closed a Tel Aviv highway for five hours and 30 people were arrested.",
+      "why": "Israel's new government is days old, and the protests are a test of keeping order.",
+      "sides": "The government says violence is a red line (a line you must not cross); Netanyahu's Likud says police are too rough and unfair to them.",
+      "update": false,
+      "sources": [
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/rkuuqlseqg" },
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/h1u29yhgxl" },
+        { "name": "Reuters World News Summary (Devdiscourse)", "url": "https://www.devdiscourse.com/article/international/4022124-reuters-world-news-summary" }
+      ]
+    },
+    {
+      "board": "Trump: Canada deal 'probably' coming",
+      "headline": "Trump says the US will probably make a trade deal with Canada",
+      "what": "Trump said a deal will probably happen but must be fair, and said Canada has ripped off the US. Carney says talks have not moved since the APEC summit.",
+      "why": "If there is no deal by Jan. 1, US tariffs (extra taxes) on Canadian cars could go from 25% to 50%.",
+      "sides": "No major disagreement on the facts; the two leaders sound different, with Trump hopeful and Carney saying nothing has changed.",
       "update": true,
       "sources": [
-        { "name": "Canada News Media", "url": "https://canadanewsmedia.ca/carney-says-canada-u-s-talks-stalled-as-trump-courts-xi" }
+        { "name": "Global News", "url": "https://globalnews.ca/news/12194087/donald-trump-trade-deal-canada-mark-carney-no-progress/" }
       ]
     },
     {
-      "board": "Eisenkot's first security meeting focuses on Iran",
-      "headline": "Israel's new prime minister holds his first security cabinet meeting",
-      "what": "PM Gadi Eisenkot met top ministers for two hours about Gaza, Lebanon, Syria and mostly Iran. He is expected to visit Trump in Florida next week.",
-      "why": "It is the first big test of how the new government will handle Israel's security.",
-      "sides": "No major disagreement on the meeting; Netanyahu's supporters keep protesting against the new government.",
+      "board": "Nvidia boss scandal grows; Trump tells Xi",
+      "headline": "Questions grow around Nvidia CEO Jensen Huang, and Trump talks about it with China's leader",
+      "what": "Huang told a secret hearing in Congress he had affairs with foreign people, and New York is reportedly investigating Nvidia. Trump said he talked about it with Xi Jinping.",
+      "why": "Nvidia makes the chips that power AI, and its shares help move the whole stock market.",
+      "sides": "Trump defends Huang and says the fuss hurts the US economy; Republican Rep. John Moolenaar wants tighter limits on AI chips going to China.",
       "update": false,
       "sources": [
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/bkgoyzjwmx" },
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/rkuuqlseqg" }
-      ]
-    },
-    {
-      "board": "Ottawa accepts plan to fight antisemitism",
-      "headline": "Ottawa says yes to a new council's ideas for fighting hate, including anti-Jewish hate",
-      "what": "Carney's inclusion council asked for more meetings on rising antisemitism (hate against Jews) and research on campus antisemitism. Heritage Minister Marc Miller said Ottawa accepts and will act in early 2027.",
-      "why": "Anti-Jewish incidents in Canada have been rising, and this council replaced the special antisemitism envoy job.",
-      "sides": "Conservatives and some community groups say the council is unrepresentative and too slow; the government says it is acting.",
-      "update": false,
-      "sources": [
-        { "name": "CP24 (Canadian Press)", "url": "https://www.cp24.com/news/canada/2026/12/15/carneys-inclusion-council-calls-for-co-ordinated-efforts-to-combat-hate/" }
+        { "name": "Investing.com (Reuters)", "url": "https://investing.com/news/stock-market-news/how-nvidia-ceo-jensen-huang-got-entangled-in-china-chip-and-spy-scandal-5089594" },
+        { "name": "Reuters World News Summary (Devdiscourse)", "url": "https://www.devdiscourse.com/article/international/4022124-reuters-world-news-summary" }
       ]
     }
   ],
   "quick_hits": [
-    "Trump and Xi met for dinner tonight in Florida; no deal yet on their trade truce (pause in the trade fight), which ends Jan. 10.",
-    "The EU's top diplomat said she will drop a plan that could have cut Israel out of a big EU science program (Ynetnews).",
-    "Ottawa released a cyber plan (to protect computers from hackers) after hackers stole about 125,000 Global Affairs files."
+    "A Russian missile attack on Kyiv killed at least 7 people, while Ukraine and Russia hold their biggest prisoner swap yet.",
+    "US stock futures (early bets on today's prices) are up as AI stocks bounce back, after the Dow fell five days in a row.",
+    "North Korea fired several short-range missiles, the second week in a row."
   ],
-  "big_picture": "Worries about prices and interest rates hit markets, while Canada still waits on a US trade deal."
+  "big_picture": "Leaders everywhere are under pressure: war talks in Ukraine, street protests in Israel, and a ticking Jan. 1 trade deadline for Canada."
 }
