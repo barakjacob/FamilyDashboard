@@ -1,47 +1,61 @@
 {
-  "edition": "Midday",
-  "generated": "2026-12-16T17:35:00Z",
-  "title": "Midday Brief — Wed 16 Dec",
+  "edition": "Evening",
+  "generated": "2026-12-16T23:40:00Z",
+  "title": "Evening Brief — Wed 16 Dec",
   "stories": [
     {
-      "board": "Four states sue to pause powerful AI",
-      "headline": "Four US states go to court to stop the most powerful AI from being built",
-      "what": "Rhode Island, New Hampshire, Kentucky and New Mexico sued OpenAI, Anthropic, Google, Meta, SpaceX and others. They want new high-risk AI stopped until companies prove it is safe.",
-      "why": "If a judge agrees, work on the newest AI in the US could slow down.",
-      "sides": "The states (led by both parties) call it an immediate danger; the companies have not yet answered in court.",
+      "board": "US approves first blood test for many cancers",
+      "headline": "The US approves the first blood test that looks for many kinds of cancer at once",
+      "what": "The FDA (the US agency that checks if medicines and tests are safe) approved GRAIL's Galleri test on Tuesday. It is for people 50 and older and costs $799.",
+      "why": "One blood draw could spot cancers that have no normal check-up test, but it can miss cancers and give false alarms.",
+      "sides": "No major political disagreement; doctors are split, with some calling it a big step and groups like the American College of Physicians urging caution.",
       "update": false,
       "sources": [
-        { "name": "Washington Examiner", "url": "https://www.washingtonexaminer.com/policy/technology/4835848/four-states-sue-stop-training-frontier-ai-models/" },
-        { "name": "The Hill", "url": "https://thehill.com/policy/technology/6284603-states-sue-ai-companies/" }
+        { "name": "ABC News", "url": "https://abcnews.com/Health/doctors-medical-organizations-urge-caution-after-fda-approves/story?id=138979462" },
+        { "name": "GBH News", "url": "https://www.wgbh.org/news/health/2026-12-16/the-fda-just-approved-a-new-cancer-blood-test-heres-who-experts-say-might-want-to-get-it" }
       ]
     },
     {
-      "board": "Border agent charged with murder in Minneapolis",
-      "headline": "A US Border Patrol agent is charged with murder for killing nurse Alex Pretti",
-      "what": "Minnesota prosecutors charged agent Jesus Ochoa with second-degree murder for the January shooting of Pretti during immigration protests. A judge set bail at $1 million; he is not in custody.",
-      "why": "It is rare for a state to charge a federal agent, and it could become a big fight in court.",
-      "sides": "Prosecutors and many Democrats say it is justice; the US Justice Department says the state has no right to charge him and the case belongs in federal court.",
-      "update": false,
+      "board": "Carney: more US trade talks, no deal yet",
+      "headline": "Carney says Canada and the US will keep talking about trade, but there is no deal yet",
+      "what": "At his year-end news conference, Carney said officials met the US trade chief at the G20 in Florida and will talk again in the coming days. The talks are about cutting US tariffs (extra taxes on imports) on steel, aluminum and cars.",
+      "why": "Those tariffs hurt Canadian jobs and factories, so any deal matters a lot for Canada.",
+      "sides": "Update since this morning: Carney now says more talks are coming; some US outlets still describe the talks as stalled, and minister LeBlanc warned not to expect quick relief.",
+      "update": true,
       "sources": [
-        { "name": "CBS News", "url": "https://www.cbsnews.com/news/border-patrol-agent-charged-alex-pretti-shooting-death-minneapolis/" },
-        { "name": "Fox News", "url": "https://www.foxnews.com/us/border-patrol-agent-charged-murder-fatal-shooting-alex-pretti-during-minnesota-operation" }
+        { "name": "Reuters (via Investing.com)", "url": "https://www.investing.com/news/commodities-news/carney-says-canada-us-will-have-talks-on-a-trade-deal-in-coming-days-5090871" },
+        { "name": "The Canadian Press (via Yahoo News Canada)", "url": "https://ca.news.yahoo.com/carney-touts-economic-progress-face-214751644.html" }
       ]
     },
     {
-      "board": "Eisenkot asks Netanyahu to leave PM home",
-      "headline": "Israel's new PM asks Netanyahu to move out and reviews his family's guards",
-      "what": "Eisenkot's office asked Netanyahu to leave the official Jerusalem apartment and ordered a review of security (bodyguards) for his wife and sons.",
-      "why": "It is a new sign of the sharp fight between the new government and Netanyahu's camp.",
-      "sides": "Eisenkot's side says special treatment must end; Netanyahu's office says Iran threatens the family and calls it political revenge.",
+      "board": "Ottawa announces new steps against antisemitism",
+      "headline": "Canada's government announces new steps to fight hate against Jews",
+      "what": "Minister Marc Miller announced antisemitism training for officials, a new hate-crime course for police, and a spring meeting on making campuses safer. Jews are about 1% of Canadians but were the targets of 71% of police-reported religious hate crimes in 2025.",
+      "why": "Hate against Jews in Canada is at its highest level since after World War Two, the minister said.",
+      "sides": "Jewish groups like CIJA and B'nai Brith welcomed the clear deadlines; some critics say many of the promises are old ones being repeated.",
       "update": false,
       "sources": [
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/h1mh2f1zxl" }
+        { "name": "JNS", "url": "https://www.jns.org/news/world/canada-unveils-new-measures-to-combat-jew-hatred-in-government-on-campus" },
+        { "name": "The CJN", "url": "https://thecjn.ca/news/ottawas-plan-to-combat-antisemitism-met-with-cautious-optimism-and-criticism-over-recycled-commitments" }
+      ]
+    },
+    {
+      "board": "Eisenkot: attacks on Arab drivers crossed red line",
+      "headline": "Israel's leaders condemn racist attacks on Arabs during Jerusalem protest",
+      "what": "About 300 anti-government protesters blocked a Jerusalem highway on Tuesday night, and some attacked Arab drivers and a bus driver. Police arrested four people and set up a special team to investigate.",
+      "why": "It shows the street anger around the new government is turning violent.",
+      "sides": "Update since this morning: Eisenkot called the attacks racist and said they crossed a red line; Ben-Gvir says minister Golan should not interfere in how police handle protests.",
+      "update": true,
+      "sources": [
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/hjrkz6k117e" },
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/category/3089" }
       ]
     }
   ],
   "quick_hits": [
-    "A grand jury (a group of citizens who decide if there is enough proof to charge someone) refused to charge ex-FBI boss James Comey in a leak case.",
-    "Canada's main stock index (the TSX) is down about 166 points at midday, led by energy and mining stocks."
+    "US stocks rose, led by computer chip companies: the S&P 500 gained about 1.2%. Canada's TSX ended almost flat.",
+    "In Israel, Liberman's party proposed a law that would make it easier for lawmakers to quit Netanyahu's Likud party.",
+    "Israel moved security for foreign airlines to its aviation authority, after a September plot to crash a flydubai plane was stopped."
   ],
-  "big_picture": "Courts are in the spotlight today: states taking on AI giants, and a state charging a federal agent."
+  "big_picture": "Tonight's news is about protecting people: from cancer, from hate, and from tariffs that hurt jobs."
 }
