@@ -1,61 +1,49 @@
 {
-  "edition": "Evening",
-  "generated": "2026-12-16T23:40:00Z",
-  "title": "Evening Brief — Wed 16 Dec",
+  "edition": "Morning",
+  "generated": "2026-12-17T13:27:00Z",
+  "title": "Morning Brief — Thu 17 Dec",
   "stories": [
     {
-      "board": "US approves first blood test for many cancers",
-      "headline": "The US approves the first blood test that looks for many kinds of cancer at once",
-      "what": "The FDA (the US agency that checks if medicines and tests are safe) approved GRAIL's Galleri test on Tuesday. It is for people 50 and older and costs $799.",
-      "why": "One blood draw could spot cancers that have no normal check-up test, but it can miss cancers and give false alarms.",
-      "sides": "No major political disagreement; doctors are split, with some calling it a big step and groups like the American College of Physicians urging caution.",
+      "board": "Spy chief: Toronto synagogue shootings look Iranian",
+      "headline": "Canada's spy boss says the Toronto synagogue and US consulate shootings look like Iran's work",
+      "what": "CSIS (Canada's spy agency) head Dan Rogers said the shootings at Toronto synagogues, Jewish bakeries and the US consulate this year 'bear the hallmarks of Iranian tradecraft' (look like the way Iran's spies work). He said CSIS removed one suspected Iranian agent from Canada.",
+      "why": "It is the clearest sign yet that a foreign country may be behind attacks on Toronto's Jewish community.",
+      "sides": "No major disagreement; news outlets differ only on how strongly to say it, since Canada has not officially blamed Iran and the police say they will follow the evidence.",
       "update": false,
       "sources": [
-        { "name": "ABC News", "url": "https://abcnews.com/Health/doctors-medical-organizations-urge-caution-after-fda-approves/story?id=138979462" },
-        { "name": "GBH News", "url": "https://www.wgbh.org/news/health/2026-12-16/the-fda-just-approved-a-new-cancer-blood-test-heres-who-experts-say-might-want-to-get-it" }
+        { "name": "CBC News", "url": "https://www.cbc.ca/news/politics/iran-synagogue-consulate-shootings-9.7464235" },
+        { "name": "Reuters (via Devdiscourse)", "url": "https://www.devdiscourse.com/article/international/4022456-reuters-world-news-summary" }
       ]
     },
     {
-      "board": "Carney: more US trade talks, no deal yet",
-      "headline": "Carney says Canada and the US will keep talking about trade, but there is no deal yet",
-      "what": "At his year-end news conference, Carney said officials met the US trade chief at the G20 in Florida and will talk again in the coming days. The talks are about cutting US tariffs (extra taxes on imports) on steel, aluminum and cars.",
-      "why": "Those tariffs hurt Canadian jobs and factories, so any deal matters a lot for Canada.",
-      "sides": "Update since this morning: Carney now says more talks are coming; some US outlets still describe the talks as stalled, and minister LeBlanc warned not to expect quick relief.",
-      "update": true,
-      "sources": [
-        { "name": "Reuters (via Investing.com)", "url": "https://www.investing.com/news/commodities-news/carney-says-canada-us-will-have-talks-on-a-trade-deal-in-coming-days-5090871" },
-        { "name": "The Canadian Press (via Yahoo News Canada)", "url": "https://ca.news.yahoo.com/carney-touts-economic-progress-face-214751644.html" }
-      ]
-    },
-    {
-      "board": "Ottawa announces new steps against antisemitism",
-      "headline": "Canada's government announces new steps to fight hate against Jews",
-      "what": "Minister Marc Miller announced antisemitism training for officials, a new hate-crime course for police, and a spring meeting on making campuses safer. Jews are about 1% of Canadians but were the targets of 71% of police-reported religious hate crimes in 2025.",
-      "why": "Hate against Jews in Canada is at its highest level since after World War Two, the minister said.",
-      "sides": "Jewish groups like CIJA and B'nai Brith welcomed the clear deadlines; some critics say many of the promises are old ones being repeated.",
+      "board": "Trump vetoes new Epstein files bill",
+      "headline": "Trump blocks a new law about the Jeffrey Epstein files, and Congress may overrule him today",
+      "what": "Trump vetoed (refused to sign and blocked) a bill that would let victims and state lawyers sue the Justice Department to release more Epstein files. The House passed it 419 to 4, and plans an override vote (a vote to make it law anyway) Thursday morning.",
+      "why": "Overruling a president needs two-thirds of both the House and Senate, which almost never happens.",
+      "sides": "Trump calls the bill unconstitutional (against the rules of the US Constitution) and bad for victims' privacy; Democrats like Schumer and Republicans like Senator Tom Cotton both want Congress to overrule him.",
       "update": false,
       "sources": [
-        { "name": "JNS", "url": "https://www.jns.org/news/world/canada-unveils-new-measures-to-combat-jew-hatred-in-government-on-campus" },
-        { "name": "The CJN", "url": "https://thecjn.ca/news/ottawas-plan-to-combat-antisemitism-met-with-cautious-optimism-and-criticism-over-recycled-commitments" }
+        { "name": "ABC News", "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561" },
+        { "name": "Fox News", "url": "https://www.foxnews.com/politics/trump-vetoes-epstein-files-bill-calls-legislation-unconstitutional" }
       ]
     },
     {
-      "board": "Eisenkot: attacks on Arab drivers crossed red line",
-      "headline": "Israel's leaders condemn racist attacks on Arabs during Jerusalem protest",
-      "what": "About 300 anti-government protesters blocked a Jerusalem highway on Tuesday night, and some attacked Arab drivers and a bus driver. Police arrested four people and set up a special team to investigate.",
-      "why": "It shows the street anger around the new government is turning violent.",
-      "sides": "Update since this morning: Eisenkot called the attacks racist and said they crossed a red line; Ben-Gvir says minister Golan should not interfere in how police handle protests.",
+      "board": "Attacks on Arabs spread in Israel; Netanyahu condemns",
+      "headline": "Protest attacks on Arab citizens spread to northern Israel, and Netanyahu now condemns the violence",
+      "what": "On Wednesday night, pro-Netanyahu protesters attacked an Arab bus driver in Kiryat Ata, shouting 'Death to Arabs'. Police arrested more suspects. On Thursday Netanyahu, now opposition leader, said the violence 'must stop immediately'.",
+      "why": "Street anger after the change of government is turning into attacks on ordinary Arab Israelis.",
+      "sides": "Update since last night: the violence spread north; minister Yair Golan and Arab party leaders blame Netanyahu's words for stirring it up, while Netanyahu and Likud members condemn the attacks but say their protest is fair.",
       "update": true,
       "sources": [
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/hjrkz6k117e" },
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/category/3089" }
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/b1bx900ewqg" },
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/b1sqmr11wml" }
       ]
     }
   ],
   "quick_hits": [
-    "US stocks rose, led by computer chip companies: the S&P 500 gained about 1.2%. Canada's TSX ended almost flat.",
-    "In Israel, Liberman's party proposed a law that would make it easier for lawmakers to quit Netanyahu's Likud party.",
-    "Israel moved security for foreign airlines to its aviation authority, after a September plot to crash a flydubai plane was stopped."
+    "US stocks bounced back Wednesday, led by tech: the S&P 500 rose 1.2% and the Nasdaq 1.5%. Oil jumped 3% after more attacks on tankers.",
+    "Iran's navy said two oil tankers hit sea mines and caught fire near the Strait of Hormuz, a key route for the world's oil.",
+    "Google will pay about 1 billion US dollars to settle with the FTC (a US consumer watchdog), and schools and parents can turn off some of its AI tools."
   ],
-  "big_picture": "Tonight's news is about protecting people: from cancer, from hate, and from tariffs that hurt jobs."
+  "big_picture": "Today's news shows how faraway wars, like the one with Iran, are reaching home: in Toronto streets, in Israeli protests and in the price of oil."
 }
