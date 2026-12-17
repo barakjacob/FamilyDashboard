@@ -1,74 +1,88 @@
 {
-  "edition": "Midday",
-  "generated": "2026-12-17T17:40:00Z",
-  "title": "Midday Brief — Thu 17 Dec",
+  "edition": "Evening",
+  "generated": "2026-12-17T23:26:00Z",
+  "title": "Evening Brief — Thu 17 Dec",
   "stories": [
     {
-      "board": "House overrules Trump's Epstein veto, 415 to 5",
-      "headline": "The House votes to make the Epstein files law anyway, and now the Senate decides",
-      "what": "This morning the House voted 415 to 5 to override (overrule) Trump's veto. The bill lets Epstein victims, state lawyers and members of Congress sue the Justice Department to release more Epstein files.",
-      "why": "If the Senate also votes two-thirds yes, it becomes law without Trump, which almost never happens.",
-      "sides": "Update since this morning: the House vote passed. Republicans like Thomas Massie and Democrats like Ro Khanna backed it; Trump calls the bill unconstitutional (against the US Constitution) and says it could hurt victims' privacy.",
+      "board": "Epstein files bill is now law, overruling Trump",
+      "headline": "The Senate voted 98 to 1 to overrule Trump's veto, so the new Epstein files bill is now law",
+      "what": "After the House voted 415 to 5 this morning, the Senate voted 98 to 1 this afternoon. Only Senator Tommy Tuberville sided with Trump. The law lets state lawyers sue the Justice Department to release more Epstein files, and lets victims ask for their own records.",
+      "why": "It is the first time Congress has overruled a Trump veto (his 'no') since he came back to the White House.",
+      "sides": "Update since Midday: it passed the Senate. Both parties voted yes; Speaker Johnson voted yes but called it a terrible bill, Trump says it hurts victims' privacy, and Attorney General Blanche says the Justice Department will fight parts of it in court.",
       "update": true,
       "sources": [
         {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/"
-        },
-        {
-          "name": "Forbes",
-          "url": "https://www.forbes.com/sites/alisondurkee/2026/12/17/house-rebukes-trumps-veto-of-epstein-bill-now-goes-to-senate/"
+          "name": "Yahoo News (TheWrap)",
+          "url": "https://www.yahoo.com/news/politics/articles/senate-votes-98-1-override-193227603.html"
         },
         {
           "name": "Axios",
-          "url": "https://www.axios.com/2026/12/17/trump-veto-override-epstein-house-congress"
+          "url": "https://www.axios.com/2026/12/17/epstein-files-veto-trump-congress-todd-blanche"
         }
       ]
     },
     {
-      "board": "Chip stocks soar; Europe raises interest rates",
-      "headline": "US stocks jump on a big rebound in computer chip companies, while Europe's central bank raises rates",
-      "what": "By midday the Nasdaq was up about 3.5% and the S&P 500 about 2.7%, led by Nvidia (up about 10%) and Micron. The European Central Bank (Europe's money boss) raised its key rate to 2.75% to fight rising prices.",
-      "why": "Stocks had been falling all month, and higher rates make loans for homes and businesses cost more.",
-      "sides": "No major disagreement.",
-      "update": false,
+      "board": "Stocks soar: Nasdaq up 4%, Nvidia up 12%",
+      "headline": "US stocks had one of their best days of the year, led by computer chip companies",
+      "what": "At the close the Nasdaq rose 4.1%, the S&P 500 3.2% and the Dow 2.2%. Nvidia jumped almost 12%. After the bell, Micron reported sales up 366%, but its stock still slipped about 4 to 6%.",
+      "why": "Stocks had been falling all month; today showed investors still believe in AI chips, but Micron warned that rules on chip exports (selling abroad) could slow demand.",
+      "sides": "Update since Midday: the gains got bigger by the close. No major disagreement.",
+      "update": true,
       "sources": [
+        {
+          "name": "Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-apple-rises-amid-micron-deal-as-tech-stocks-rebound/"
+        },
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/"
+        },
         {
           "name": "Yahoo Finance",
           "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
-        },
-        {
-          "name": "Reuters (via Yahoo Finance)",
-          "url": "https://finance.yahoo.com/markets/articles/morning-bid-europe-tightens-114647835.html"
         }
       ]
     },
     {
-      "board": "Israeli shell kills 4 UN peacekeepers",
-      "headline": "An Israeli artillery shell hit a UN post in southern Syria by mistake, killing four peacekeepers from Nepal",
-      "what": "The shell struck a UN base near Mount Hermon on Wednesday, killing four Nepali peacekeepers (soldiers who guard a peace deal) and wounding several more. The army says the shell flew off course by about 1.3 km and is investigating.",
-      "why": "It could bring more world pressure on Israel and limit what its army can do near the Syrian border.",
-      "sides": "Israel says it was an accident and its leaders expressed deep regret to Nepal and the UN; Syria calls it a clear attack and a break of international law.",
+      "board": "US may delay Jan 1 car tariffs",
+      "headline": "The US ambassador says Trump could hold off on new tariffs on Canadian cars if trade talks make progress",
+      "what": "Trump has threatened to raise tariffs (taxes on goods crossing the border) on Canadian cars, trucks and parts to 50% on January 1. US Ambassador Pete Hoekstra said that date could slip if talks show progress, but Canada should take the threat very seriously.",
+      "why": "Cars and car parts are a huge part of Ontario's jobs, so a 50% tariff could hurt many families.",
+      "sides": "Carney says Canada will not sign a bad deal just to avoid tariffs; the US trade chief says a deal is close but autos, steel and aluminum are still stuck.",
+      "update": false,
+      "sources": [
+        {
+          "name": "CP24 (The Canadian Press)",
+          "url": "https://www.cp24.com/news/canada/2026/12/17/trump-could-put-off-threatened-jan-1-tariffs-if-trade-talks-see-progress-hoekstra/"
+        },
+        {
+          "name": "CHCH",
+          "url": "https://www.chch.com/chch-news/carney-says-no-progress-made-on-u-s-trade-deal-as-tariff-deadline-looms/"
+        }
+      ]
+    },
+    {
+      "board": "Eisenkot government okays 3,100 settlement homes",
+      "headline": "Israel's new government approved plans for over 3,100 homes in the West Bank, and also cancelled a Netanyahu-era media law",
+      "what": "A planning council moved ahead plans for 3,104 homes in 19 settlements (Israeli towns in the West Bank), the first such step under Prime Minister Gadi Eisenkot. Early Thursday the Knesset (Israel's parliament) voted 58 to 42 to cancel the old broadcasting law.",
+      "why": "It shows the new government is changing some of Netanyahu's laws but keeping building in settlements.",
+      "sides": "Peace Now says the new government is just continuing old policies; former minister Shlomo Karhi, who wrote the media law, says its repeal is not the final word; the government says it is protecting free media.",
       "update": false,
       "sources": [
         {
           "name": "Ynetnews",
-          "url": "https://www.ynetnews.com/article/hyej11xez7g"
+          "url": "https://www.ynetnews.com/article/b1ybljx11ml"
         },
         {
           "name": "Ynetnews",
-          "url": "https://www.ynetnews.com/article/hyggjtxwqg"
-        },
-        {
-          "name": "Fox News",
-          "url": "https://www.foxnews.com/world/israeli-forces-fire-syria-compound-by-mistake-killing-four-un-peacekeepers"
+          "url": "https://www.ynetnews.com/article/byahxhe11qe"
         }
       ]
     }
   ],
   "quick_hits": [
-    "Canada's ethics watchdog fined PM Carney 100 dollars for not reporting his friendship with the boss of Telesat, which won a big Arctic satellite contract; the opposition says the fine is too small.",
-    "Oil prices rose almost 4% to about 81 US dollars a barrel after more attacks on tankers near Iran."
+    "Apple signed an 8.5 billion US dollar deal to buy advanced memory chips from Micron, helping Apple's stock end a six-day losing streak.",
+    "Israel's Prime Minister Eisenkot is set to meet President Trump on Tuesday, his office says."
   ],
-  "big_picture": "Congress pushed back on the president, chip stocks bounced back, and one mistake in Syria showed how risky crowded borders can be."
+  "big_picture": "Congress overruled the president, chip stocks roared back, and Canada and Israel's new leaders face big tests with Washington."
 }
