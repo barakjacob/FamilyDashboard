@@ -1,36 +1,51 @@
 {
-  "edition": "Midday",
-  "generated": "2026-12-18T17:35:00Z",
-  "title": "Midday Brief — Fri 18 Dec",
+  "edition": "Evening",
+  "generated": "2026-12-18T23:40:00Z",
+  "title": "Evening Brief — Fri 18 Dec",
   "stories": [
     {
-      "board": "Netanyahu to join right-wing Tel Aviv rally",
-      "headline": "Opposition leader Netanyahu says he will join a big anti-government rally in Tel Aviv on Saturday night",
-      "what": "Right-wing groups are holding the rally at the Kaplan intersection, and police will close several main roads. Netanyahu skipped last week's rally there and is not expected to speak on stage.",
-      "why": "It comes after a week of protests with clashes with police and attacks on Arab citizens and reporters.",
-      "sides": "Update since this morning: Netanyahu told supporters \"I call on you not to engage in violence.\" Prime Minister Eisenkot called the attacks on citizens \"utterly unacceptable\" and warned they could lead to bloodshed.",
+      "board": "Mangione gets 35 years for CEO killing",
+      "headline": "Luigi Mangione was sentenced to about 35 years in US federal prison for killing UnitedHealthcare's CEO",
+      "what": "Judge Margaret Garnett gave Mangione about 35 years, plus 5 years of supervised release (being watched by officials after prison). Prosecutors wanted life; his lawyers asked for 25 years.",
+      "why": "It ends the federal case, but he still faces a New York state murder trial set for February 9, 2027.",
+      "sides": "Update since midday: the sentence is in. Right-leaning outlets like Townhall blame some on the left for treating him like a hero; supporters gathered outside court. The basic facts are not in dispute.",
       "update": true,
       "sources": [
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/hyn00ajgw7g" },
-        { "name": "Ynetnews (breaking news)", "url": "https://www.ynetnews.com/category/3089" }
+        { "name": "ABC7 New York (live updates)", "url": "https://abc7ny.com/live-updates/luigi-mangione-sentencing-updates-feds-seek-life/20173745/" },
+        { "name": "NPR", "url": "https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo" },
+        { "name": "Townhall", "url": "https://townhall.com/news/amy-curtis/2026/12/18/luigi-mangione-sentencing-n2688325" }
       ]
     },
     {
-      "board": "Mangione faces sentencing today for CEO killing",
-      "headline": "Luigi Mangione is in a New York federal court today to be sentenced for killing UnitedHealthcare's CEO",
-      "what": "Mangione admitted in August to federal stalking (following someone to hurt them) charges for shooting Brian Thompson in December 2024. Prosecutors want life in prison; his lawyers ask for no more than 25 years. No sentence had been announced yet as of midday.",
-      "why": "It is one of the most watched US crime cases, and he still faces a separate New York murder trial starting Feb. 9.",
-      "sides": "No major disagreement on the facts. Prosecutors call the killing \"the definition of terrorism\"; the defense is asking the judge for mercy.",
+      "board": "Congress overrides Trump veto on Epstein files",
+      "headline": "Republicans joined Democrats to override Trump's veto (his 'no') of a bill forcing more Epstein files to be released",
+      "what": "On Thursday both the House and Senate voted by big margins to make the bill law anyway. Only five House Republicans and one senator, Tommy Tuberville, voted no.",
+      "why": "It is the first time Congress has overruled Trump's veto in his second term, a sign his hold on his party is weaker.",
+      "sides": "Reuters and the Financial Times call it a Republican revolt; Rep. Massie said Trump's \"iron grip on the GOP is over.\" Trump said he was \"not surprised\" and may take the law to the Supreme Court.",
       "update": false,
       "sources": [
-        { "name": "ABC7 New York (AP)", "url": "https://abc7ny.com/live-updates/luigi-mangione-sentencing-updates-feds-seek-life/20173745/" },
-        { "name": "Fox News", "url": "https://www.foxnews.com/live-news/luigi-mangione-s-sentencing-hearing-ivy-league-assassin-learns-fate-in-slaying-of-healthcare-ceo" }
+        { "name": "Reuters (via Maryland Daily Record)", "url": "https://thedailyrecord.com/2026/12/17/republicans-challenge-trump-ally-lutnick-over-nvidia-chip-scandal-and-epstein-files/" },
+        { "name": "CBS News", "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/" },
+        { "name": "The Hill", "url": "https://thehill.com/homenews/house/6289349-trump-veto-epstein-files-overridden/" }
+      ]
+    },
+    {
+      "board": "Stocks have best three days since 2025",
+      "headline": "US stocks rose again Friday, their best three-day run in about a year and a half",
+      "what": "The S&P 500 rose 1.5% to 7,301, the Dow rose 600 points and the Nasdaq rose 1.9%. Not long ago the S&P had fallen almost 12% from its record high.",
+      "why": "Companies keep earning more profit than expected, which calms worries after a rough December.",
+      "sides": "No major disagreement.",
+      "update": false,
+      "sources": [
+        { "name": "AP (via 94.7 QDR)", "url": "https://www.947qdr.com/2026/12/18/20112/" },
+        { "name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html" }
       ]
     }
   ],
   "quick_hits": [
-    "The US named the neo-Nazi group Maniac Murder Cult a terrorist group (Times of Israel).",
-    "Aid groups and the UN say Israel's limits on aid into Gaza have not eased since the new government took over a week ago; Israel's COGAT office disagrees (Reuters via Times of Israel)."
+    "Republican senators grilled Commerce Secretary Lutnick over why it took so long to stop Nvidia chips from being sent to China (Reuters).",
+    "A Likud lawmaker wants Nir Barkat kicked out of the party after Barkat attacked Netanyahu's leadership (Ynetnews).",
+    "Israel's Defense Ministry tested a rocket engine from a base in central Israel; people saw its trail as far as Cyprus and Lebanon (Ynetnews)."
   ],
-  "big_picture": "Israel braces for a tense weekend rally, while the US waits to hear how long the man who killed a health insurance boss will spend in prison."
+  "big_picture": "A busy Friday: a famous murder case got its sentence, Trump's own party pushed back on him, and Wall Street ended the week with a strong bounce."
 }
