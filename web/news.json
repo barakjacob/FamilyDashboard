@@ -1,50 +1,36 @@
 {
-  "edition": "Morning",
-  "generated": "2026-12-18T13:40:00Z",
-  "title": "Morning Brief — Fri 18 Dec",
+  "edition": "Midday",
+  "generated": "2026-12-18T17:35:00Z",
+  "title": "Midday Brief — Fri 18 Dec",
   "stories": [
     {
-      "board": "Right-wing protests spread across Israel; reporters attacked",
-      "headline": "Anti-government protests turned violent in many Israeli cities on Thursday night",
-      "what": "Right-wing protesters rallied at more than 20 places. In Jerusalem police used water cannons (trucks that spray water) and made arrests, a chair was thrown at an Arab bus driver, and reporters were attacked in Jerusalem and Be'er Sheva.",
-      "why": "Unrest has gone on for days, and attacks on Arab citizens have Israelis worried about violence between communities.",
-      "sides": "Update since yesterday: the protests got bigger. Minister Yair Golan blames Netanyahu for stirring up anger; Netanyahu and Knesset Speaker Ohana say they condemn violence.",
+      "board": "Netanyahu to join right-wing Tel Aviv rally",
+      "headline": "Opposition leader Netanyahu says he will join a big anti-government rally in Tel Aviv on Saturday night",
+      "what": "Right-wing groups are holding the rally at the Kaplan intersection, and police will close several main roads. Netanyahu skipped last week's rally there and is not expected to speak on stage.",
+      "why": "It comes after a week of protests with clashes with police and attacks on Arab citizens and reporters.",
+      "sides": "Update since this morning: Netanyahu told supporters \"I call on you not to engage in violence.\" Prime Minister Eisenkot called the attacks on citizens \"utterly unacceptable\" and warned they could lead to bloodshed.",
       "update": true,
       "sources": [
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/syzkqi11117e" },
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/hyn00ajgw7g" },
         { "name": "Ynetnews (breaking news)", "url": "https://www.ynetnews.com/category/3089" }
       ]
     },
     {
-      "board": "Japan raises interest rates to 31-year high",
-      "headline": "Japan's central bank raised its interest rate to 1.5%, the highest since 1995",
-      "what": "The Bank of Japan raised its rate (the cost of borrowing money) for the third time this year, because prices are rising fast. US stock futures (early bets on today's prices) slipped after Thursday's big jump.",
-      "why": "Higher rates around the world can make loans cost more and can cool down stock markets.",
-      "sides": "No major disagreement. Experts expect Japan to raise rates again next spring.",
+      "board": "Mangione faces sentencing today for CEO killing",
+      "headline": "Luigi Mangione is in a New York federal court today to be sentenced for killing UnitedHealthcare's CEO",
+      "what": "Mangione admitted in August to federal stalking (following someone to hurt them) charges for shooting Brian Thompson in December 2024. Prosecutors want life in prison; his lawyers ask for no more than 25 years. No sentence had been announced yet as of midday.",
+      "why": "It is one of the most watched US crime cases, and he still faces a separate New York murder trial starting Feb. 9.",
+      "sides": "No major disagreement on the facts. Prosecutors call the killing \"the definition of terrorism\"; the defense is asking the judge for mercy.",
       "update": false,
       "sources": [
-        { "name": "Saxo Market Quick Take", "url": "https://www.home.saxo/content/articles/macro/market-quick-take---huge-options-expiry-day-ahead-after-massive-tech-rally---18-december-2026-18122026" },
-        { "name": "Yahoo Finance (Reuters)", "url": "https://finance.yahoo.com/economy/policy/articles/bank-japan-raise-rates-31-001758137.html" },
-        { "name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html" }
-      ]
-    },
-    {
-      "board": "Carney: keep some cash and a paper map",
-      "headline": "Carney tells Canadians to be ready in case hackers knock out city systems",
-      "what": "Ottawa's new checklist says keep some cash, printed papers and 72 hours of supplies. Carney said a cyberattack (a computer attack by hackers) could shut off a city for a while, and suggested carrying a paper map.",
-      "why": "Canada's spy agencies say countries like Russia and China are getting ready to hack Western systems.",
-      "sides": "Some Canadians call it fearmongering (scaring people for no reason); others, including spy chief Dan Rogers, say it is simply wise to be ready.",
-      "update": false,
-      "sources": [
-        { "name": "National Post (via Yahoo)", "url": "https://ca.news.yahoo.com/carry-physical-map-modest-sum-233225667.html" },
-        { "name": "National Post (via Yahoo)", "url": "https://ca.news.yahoo.com/carney-says-preparing-worst-case-220146363.html" }
+        { "name": "ABC7 New York (AP)", "url": "https://abc7ny.com/live-updates/luigi-mangione-sentencing-updates-feds-seek-life/20173745/" },
+        { "name": "Fox News", "url": "https://www.foxnews.com/live-news/luigi-mangione-s-sentencing-hearing-ivy-league-assassin-learns-fate-in-slaying-of-healthcare-ceo" }
       ]
     }
   ],
   "quick_hits": [
-    "Australia's big inquiry into antisemitism (hatred of Jews) after last year's Bondi Hanukkah attack gave its final report; the government backs all its ideas (Times of Israel).",
-    "Richard Glossip, who faced nine execution dates over almost 30 years, walked free in Oklahoma after a judge gave him time served (News9).",
-    "Israel and Germany signed a 5 billion US dollar deal for Israeli-made precision missiles, partly built in Germany (Ynetnews)."
+    "The US named the neo-Nazi group Maniac Murder Cult a terrorist group (Times of Israel).",
+    "Aid groups and the UN say Israel's limits on aid into Gaza have not eased since the new government took over a week ago; Israel's COGAT office disagrees (Reuters via Times of Israel)."
   ],
-  "big_picture": "Anger on Israel's streets is growing, money is getting more expensive around the world, and Canada is asking families to prepare for hackers."
+  "big_picture": "Israel braces for a tense weekend rally, while the US waits to hear how long the man who killed a health insurance boss will spend in prison."
 }
