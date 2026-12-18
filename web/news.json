@@ -1,88 +1,50 @@
 {
-  "edition": "Evening",
-  "generated": "2026-12-17T23:26:00Z",
-  "title": "Evening Brief — Thu 17 Dec",
+  "edition": "Morning",
+  "generated": "2026-12-18T13:40:00Z",
+  "title": "Morning Brief — Fri 18 Dec",
   "stories": [
     {
-      "board": "Epstein files bill is now law, overruling Trump",
-      "headline": "The Senate voted 98 to 1 to overrule Trump's veto, so the new Epstein files bill is now law",
-      "what": "After the House voted 415 to 5 this morning, the Senate voted 98 to 1 this afternoon. Only Senator Tommy Tuberville sided with Trump. The law lets state lawyers sue the Justice Department to release more Epstein files, and lets victims ask for their own records.",
-      "why": "It is the first time Congress has overruled a Trump veto (his 'no') since he came back to the White House.",
-      "sides": "Update since Midday: it passed the Senate. Both parties voted yes; Speaker Johnson voted yes but called it a terrible bill, Trump says it hurts victims' privacy, and Attorney General Blanche says the Justice Department will fight parts of it in court.",
+      "board": "Right-wing protests spread across Israel; reporters attacked",
+      "headline": "Anti-government protests turned violent in many Israeli cities on Thursday night",
+      "what": "Right-wing protesters rallied at more than 20 places. In Jerusalem police used water cannons (trucks that spray water) and made arrests, a chair was thrown at an Arab bus driver, and reporters were attacked in Jerusalem and Be'er Sheva.",
+      "why": "Unrest has gone on for days, and attacks on Arab citizens have Israelis worried about violence between communities.",
+      "sides": "Update since yesterday: the protests got bigger. Minister Yair Golan blames Netanyahu for stirring up anger; Netanyahu and Knesset Speaker Ohana say they condemn violence.",
       "update": true,
       "sources": [
-        {
-          "name": "Yahoo News (TheWrap)",
-          "url": "https://www.yahoo.com/news/politics/articles/senate-votes-98-1-override-193227603.html"
-        },
-        {
-          "name": "Axios",
-          "url": "https://www.axios.com/2026/12/17/epstein-files-veto-trump-congress-todd-blanche"
-        }
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/syzkqi11117e" },
+        { "name": "Ynetnews (breaking news)", "url": "https://www.ynetnews.com/category/3089" }
       ]
     },
     {
-      "board": "Stocks soar: Nasdaq up 4%, Nvidia up 12%",
-      "headline": "US stocks had one of their best days of the year, led by computer chip companies",
-      "what": "At the close the Nasdaq rose 4.1%, the S&P 500 3.2% and the Dow 2.2%. Nvidia jumped almost 12%. After the bell, Micron reported sales up 366%, but its stock still slipped about 4 to 6%.",
-      "why": "Stocks had been falling all month; today showed investors still believe in AI chips, but Micron warned that rules on chip exports (selling abroad) could slow demand.",
-      "sides": "Update since Midday: the gains got bigger by the close. No major disagreement.",
-      "update": true,
-      "sources": [
-        {
-          "name": "Motley Fool",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-apple-rises-amid-micron-deal-as-tech-stocks-rebound/"
-        },
-        {
-          "name": "StockAnalysis",
-          "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/"
-        },
-        {
-          "name": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
-        }
-      ]
-    },
-    {
-      "board": "US may delay Jan 1 car tariffs",
-      "headline": "The US ambassador says Trump could hold off on new tariffs on Canadian cars if trade talks make progress",
-      "what": "Trump has threatened to raise tariffs (taxes on goods crossing the border) on Canadian cars, trucks and parts to 50% on January 1. US Ambassador Pete Hoekstra said that date could slip if talks show progress, but Canada should take the threat very seriously.",
-      "why": "Cars and car parts are a huge part of Ontario's jobs, so a 50% tariff could hurt many families.",
-      "sides": "Carney says Canada will not sign a bad deal just to avoid tariffs; the US trade chief says a deal is close but autos, steel and aluminum are still stuck.",
+      "board": "Japan raises interest rates to 31-year high",
+      "headline": "Japan's central bank raised its interest rate to 1.5%, the highest since 1995",
+      "what": "The Bank of Japan raised its rate (the cost of borrowing money) for the third time this year, because prices are rising fast. US stock futures (early bets on today's prices) slipped after Thursday's big jump.",
+      "why": "Higher rates around the world can make loans cost more and can cool down stock markets.",
+      "sides": "No major disagreement. Experts expect Japan to raise rates again next spring.",
       "update": false,
       "sources": [
-        {
-          "name": "CP24 (The Canadian Press)",
-          "url": "https://www.cp24.com/news/canada/2026/12/17/trump-could-put-off-threatened-jan-1-tariffs-if-trade-talks-see-progress-hoekstra/"
-        },
-        {
-          "name": "CHCH",
-          "url": "https://www.chch.com/chch-news/carney-says-no-progress-made-on-u-s-trade-deal-as-tariff-deadline-looms/"
-        }
+        { "name": "Saxo Market Quick Take", "url": "https://www.home.saxo/content/articles/macro/market-quick-take---huge-options-expiry-day-ahead-after-massive-tech-rally---18-december-2026-18122026" },
+        { "name": "Yahoo Finance (Reuters)", "url": "https://finance.yahoo.com/economy/policy/articles/bank-japan-raise-rates-31-001758137.html" },
+        { "name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html" }
       ]
     },
     {
-      "board": "Eisenkot government okays 3,100 settlement homes",
-      "headline": "Israel's new government approved plans for over 3,100 homes in the West Bank, and also cancelled a Netanyahu-era media law",
-      "what": "A planning council moved ahead plans for 3,104 homes in 19 settlements (Israeli towns in the West Bank), the first such step under Prime Minister Gadi Eisenkot. Early Thursday the Knesset (Israel's parliament) voted 58 to 42 to cancel the old broadcasting law.",
-      "why": "It shows the new government is changing some of Netanyahu's laws but keeping building in settlements.",
-      "sides": "Peace Now says the new government is just continuing old policies; former minister Shlomo Karhi, who wrote the media law, says its repeal is not the final word; the government says it is protecting free media.",
+      "board": "Carney: keep some cash and a paper map",
+      "headline": "Carney tells Canadians to be ready in case hackers knock out city systems",
+      "what": "Ottawa's new checklist says keep some cash, printed papers and 72 hours of supplies. Carney said a cyberattack (a computer attack by hackers) could shut off a city for a while, and suggested carrying a paper map.",
+      "why": "Canada's spy agencies say countries like Russia and China are getting ready to hack Western systems.",
+      "sides": "Some Canadians call it fearmongering (scaring people for no reason); others, including spy chief Dan Rogers, say it is simply wise to be ready.",
       "update": false,
       "sources": [
-        {
-          "name": "Ynetnews",
-          "url": "https://www.ynetnews.com/article/b1ybljx11ml"
-        },
-        {
-          "name": "Ynetnews",
-          "url": "https://www.ynetnews.com/article/byahxhe11qe"
-        }
+        { "name": "National Post (via Yahoo)", "url": "https://ca.news.yahoo.com/carry-physical-map-modest-sum-233225667.html" },
+        { "name": "National Post (via Yahoo)", "url": "https://ca.news.yahoo.com/carney-says-preparing-worst-case-220146363.html" }
       ]
     }
   ],
   "quick_hits": [
-    "Apple signed an 8.5 billion US dollar deal to buy advanced memory chips from Micron, helping Apple's stock end a six-day losing streak.",
-    "Israel's Prime Minister Eisenkot is set to meet President Trump on Tuesday, his office says."
+    "Australia's big inquiry into antisemitism (hatred of Jews) after last year's Bondi Hanukkah attack gave its final report; the government backs all its ideas (Times of Israel).",
+    "Richard Glossip, who faced nine execution dates over almost 30 years, walked free in Oklahoma after a judge gave him time served (News9).",
+    "Israel and Germany signed a 5 billion US dollar deal for Israeli-made precision missiles, partly built in Germany (Ynetnews)."
   ],
-  "big_picture": "Congress overruled the president, chip stocks roared back, and Canada and Israel's new leaders face big tests with Washington."
+  "big_picture": "Anger on Israel's streets is growing, money is getting more expensive around the world, and Canada is asking families to prepare for hackers."
 }
