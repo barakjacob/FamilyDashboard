@@ -1,46 +1,48 @@
 {
-  "edition": "Midday",
-  "generated": "2026-12-19T17:26:00Z",
-  "title": "Midday Brief — Sat 19 Dec",
+  "edition": "Evening",
+  "generated": "2026-12-19T23:26:30Z",
+  "title": "Evening Brief — Sat 19 Dec",
   "stories": [
     {
-      "board": "Romania says Russian drones hit three ships",
-      "headline": "Drones hit three cargo ships off Romania's coast, and Romania blames Russia",
-      "what": "On Friday, drones struck three ships near Sulina in the Black Sea, setting at least one on fire; one captain is reported missing. Romania's president says the drones came from Russian-held Crimea.",
-      "why": "Romania is in NATO (a team of countries that promise to defend each other), so attacks in its waters raise the risk of a wider conflict.",
-      "sides": "No major disagreement among outlets on the facts. Russia has not responded in the reports so far.",
-      "update": false,
-      "sources": [
-        { "name": "Euronews (AFP/AP)", "url": "https://www.euronews.com/2026/12/19/captain-missing-after-drones-strike-three-merchant-ships-in-black-sea" },
-        { "name": "The Defense Post", "url": "https://thedefensepost.com/2026/12/19/romania-says-russian-drones-hit-three-merchant-ships-in-its-territorial-waters/" }
-      ]
-    },
-    {
-      "board": "US clears billions in weapons for Israel",
-      "headline": "The Trump administration moved ahead with about $7 billion in weapons sales to Israel",
-      "what": "The package includes 40,000 large bombs, 20,000 bunker-busting warheads (made to break through thick walls) and interceptor missiles (missiles that shoot down other missiles). Two top Democrats had been holding up part of it since September.",
-      "why": "Congress has 15 days to try to block it, and that window closes just before Democrats take control of the House on January 3.",
-      "sides": "Democrats Jeanne Shaheen and Gregory Meeks say Congress was bypassed; the State Department says lawmakers were fully consulted and calls support for Israel unwavering.",
-      "update": false,
-      "sources": [
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/hjz00wm11xx" },
-        { "name": "The National", "url": "https://www.thenationalnews.com/news/us/2026/12/19/trump-administration-notifies-congress-of-more-than-6-billion-in-arms-sales-to-israel/" }
-      ]
-    },
-    {
-      "board": "Israel seals Nablus after West Bank alert",
-      "headline": "Israel closed roads around Nablus and sent elite troops after this morning's West Bank alert",
-      "what": "Soldiers blocked roads with dirt walls and shut all ways in and out of Nablus. The army says the warning was vague and asked people not to spread rumours.",
-      "why": "After October 7, the army says it will not take chances with any warning of an attack.",
-      "sides": "No major disagreement; the army still has not named the threat.",
+      "board": "Netanyahu rally vows to topple Eisenkot",
+      "headline": "Thousands rallied in Tel Aviv against the new Eisenkot government, and Netanyahu vowed to bring it down",
+      "what": "About 1,000 police guarded the rally on Kaplan Street, a week after a protest there turned violent. Netanyahu spoke by video. Later, guards found a bullet outside the home of minister Yair Golan after protesters tried to block his car.",
+      "why": "Israel just changed governments, and the anger on the streets is getting more dangerous.",
+      "sides": "Netanyahu says the new government is made of leftists and calls Golan a fascist (a harsh, bossy ruler) who uses police violence; Golan and the government say mob attacks, including on Arab citizens, are not real protest.",
       "update": true,
       "sources": [
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/sy2lky411mx" }
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/bk003srnzme" },
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/hjxzddezml" }
+      ]
+    },
+    {
+      "board": "Romania shoots down drone after ship attacks",
+      "headline": "Romanian F-16 jets shot down a drone that flew into Romania's sky over the Black Sea",
+      "what": "On Saturday afternoon, a day after drones hit three cargo ships near its coast, Romania's jets shot down a drone over the sea. People near the coast got a phone warning.",
+      "why": "Romania is in NATO (a team of countries that promise to defend each other), so this brings the war closer to NATO.",
+      "sides": "No major disagreement on the facts. Romania says the drones are Russian; Russia denies it.",
+      "update": true,
+      "sources": [
+        { "name": "Ukrainska Pravda via Yahoo News", "url": "https://www.yahoo.com/news/world/articles/romanian-pilots-shoot-down-drone-150300933.html" },
+        { "name": "TVP World", "url": "https://tvpworld.com/97125879/romania-downs-drone-over-black-sea-amid-escalating-attacks-on-cargo-ships" }
+      ]
+    },
+    {
+      "board": "Carney: US tariff deal almost there",
+      "headline": "Prime Minister Carney says Canada and the US are very close to a deal to cut tariffs",
+      "what": "Carney said, \"We're almost there, but we're not there yet,\" and that he will keep working on it over the holidays. The US has threatened to double tariffs (extra taxes on goods from another country) on Canadian cars to 50% on January 1.",
+      "why": "A deal could protect Canadian jobs in cars, steel and wood before the January 1 deadline.",
+      "sides": "No major disagreement; no deal or new numbers have been announced yet, and the US ambassador says Canada should take the car threat very seriously.",
+      "update": false,
+      "sources": [
+        { "name": "Investing.com via Yahoo Finance", "url": "https://finance.yahoo.com/economy/policy/articles/canada-nearing-tariff-reduction-deal-021716659.html" },
+        { "name": "News Beep (citing CBC/Radio-Canada)", "url": "https://www.newsbeep.com/852344/" }
       ]
     }
   ],
   "quick_hits": [
-    "Trump will meet Israel's new prime minister, Gadi Eisenkot, at Mar-a-Lago on Tuesday (The National)."
+    "A big storm could bring snow and heavy rain to much of the eastern US just before Christmas; Tuesday and Wednesday travel may be hard (AP via CP24).",
+    "The US Congress passed a law banning cars made in China, Russia, Iran and North Korea until at least 2042; it now goes to Trump (CNBC)."
   ],
-  "big_picture": "Danger is spreading at the edges: drones near a NATO country, and Israel on alert as new US weapons are cleared."
+  "big_picture": "Tension is rising in many places at once: angry streets in Israel, drones at NATO's edge, and a tariff deadline for Canada."
 }
