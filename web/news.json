@@ -1,51 +1,61 @@
 {
-  "edition": "Evening",
-  "generated": "2026-12-18T23:40:00Z",
-  "title": "Evening Brief — Fri 18 Dec",
+  "edition": "Morning",
+  "generated": "2026-12-19T13:40:00Z",
+  "title": "Morning Brief — Sat 19 Dec",
   "stories": [
     {
-      "board": "Mangione gets 35 years for CEO killing",
-      "headline": "Luigi Mangione was sentenced to about 35 years in US federal prison for killing UnitedHealthcare's CEO",
-      "what": "Judge Margaret Garnett gave Mangione about 35 years, plus 5 years of supervised release (being watched by officials after prison). Prosecutors wanted life; his lawyers asked for 25 years.",
-      "why": "It ends the federal case, but he still faces a New York state murder trial set for February 9, 2027.",
-      "sides": "Update since midday: the sentence is in. Right-leaning outlets like Townhall blame some on the left for treating him like a hero; supporters gathered outside court. The basic facts are not in dispute.",
-      "update": true,
+      "board": "Canada pledges $250B investment in India",
+      "headline": "India says Canada promised $250 billion of investment in India over 15 years as part of their new trade deal",
+      "what": "India's trade minister Piyush Goyal said it on Friday. The deal cuts tariffs (taxes on goods crossing borders) on almost all trade, but Parliament still has to debate it, likely in 2027.",
+      "why": "Canada is trying to sell more to countries other than the US, and this is one of its biggest deals so far.",
+      "sides": "Carney says the deal opens a huge new market. Conservative leader Poilievre says Canada should not send money abroad while its own economy struggles. Supporters say businesses, not the government, would do the investing.",
+      "update": false,
       "sources": [
-        { "name": "ABC7 New York (live updates)", "url": "https://abc7ny.com/live-updates/luigi-mangione-sentencing-updates-feds-seek-life/20173745/" },
-        { "name": "NPR", "url": "https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo" },
-        { "name": "Townhall", "url": "https://townhall.com/news/amy-curtis/2026/12/18/luigi-mangione-sentencing-n2688325" }
+        { "name": "Reuters (via BNN Bloomberg)", "url": "https://www.bnnbloomberg.ca/tariffs/2026/12/18/canada-to-commit-250-billion-in-india-investments-under-trade-deal-minister-says/" },
+        { "name": "The Deep Dive", "url": "https://thedeepdive.ca/india-reveals-us250b-investment-pledge-missing-from-carneys-trade-announcement/" },
+        { "name": "News Minimalist (Hindustan Times summary)", "url": "https://newsminimalist.com/articles/carney-defends-canada-india-trade-pact-against-opposition-criticism-90edbc3f" }
       ]
     },
     {
-      "board": "Congress overrides Trump veto on Epstein files",
-      "headline": "Republicans joined Democrats to override Trump's veto (his 'no') of a bill forcing more Epstein files to be released",
-      "what": "On Thursday both the House and Senate voted by big margins to make the bill law anyway. Only five House Republicans and one senator, Tommy Tuberville, voted no.",
-      "why": "It is the first time Congress has overruled Trump's veto in his second term, a sign his hold on his party is weaker.",
-      "sides": "Reuters and the Financial Times call it a Republican revolt; Rep. Massie said Trump's \"iron grip on the GOP is over.\" Trump said he was \"not surprised\" and may take the law to the Supreme Court.",
+      "board": "UN can't pick new leader, picks caretaker",
+      "headline": "The UN Security Council could not agree on a new Secretary-General, so a temporary caretaker will step in",
+      "what": "After 11 failed votes since July, the council agreed on Catherine Pollard of Guyana, a senior UN official, to fill in when Antonio Guterres leaves on December 31. It is the first time this has happened since 1961.",
+      "why": "The UN will start 2027 without a real leader; the caretaker can run the office but cannot start big new diplomacy.",
+      "sides": "No major disagreement. The five big powers with a veto (the right to block) could not all agree on any of the seven candidates.",
       "update": false,
       "sources": [
-        { "name": "Reuters (via Maryland Daily Record)", "url": "https://thedailyrecord.com/2026/12/17/republicans-challenge-trump-ally-lutnick-over-nvidia-chip-scandal-and-epstein-files/" },
-        { "name": "CBS News", "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/" },
-        { "name": "The Hill", "url": "https://thehill.com/homenews/house/6289349-trump-veto-epstein-files-overridden/" }
+        { "name": "AP (via Business Standard)", "url": "https://www.business-standard.com/world-news/catherine-pollard-likely-to-lead-un-as-caretaker-after-guterres-term-ends-126121900053_1.html" },
+        { "name": "PTI (via Greater Kashmir)", "url": "https://www.greaterkashmir.com/world/un-security-council-agrees-to-senior-un-official-as-caretaker-after-failing-to-pick-new-leader-12926935" }
       ]
     },
     {
-      "board": "Stocks have best three days since 2025",
-      "headline": "US stocks rose again Friday, their best three-day run in about a year and a half",
-      "what": "The S&P 500 rose 1.5% to 7,301, the Dow rose 600 points and the Nasdaq rose 1.9%. Not long ago the S&P had fallen almost 12% from its record high.",
-      "why": "Companies keep earning more profit than expected, which calms worries after a rough December.",
-      "sides": "No major disagreement.",
+      "board": "Israel rushes troops across West Bank after alert",
+      "headline": "Israel sent large numbers of soldiers across the West Bank Saturday morning after an unusual security alert",
+      "what": "The army told people in several settlements not to leave their towns. The army has not said what the threat is.",
+      "why": "Two days ago Israel said it broke up a big Hamas network in the West Bank and arrested 25 people.",
+      "sides": "No major disagreement yet; details are still coming out.",
       "update": false,
       "sources": [
-        { "name": "AP (via 94.7 QDR)", "url": "https://www.947qdr.com/2026/12/18/20112/" },
-        { "name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html" }
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/r1g7tq7bme" }
+      ]
+    },
+    {
+      "board": "Second Google AI expert quits over safety",
+      "headline": "A top Google AI safety researcher quit, warning that AI is moving too fast",
+      "what": "Neel Nanda, who led a team studying how AI thinks inside, said \"AI is going too fast.\" Earlier this month another engineer, Jeff Klingner, quit saying Google broke a promise about AI weapons.",
+      "why": "When experts inside the companies warn the public, it adds pressure for rules on AI.",
+      "sides": "AP reports the warnings straight; Gizmodo notes some critics call such warnings overblown fear. Google did not comment.",
+      "update": false,
+      "sources": [
+        { "name": "AP (via WLWT)", "url": "https://www.wlwt.com/article/second-google-engineer-resigns-ai-concerns/74749000" },
+        { "name": "Gizmodo", "url": "https://gizmodo.com/google-deepmind-engineer-resigns-warns-of-ai-chernobyl-2000854503" }
       ]
     }
   ],
   "quick_hits": [
-    "Republican senators grilled Commerce Secretary Lutnick over why it took so long to stop Nvidia chips from being sent to China (Reuters).",
-    "A Likud lawmaker wants Nir Barkat kicked out of the party after Barkat attacked Netanyahu's leadership (Ynetnews).",
-    "Israel's Defense Ministry tested a rocket engine from a base in central Israel; people saw its trail as far as Cyprus and Lebanon (Ynetnews)."
+    "The US Senate passed the first farm bill since 2018, 88 to 9; it delays cuts to SNAP (food help) for two years and now goes to Trump.",
+    "Canada's retail sales fell 1.0% in October, and an early estimate says November dipped again (Statistics Canada).",
+    "Ottawa accepted a national plan to fight antisemitism, including hate-crime training for police and a campus summit next spring (TheJ.ca)."
   ],
-  "big_picture": "A busy Friday: a famous murder case got its sentence, Trump's own party pushed back on him, and Wall Street ended the week with a strong bounce."
+  "big_picture": "Countries are scrambling for new partners and leaders: Canada bets big on India, and the UN heads into 2027 without a boss."
 }
