@@ -1,50 +1,38 @@
 {
-  "edition": "Morning",
-  "generated": "2026-12-20T13:26:00Z",
-  "title": "Morning Brief — Sun 20 Dec",
+  "edition": "Midday",
+  "generated": "2026-12-20T17:40:00Z",
+  "title": "Midday Brief — Sun 20 Dec",
   "stories": [
     {
-      "board": "Tel Aviv protest turns violent; 43 police hurt",
-      "headline": "Saturday's big protest in Tel Aviv turned violent, and Israel's new government says it will stop political violence",
-      "what": "Tens of thousands protested against Prime Minister Eisenkot's government. A police car was set on fire, 43 police officers were hurt and 45 people were arrested. Some Arab Israelis were attacked and threatened.",
-      "why": "Israel just changed governments, and the street anger is now hurting people.",
-      "sides": "Eisenkot says Netanyahu's claims (like shutting down Channel 14) are lies meant to stir up the crowd; Netanyahu says he will keep going until the government falls.",
-      "update": true,
+      "board": "Two cars explode near Tehran; deaths reported",
+      "headline": "Two cars blew up near Tehran, Iran, and some reports say scientists were killed",
+      "what": "Two cars exploded Sunday near Safadasht, just outside Tehran. People died, but Iran has not said who. A hardline Iranian site says two scientists died; a Saudi TV report says one worked in nuclear technology (making energy or weapons from atoms).",
+      "why": "Iran is at war with the US, and attacks inside Iran could make the fighting bigger.",
+      "sides": "No major disagreement yet; the key facts, like who died and who did it, are still not confirmed, and no one has claimed it.",
+      "update": false,
       "sources": [
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/r1m3z2ezql" },
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/ry11wkbsbqe" },
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/rkovfgrb7x" }
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/bjqut4rwql" },
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/7c4nrvjd1" },
+        { "name": "Israel Hayom", "url": "https://www.israelhayom.com/2026/12/20/iran-two-vehicles-explode-safadasht-west-tehran" }
       ]
     },
     {
-      "board": "Canada won't send Hassan Diab to France",
-      "headline": "Canada said no to France's request to send Ottawa professor Hassan Diab to France over a 1980 synagogue bombing",
-      "what": "A French court found Diab guilty in 2023 without him there and gave him life in prison. A December 15 letter from France says Canada found the legal bar for extradition (sending a person to another country to face the law) was not met.",
-      "why": "The Paris bombing killed four people, and Jewish groups want justice for the victims.",
-      "sides": "CIJA and B'nai Brith say Canada is wrong and should send him; Diab's supporters say he is innocent and call it the right decision. Canada's Justice Department would not comment.",
+      "board": "Trump's election fraud report done, kept secret",
+      "headline": "Trump says a report on election cheating and foreign meddling is finished, but it is secret for now",
+      "what": "On Sunday Trump said the report on election fraud (cheating in voting) and foreign interference was handed in on time. He called it accurate and said it is classified (kept secret) but will be made public later.",
+      "why": "If it claims elections were unfair, it could become a big fight in Washington.",
+      "sides": "Trump says the report is complete and highly accurate; Democrats had warned they expected him to claim foreign meddling and want to see the proof. Since it is secret, no one outside can check it yet.",
       "update": false,
       "sources": [
-        { "name": "National Post via Yahoo News Canada", "url": "https://ca.news.yahoo.com/jewish-groups-decry-ottawa-refusal-174831594.html" },
-        { "name": "Justice for Hassan Diab", "url": "https://www.justiceforhassandiab.org/" }
-      ]
-    },
-    {
-      "board": "US Senate blocks big defense bill",
-      "headline": "The US Senate blocked a defense bill worth about 1.15 trillion US dollars, in a fight over the war with Iran",
-      "what": "The vote was 56 to 42, four votes short of the 60 needed. Democrats wanted limits on new US attacks on Iran. Congress has passed this yearly bill every year since 1961.",
-      "why": "This bill pays for and sets rules for the US military, and it may now wait until the new Congress in January.",
-      "sides": "Democrats say Trump started the Iran war without Congress and must be held back; Republicans and Trump say the limits would tie the military's hands.",
-      "update": false,
-      "sources": [
-        { "name": "ABC News (Australia)", "url": "https://www.abc.net.au/news/2026-12-20/trillion-dollar-defence-bill-fails-us-senate/107522076" },
-        { "name": "Investing.com", "url": "https://www.investing.com/news/economy-news/us-senate-blocks-115-trillion-defense-bill-approves-surveillance-renewal-5096963" }
+        { "name": "Reuters via Yahoo News", "url": "https://www.yahoo.com/news/politics/articles/trump-says-report-election-fraud-123004821.html" },
+        { "name": "The Hill", "url": "https://thehill.com/homenews/administration/6293261-trump-announces-voter-fraud-report/" },
+        { "name": "NPR via Houston Public Media", "url": "https://www.houstonpublicmedia.org/npr/2026/10/21/nx-s1-6011170/top-2-democrats-on-intel-say-theyre-preparing-for-trump-to-claim-foreign-meddling/" }
       ]
     }
   ],
   "quick_hits": [
-    "At least six oil tankers were hit near the Strait of Hormuz on Wednesday and Thursday; Iran says they hit mines, and the US says the main lanes are clear (Euronews).",
-    "Ontario dropped its plan to build a big new jail in Kemptville, south of Ottawa, after local protests (CTV News Ottawa via The Seeker).",
-    "Tomorrow is the winter solstice, the shortest day of the year; after that, days start getting longer."
+    "Iran's Revolutionary Guard warned ships that pass oil from one tanker to another near the Strait of Hormuz that they will be watched more closely (The National).",
+    "Snow and wind warnings are up across Canada: 20 to 30 cm of snow for Calgary by Tuesday and gusts up to 140 km/h in St. John's on Monday (Canada News Media)."
   ],
-  "big_picture": "Many fights are about limits right now: on protest in Israel, on war powers in Washington, and on justice across borders."
+  "big_picture": "The Iran war keeps spreading in quiet ways, from the sea to the roads outside Tehran, while Washington argues over secrets."
 }
