@@ -1,38 +1,78 @@
 {
-  "edition": "Midday",
-  "generated": "2026-12-20T17:40:00Z",
-  "title": "Midday Brief — Sun 20 Dec",
+  "edition": "Evening",
+  "generated": "2026-12-20T23:40:00Z",
+  "title": "Evening Brief — Sun 20 Dec",
   "stories": [
     {
-      "board": "Two cars explode near Tehran; deaths reported",
-      "headline": "Two cars blew up near Tehran, Iran, and some reports say scientists were killed",
-      "what": "Two cars exploded Sunday near Safadasht, just outside Tehran. People died, but Iran has not said who. A hardline Iranian site says two scientists died; a Saudi TV report says one worked in nuclear technology (making energy or weapons from atoms).",
-      "why": "Iran is at war with the US, and attacks inside Iran could make the fighting bigger.",
-      "sides": "No major disagreement yet; the key facts, like who died and who did it, are still not confirmed, and no one has claimed it.",
+      "board": "US Senate votes to curb AI chips",
+      "headline": "The US Senate passed new rules to keep powerful AI chips away from China",
+      "what": "Early Sunday the Senate passed bills that control the sale of advanced AI chips (the computer brains that run AI) to China, and make companies track chips so they are not smuggled. The House is expected to vote Monday.",
+      "why": "It comes after questions about Nvidia, the biggest AI chip maker, and whether its chips reached China in secret.",
+      "sides": "No major disagreement: Republicans like Tom Cotton and Democrats like Elizabeth Warren both backed it, and a senator said it passed with no one voting no. Nvidia has not commented.",
       "update": false,
       "sources": [
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/bjqut4rwql" },
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/7c4nrvjd1" },
-        { "name": "Israel Hayom", "url": "https://www.israelhayom.com/2026/12/20/iran-two-vehicles-explode-safadasht-west-tehran" }
+        {
+          "name": "Reuters via Yahoo News",
+          "url": "https://www.yahoo.com/news/politics/articles/us-senate-passes-export-control-195511093.html"
+        },
+        {
+          "name": "Fox Business",
+          "url": "https://www.foxbusiness.com/politics/senate-passes-bipartisan-ai-chip-export-controls-targeting-china-sends-package-house"
+        },
+        {
+          "name": "The Washington Post",
+          "url": "https://www.washingtonpost.com/politics/2026/12/20/senate-passes-chip-export-control-bill-wake-nvidia-controversy/"
+        }
       ]
     },
     {
-      "board": "Trump's election fraud report done, kept secret",
-      "headline": "Trump says a report on election cheating and foreign meddling is finished, but it is secret for now",
-      "what": "On Sunday Trump said the report on election fraud (cheating in voting) and foreign interference was handed in on time. He called it accurate and said it is classified (kept secret) but will be made public later.",
-      "why": "If it claims elections were unfair, it could become a big fight in Washington.",
-      "sides": "Trump says the report is complete and highly accurate; Democrats had warned they expected him to claim foreign meddling and want to see the proof. Since it is secret, no one outside can check it yet.",
+      "board": "Big US health bill passes; new surgeon general",
+      "headline": "The US Senate passed a big health care package and confirmed a new surgeon general",
+      "what": "In a late-night vote, the Senate passed a health package on drug prices, more Medicare (US health care for seniors) pay for doctors, and money for community health centers. It now goes to President Trump to sign. The Senate also approved Dr. Nicole Saphier as surgeon general (the top US doctor) and more than 100 other Trump picks.",
+      "why": "It could change what Americans pay for medicine and help keep local clinics open.",
+      "sides": "No major disagreement on the package itself; both parties supported it after two Republican senators stopped blocking the vote.",
       "update": false,
       "sources": [
-        { "name": "Reuters via Yahoo News", "url": "https://www.yahoo.com/news/politics/articles/trump-says-report-election-fraud-123004821.html" },
-        { "name": "The Hill", "url": "https://thehill.com/homenews/administration/6293261-trump-announces-voter-fraud-report/" },
-        { "name": "NPR via Houston Public Media", "url": "https://www.houstonpublicmedia.org/npr/2026/10/21/nx-s1-6011170/top-2-democrats-on-intel-say-theyre-preparing-for-trump-to-claim-foreign-meddling/" }
+        {
+          "name": "STAT News",
+          "url": "https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/"
+        },
+        {
+          "name": "The Washington Post",
+          "url": "https://www.washingtonpost.com/business/2026/12/20/senate-passes-bipartisan-health-care-measure/"
+        },
+        {
+          "name": "The Hill",
+          "url": "https://thehill.com/policy/healthcare/6282542-senate-passes-bipartisan-health-act/"
+        }
+      ]
+    },
+    {
+      "board": "Tehran car blast: victims named, Israel denies role",
+      "headline": "More is known about Sunday's deadly car blast near Tehran, but key facts are still unclear",
+      "what": "Reports now say a tech expert and his driver were killed west of Tehran. Iranian media called it a targeted assassination (a planned killing), but a local official said the cause is not known. Different reports name different victims, and one company denied its former boss was killed.",
+      "why": "Iran is at war with the US, and a killing like this could make the fighting worse.",
+      "sides": "No major disagreement in framing, but facts conflict: no one has claimed it, and Israel's army told BBC Persian it was not involved.",
+      "update": true,
+      "sources": [
+        {
+          "name": "Ynetnews",
+          "url": "https://www.ynetnews.com/opinions-analysis/article/bkg8khbbqe"
+        },
+        {
+          "name": "i24NEWS",
+          "url": "https://www.i24news.tv/en/news/middle-east/iran-eastern-states/artc-expert-reportedly-tied-to-iranian-nuclear-tech-firm-and-his-driver-killed-in-car-bombing-near-tehran"
+        },
+        {
+          "name": "Rudaw",
+          "url": "https://rudaw.net/english/categories/iran/1080689/two-scientists-killed-in-car-explosion-near-tehran-iranian-media"
+        }
       ]
     }
   ],
   "quick_hits": [
-    "Iran's Revolutionary Guard warned ships that pass oil from one tanker to another near the Strait of Hormuz that they will be watched more closely (The National).",
-    "Snow and wind warnings are up across Canada: 20 to 30 cm of snow for Calgary by Tuesday and gusts up to 140 km/h in St. John's on Monday (Canada News Media)."
+    "The US military says it destroyed another boat it says carried drugs in the Caribbean, killing 4 people (ABC7 Chicago).",
+    "Prime Minister Carney says Canada and the US are almost there on a tariff (tax on imports) deal, with talks in the coming days (Bloomberg)."
   ],
-  "big_picture": "The Iran war keeps spreading in quiet ways, from the sea to the roads outside Tehran, while Washington argues over secrets."
+  "big_picture": "Before the holidays, the US Congress rushed through deals both parties agree on, while the Iran war keeps throwing up dangerous mysteries."
 }
