@@ -1,48 +1,50 @@
 {
-  "edition": "Evening",
-  "generated": "2026-12-19T23:26:30Z",
-  "title": "Evening Brief — Sat 19 Dec",
+  "edition": "Morning",
+  "generated": "2026-12-20T13:26:00Z",
+  "title": "Morning Brief — Sun 20 Dec",
   "stories": [
     {
-      "board": "Netanyahu rally vows to topple Eisenkot",
-      "headline": "Thousands rallied in Tel Aviv against the new Eisenkot government, and Netanyahu vowed to bring it down",
-      "what": "About 1,000 police guarded the rally on Kaplan Street, a week after a protest there turned violent. Netanyahu spoke by video. Later, guards found a bullet outside the home of minister Yair Golan after protesters tried to block his car.",
-      "why": "Israel just changed governments, and the anger on the streets is getting more dangerous.",
-      "sides": "Netanyahu says the new government is made of leftists and calls Golan a fascist (a harsh, bossy ruler) who uses police violence; Golan and the government say mob attacks, including on Arab citizens, are not real protest.",
+      "board": "Tel Aviv protest turns violent; 43 police hurt",
+      "headline": "Saturday's big protest in Tel Aviv turned violent, and Israel's new government says it will stop political violence",
+      "what": "Tens of thousands protested against Prime Minister Eisenkot's government. A police car was set on fire, 43 police officers were hurt and 45 people were arrested. Some Arab Israelis were attacked and threatened.",
+      "why": "Israel just changed governments, and the street anger is now hurting people.",
+      "sides": "Eisenkot says Netanyahu's claims (like shutting down Channel 14) are lies meant to stir up the crowd; Netanyahu says he will keep going until the government falls.",
       "update": true,
       "sources": [
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/bk003srnzme" },
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/hjxzddezml" }
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/r1m3z2ezql" },
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/ry11wkbsbqe" },
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/rkovfgrb7x" }
       ]
     },
     {
-      "board": "Romania shoots down drone after ship attacks",
-      "headline": "Romanian F-16 jets shot down a drone that flew into Romania's sky over the Black Sea",
-      "what": "On Saturday afternoon, a day after drones hit three cargo ships near its coast, Romania's jets shot down a drone over the sea. People near the coast got a phone warning.",
-      "why": "Romania is in NATO (a team of countries that promise to defend each other), so this brings the war closer to NATO.",
-      "sides": "No major disagreement on the facts. Romania says the drones are Russian; Russia denies it.",
-      "update": true,
-      "sources": [
-        { "name": "Ukrainska Pravda via Yahoo News", "url": "https://www.yahoo.com/news/world/articles/romanian-pilots-shoot-down-drone-150300933.html" },
-        { "name": "TVP World", "url": "https://tvpworld.com/97125879/romania-downs-drone-over-black-sea-amid-escalating-attacks-on-cargo-ships" }
-      ]
-    },
-    {
-      "board": "Carney: US tariff deal almost there",
-      "headline": "Prime Minister Carney says Canada and the US are very close to a deal to cut tariffs",
-      "what": "Carney said, \"We're almost there, but we're not there yet,\" and that he will keep working on it over the holidays. The US has threatened to double tariffs (extra taxes on goods from another country) on Canadian cars to 50% on January 1.",
-      "why": "A deal could protect Canadian jobs in cars, steel and wood before the January 1 deadline.",
-      "sides": "No major disagreement; no deal or new numbers have been announced yet, and the US ambassador says Canada should take the car threat very seriously.",
+      "board": "Canada won't send Hassan Diab to France",
+      "headline": "Canada said no to France's request to send Ottawa professor Hassan Diab to France over a 1980 synagogue bombing",
+      "what": "A French court found Diab guilty in 2023 without him there and gave him life in prison. A December 15 letter from France says Canada found the legal bar for extradition (sending a person to another country to face the law) was not met.",
+      "why": "The Paris bombing killed four people, and Jewish groups want justice for the victims.",
+      "sides": "CIJA and B'nai Brith say Canada is wrong and should send him; Diab's supporters say he is innocent and call it the right decision. Canada's Justice Department would not comment.",
       "update": false,
       "sources": [
-        { "name": "Investing.com via Yahoo Finance", "url": "https://finance.yahoo.com/economy/policy/articles/canada-nearing-tariff-reduction-deal-021716659.html" },
-        { "name": "News Beep (citing CBC/Radio-Canada)", "url": "https://www.newsbeep.com/852344/" }
+        { "name": "National Post via Yahoo News Canada", "url": "https://ca.news.yahoo.com/jewish-groups-decry-ottawa-refusal-174831594.html" },
+        { "name": "Justice for Hassan Diab", "url": "https://www.justiceforhassandiab.org/" }
+      ]
+    },
+    {
+      "board": "US Senate blocks big defense bill",
+      "headline": "The US Senate blocked a defense bill worth about 1.15 trillion US dollars, in a fight over the war with Iran",
+      "what": "The vote was 56 to 42, four votes short of the 60 needed. Democrats wanted limits on new US attacks on Iran. Congress has passed this yearly bill every year since 1961.",
+      "why": "This bill pays for and sets rules for the US military, and it may now wait until the new Congress in January.",
+      "sides": "Democrats say Trump started the Iran war without Congress and must be held back; Republicans and Trump say the limits would tie the military's hands.",
+      "update": false,
+      "sources": [
+        { "name": "ABC News (Australia)", "url": "https://www.abc.net.au/news/2026-12-20/trillion-dollar-defence-bill-fails-us-senate/107522076" },
+        { "name": "Investing.com", "url": "https://www.investing.com/news/economy-news/us-senate-blocks-115-trillion-defense-bill-approves-surveillance-renewal-5096963" }
       ]
     }
   ],
   "quick_hits": [
-    "A big storm could bring snow and heavy rain to much of the eastern US just before Christmas; Tuesday and Wednesday travel may be hard (AP via CP24).",
-    "The US Congress passed a law banning cars made in China, Russia, Iran and North Korea until at least 2042; it now goes to Trump (CNBC)."
+    "At least six oil tankers were hit near the Strait of Hormuz on Wednesday and Thursday; Iran says they hit mines, and the US says the main lanes are clear (Euronews).",
+    "Ontario dropped its plan to build a big new jail in Kemptville, south of Ottawa, after local protests (CTV News Ottawa via The Seeker).",
+    "Tomorrow is the winter solstice, the shortest day of the year; after that, days start getting longer."
   ],
-  "big_picture": "Tension is rising in many places at once: angry streets in Israel, drones at NATO's edge, and a tariff deadline for Canada."
+  "big_picture": "Many fights are about limits right now: on protest in Israel, on war powers in Washington, and on justice across borders."
 }
