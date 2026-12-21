@@ -1,51 +1,35 @@
 {
-  "edition": "Morning",
-  "generated": "2026-12-21T13:45:00Z",
-  "title": "Morning Brief — Mon 21 Dec",
+  "edition": "Midday",
+  "generated": "2026-12-21T17:26:00Z",
+  "title": "Midday Brief — Mon 21 Dec",
   "stories": [
     {
-      "board": "Israel's new PM flies to meet Trump",
-      "headline": "Israel's new prime minister, Gadi Eisenkot, leaves tonight to meet President Trump in Florida",
-      "what": "Eisenkot flies out Monday night and meets Trump at Mar-a-Lago (Trump's Florida club) on Tuesday, then flies straight home. It is his first trip abroad since he took office on Dec. 10.",
-      "why": "They will talk about Iran, Gaza, Lebanon and Syria, so this meeting could shape what happens next in the Iran war.",
-      "sides": "Eisenkot's side calls it a quick get-to-know-you visit; Netanyahu ally Israel Katz says Eisenkot is too soft and should push for strikes on Iran.",
+      "board": "US pushes big weapons sale to Israel",
+      "headline": "The US is moving ahead with about 7 billion dollars in weapons sales to Israel, over Democrats' objections",
+      "what": "The sales include 40,000 large bombs, bunker-busting warheads (bombs that break through underground walls), guided bombs and interceptor missiles (missiles that shoot down other missiles). Congress has only 15 days to block it, and that time runs out over the holiday break, just before Democrats take control of Congress on Jan. 3.",
+      "why": "It comes right before Israel's new prime minister, Gadi Eisenkot, meets President Trump on Tuesday.",
+      "sides": "Top Democrats like Sen. Jeanne Shaheen and Hakeem Jeffries say the government went around Congress; the State Department says lawmakers were consulted and Israel needs to refill its weapons supply.",
       "update": false,
       "sources": [
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/sk91gv11z7e" },
-        { "name": "JNS", "url": "https://www.jns.org/news/israel-news/eisenkot-to-meet-trump-tuesday-as-katz-urges-iran-strike" },
-        { "name": "The Times of Israel", "url": "https://www.timesofisrael.com/eisenkot-to-meet-trump-at-mar-a-lago-on-tuesday-in-whirlwind-visit/" }
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/hjz00wm11xx" },
+        { "name": "Jewish Telegraphic Agency", "url": "https://www.jta.org/2026/12/20/united-states/democrats-angry-over-6b-in-arms-sales-to-israel-ahead-of-eisenkot-visit" }
       ]
     },
     {
-      "board": "More ships hit near Hormuz; oil rises",
-      "headline": "More ships were hit near the Strait of Hormuz, and the US says the Iran war is not close to ending",
-      "what": "A bulk carrier and a tanker were hit by unknown projectiles (things fired at them) near Hormuz, and another tanker was hit off Oman on Monday. No one was reported hurt. Secretary of State Rubio said the US is not any closer to ending the war.",
-      "why": "Hormuz is a narrow sea path that carries lots of the world's oil, so attacks there push up gas and oil prices.",
-      "sides": "Iran says the ships hit mines (hidden sea bombs) because they did not obey its rules; the US says most oil is still getting through. These Iranian claims are not confirmed.",
+      "board": "Prairie snowstorm threatens Christmas road trips",
+      "headline": "A big winter storm is hitting southern Saskatchewan as people start Christmas travel",
+      "what": "Environment Canada put out winter storm warnings for places like Regina through Tuesday. Forecasts call for 15 to 30 cm of snow, strong winds and times when you can barely see, so highways could close.",
+      "why": "Many families drive across the Prairies this week, and roads like the Trans-Canada Highway may be unsafe.",
+      "sides": "No major disagreement.",
       "update": false,
       "sources": [
-        { "name": "NewsBeep (Reuters photo, drawing on CNBC)", "url": "https://www.newsbeep.com/854820/" },
-        { "name": "Gulf News", "url": "https://gulfnews.com/world/mena/us-iran-war-what-uae-residents-need-to-know-today-dec-21-2026-1.500791051" },
-        { "name": "Iran International", "url": "https://www.iranintl.com/en/liveblog/202612126297" }
-      ]
-    },
-    {
-      "board": "Bank of Canada: keep some cash at home",
-      "headline": "Canada's top banker says families should keep a little cash in case payment systems go down",
-      "what": "Bank of Canada boss Tiff Macklem said card and phone payments could stop working for a couple of days if hackers attack, partly because of new AI tools. He gave no set amount, but said enough for gas, groceries and the drugstore for a few days.",
-      "why": "If cards stop working, people without cash could not buy basic things.",
-      "sides": "No major disagreement among officials: Prime Minister Carney and Ottawa gave similar advice and said bank deposits are safe. Some readers called it scaremongering.",
-      "update": false,
-      "sources": [
-        { "name": "Global News", "url": "https://globalnews.ca/news/12198880/tiff-macklem-canada-banking-system-cyberattack-risk/" },
-        { "name": "Fortune", "url": "https://fortune.com/2026/12/19/central-banks-cash-financial-sector-ai-cyberattacks-payments-disruption" }
+        { "name": "NetNewsLedger (citing Environment Canada)", "url": "https://www.netnewsledger.com/2026/12/21/december-21-23-2026-toronto-to-calgary-travellers-weather-major-prairie-winter-storm-threatens-christmas-highway-travel/" }
       ]
     }
   ],
   "quick_hits": [
-    "US stock futures (early bets on the market) are up a little as a short Christmas trading week starts; oil also rose (Yahoo Finance).",
-    "Taiwan rejected President Trump calling its computer chips made in China (TaiwanPlus).",
-    "The US House is expected to vote soon on the Senate's new limits on AI chip sales to China (The Washington Post)."
+    "US stocks are up a little at midday; Google's parent Alphabet rose almost 3% after its new Gemini Helium AI model (The Motley Fool).",
+    "Saudi Arabia says one worker was killed in an attack on its Jazan port, which Yemen's Houthi rebels claimed (Just Security)."
   ],
-  "big_picture": "All eyes are on Tuesday's Trump and Eisenkot meeting, as attacks at sea keep the Iran war and oil prices tense."
+  "big_picture": "Before Tuesday's Trump and Eisenkot meeting, a fight in Washington over weapons for Israel is heating up."
 }
