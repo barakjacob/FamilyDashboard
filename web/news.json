@@ -1,78 +1,51 @@
 {
-  "edition": "Evening",
-  "generated": "2026-12-20T23:40:00Z",
-  "title": "Evening Brief — Sun 20 Dec",
+  "edition": "Morning",
+  "generated": "2026-12-21T13:45:00Z",
+  "title": "Morning Brief — Mon 21 Dec",
   "stories": [
     {
-      "board": "US Senate votes to curb AI chips",
-      "headline": "The US Senate passed new rules to keep powerful AI chips away from China",
-      "what": "Early Sunday the Senate passed bills that control the sale of advanced AI chips (the computer brains that run AI) to China, and make companies track chips so they are not smuggled. The House is expected to vote Monday.",
-      "why": "It comes after questions about Nvidia, the biggest AI chip maker, and whether its chips reached China in secret.",
-      "sides": "No major disagreement: Republicans like Tom Cotton and Democrats like Elizabeth Warren both backed it, and a senator said it passed with no one voting no. Nvidia has not commented.",
+      "board": "Israel's new PM flies to meet Trump",
+      "headline": "Israel's new prime minister, Gadi Eisenkot, leaves tonight to meet President Trump in Florida",
+      "what": "Eisenkot flies out Monday night and meets Trump at Mar-a-Lago (Trump's Florida club) on Tuesday, then flies straight home. It is his first trip abroad since he took office on Dec. 10.",
+      "why": "They will talk about Iran, Gaza, Lebanon and Syria, so this meeting could shape what happens next in the Iran war.",
+      "sides": "Eisenkot's side calls it a quick get-to-know-you visit; Netanyahu ally Israel Katz says Eisenkot is too soft and should push for strikes on Iran.",
       "update": false,
       "sources": [
-        {
-          "name": "Reuters via Yahoo News",
-          "url": "https://www.yahoo.com/news/politics/articles/us-senate-passes-export-control-195511093.html"
-        },
-        {
-          "name": "Fox Business",
-          "url": "https://www.foxbusiness.com/politics/senate-passes-bipartisan-ai-chip-export-controls-targeting-china-sends-package-house"
-        },
-        {
-          "name": "The Washington Post",
-          "url": "https://www.washingtonpost.com/politics/2026/12/20/senate-passes-chip-export-control-bill-wake-nvidia-controversy/"
-        }
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/sk91gv11z7e" },
+        { "name": "JNS", "url": "https://www.jns.org/news/israel-news/eisenkot-to-meet-trump-tuesday-as-katz-urges-iran-strike" },
+        { "name": "The Times of Israel", "url": "https://www.timesofisrael.com/eisenkot-to-meet-trump-at-mar-a-lago-on-tuesday-in-whirlwind-visit/" }
       ]
     },
     {
-      "board": "Big US health bill passes; new surgeon general",
-      "headline": "The US Senate passed a big health care package and confirmed a new surgeon general",
-      "what": "In a late-night vote, the Senate passed a health package on drug prices, more Medicare (US health care for seniors) pay for doctors, and money for community health centers. It now goes to President Trump to sign. The Senate also approved Dr. Nicole Saphier as surgeon general (the top US doctor) and more than 100 other Trump picks.",
-      "why": "It could change what Americans pay for medicine and help keep local clinics open.",
-      "sides": "No major disagreement on the package itself; both parties supported it after two Republican senators stopped blocking the vote.",
+      "board": "More ships hit near Hormuz; oil rises",
+      "headline": "More ships were hit near the Strait of Hormuz, and the US says the Iran war is not close to ending",
+      "what": "A bulk carrier and a tanker were hit by unknown projectiles (things fired at them) near Hormuz, and another tanker was hit off Oman on Monday. No one was reported hurt. Secretary of State Rubio said the US is not any closer to ending the war.",
+      "why": "Hormuz is a narrow sea path that carries lots of the world's oil, so attacks there push up gas and oil prices.",
+      "sides": "Iran says the ships hit mines (hidden sea bombs) because they did not obey its rules; the US says most oil is still getting through. These Iranian claims are not confirmed.",
       "update": false,
       "sources": [
-        {
-          "name": "STAT News",
-          "url": "https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/"
-        },
-        {
-          "name": "The Washington Post",
-          "url": "https://www.washingtonpost.com/business/2026/12/20/senate-passes-bipartisan-health-care-measure/"
-        },
-        {
-          "name": "The Hill",
-          "url": "https://thehill.com/policy/healthcare/6282542-senate-passes-bipartisan-health-act/"
-        }
+        { "name": "NewsBeep (Reuters photo, drawing on CNBC)", "url": "https://www.newsbeep.com/854820/" },
+        { "name": "Gulf News", "url": "https://gulfnews.com/world/mena/us-iran-war-what-uae-residents-need-to-know-today-dec-21-2026-1.500791051" },
+        { "name": "Iran International", "url": "https://www.iranintl.com/en/liveblog/202612126297" }
       ]
     },
     {
-      "board": "Tehran car blast: victims named, Israel denies role",
-      "headline": "More is known about Sunday's deadly car blast near Tehran, but key facts are still unclear",
-      "what": "Reports now say a tech expert and his driver were killed west of Tehran. Iranian media called it a targeted assassination (a planned killing), but a local official said the cause is not known. Different reports name different victims, and one company denied its former boss was killed.",
-      "why": "Iran is at war with the US, and a killing like this could make the fighting worse.",
-      "sides": "No major disagreement in framing, but facts conflict: no one has claimed it, and Israel's army told BBC Persian it was not involved.",
-      "update": true,
+      "board": "Bank of Canada: keep some cash at home",
+      "headline": "Canada's top banker says families should keep a little cash in case payment systems go down",
+      "what": "Bank of Canada boss Tiff Macklem said card and phone payments could stop working for a couple of days if hackers attack, partly because of new AI tools. He gave no set amount, but said enough for gas, groceries and the drugstore for a few days.",
+      "why": "If cards stop working, people without cash could not buy basic things.",
+      "sides": "No major disagreement among officials: Prime Minister Carney and Ottawa gave similar advice and said bank deposits are safe. Some readers called it scaremongering.",
+      "update": false,
       "sources": [
-        {
-          "name": "Ynetnews",
-          "url": "https://www.ynetnews.com/opinions-analysis/article/bkg8khbbqe"
-        },
-        {
-          "name": "i24NEWS",
-          "url": "https://www.i24news.tv/en/news/middle-east/iran-eastern-states/artc-expert-reportedly-tied-to-iranian-nuclear-tech-firm-and-his-driver-killed-in-car-bombing-near-tehran"
-        },
-        {
-          "name": "Rudaw",
-          "url": "https://rudaw.net/english/categories/iran/1080689/two-scientists-killed-in-car-explosion-near-tehran-iranian-media"
-        }
+        { "name": "Global News", "url": "https://globalnews.ca/news/12198880/tiff-macklem-canada-banking-system-cyberattack-risk/" },
+        { "name": "Fortune", "url": "https://fortune.com/2026/12/19/central-banks-cash-financial-sector-ai-cyberattacks-payments-disruption" }
       ]
     }
   ],
   "quick_hits": [
-    "The US military says it destroyed another boat it says carried drugs in the Caribbean, killing 4 people (ABC7 Chicago).",
-    "Prime Minister Carney says Canada and the US are almost there on a tariff (tax on imports) deal, with talks in the coming days (Bloomberg)."
+    "US stock futures (early bets on the market) are up a little as a short Christmas trading week starts; oil also rose (Yahoo Finance).",
+    "Taiwan rejected President Trump calling its computer chips made in China (TaiwanPlus).",
+    "The US House is expected to vote soon on the Senate's new limits on AI chip sales to China (The Washington Post)."
   ],
-  "big_picture": "Before the holidays, the US Congress rushed through deals both parties agree on, while the Iran war keeps throwing up dangerous mysteries."
+  "big_picture": "All eyes are on Tuesday's Trump and Eisenkot meeting, as attacks at sea keep the Iran war and oil prices tense."
 }
