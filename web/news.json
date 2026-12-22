@@ -1,60 +1,36 @@
 {
-  "edition": "Morning",
-  "generated": "2026-12-22T13:45:00Z",
-  "title": "Morning Brief — Tue 22 Dec",
+  "edition": "Midday",
+  "generated": "2026-12-22T17:35:00Z",
+  "title": "Midday Brief — Tue 22 Dec",
   "stories": [
     {
-      "board": "Israel's new leader meets Trump today",
-      "headline": "Prime Minister Eisenkot meets Trump in Florida today",
-      "what": "Israel's new Prime Minister Gadi Eisenkot meets President Trump at Mar-a-Lago at 5 p.m. Eastern. It is their first face-to-face meeting. Eisenkot said Iran is the main topic and 'there will be no compromises.'",
-      "why": "It shows how the US and Israel will work together now that Netanyahu is out.",
-      "sides": "ABC stresses that the two leaders are on the same page; Fox stresses open questions like the Iran blockade (a block on ships), Gaza and US aid.",
-      "update": true,
-      "sources": [
-        {"name": "ABC News", "url": "https://abcnews.com/Politics/trump-face-face-meeting-new-israeli-pm-eisenkot/story?id=139093403"},
-        {"name": "Fox News", "url": "https://www.foxnews.com/world/trump-set-host-israeli-pm-gadi-eisenkot-mar-a-lago-iran-strategy-topping-agenda"},
-        {"name": "Ynetnews", "url": "https://www.ynetnews.com/category/3089"}
-      ]
-    },
-    {
-      "board": "Big fight in Israel over Iran attack order",
-      "headline": "Liberman says Netanyahu gave an illegal order to attack Iran",
-      "what": "Defense Minister Avigdor Liberman says Netanyahu, before leaving office, ordered a strike on Iran that the army opposed. Netanyahu says Liberman cancelled the strike in writing and wants the papers shown to lawmakers.",
-      "why": "It is a serious charge about Israel's biggest security decision, right before the Trump meeting.",
-      "sides": "Liberman and Eisenkot's party call it a dangerous, illegal order; Netanyahu's side says the strike was needed and blames the new government.",
+      "board": "US chip limits on China hit tech stocks",
+      "headline": "Congress passes rules to keep top AI chips away from China",
+      "what": "The House voted 331-0 Monday, after the Senate agreed Sunday, to tighten export rules (limits on selling abroad) for advanced AI chips. It now goes to President Trump. Chip stocks fell this morning: AMD about 7%, Nvidia and Micron about 5%.",
+      "why": "It could cut sales for big chip companies and pulled the Nasdaq (a tech stock index) down about 1%.",
+      "sides": "No major disagreement: both parties backed it. Fox calls it a national-security win; others focus on the Nvidia scandal that sparked it and the hit to stocks.",
       "update": false,
       "sources": [
-        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/s111nogvbme"}
+        {"name": "Fox News", "url": "https://www.foxnews.com/politics/congress-targets-chinas-ai-ambitions-sweeping-bipartisan-chip-crackdown-headed-trump"},
+        {"name": "24/7 Wall St.", "url": "https://247wallst.com/investing/2026/12/22/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-12/"},
+        {"name": "Oninvest", "url": "https://en.oninvest.com/article/u-s-stocks-fell-for-the-first-time-after-four-days-of-gains-congress-dealt-a-blow-to-chipmakers"}
       ]
     },
     {
-      "board": "50% US car tariff on Canada nears",
-      "headline": "Canada faces a doubled US tax on cars on January 1",
-      "what": "Trump says US tariffs (import taxes) on Canadian cars, parts and steel go from 25% to 50% on January 1. The US ambassador says that is highly likely. Talks have made no progress, and no official order is signed yet.",
-      "why": "Many Ontario jobs depend on car plants, and car prices could rise.",
-      "sides": "No major disagreement on the facts; the open question is whether a last-minute deal happens.",
+      "board": "Oil jumps 3% after Gulf ship attacks",
+      "headline": "Oil prices rise after attacks on tankers and Saudi sites",
+      "what": "Iran's Revolutionary Guards (a powerful military force) say four tankers (oil ships) are on fire near the Strait of Hormuz. Yemen's Houthi rebels say they hit Saudi oil and gas sites. Brent oil rose about 3% to around $93.",
+      "why": "Higher oil prices can mean higher gas prices for drivers.",
+      "sides": "No major disagreement on prices; the tanker fires are Iran's claim and were not yet confirmed by others.",
       "update": false,
       "sources": [
-        {"name": "Yahoo Finance / The Auto Wire", "url": "https://finance.yahoo.com/economy/policy/articles/u-ambassador-sees-high-probability-121500134.html"},
-        {"name": "GCN", "url": "https://gcn.com/ambassador-says-canada-auto-tariff-likely/24054"}
-      ]
-    },
-    {
-      "board": "Toronto: rain, not snow, for Christmas",
-      "headline": "Toronto gets a wet, mild week and a cold Christmas Day",
-      "what": "Environment Canada says rain Wednesday with a high of 10 C, then rain or flurries on Christmas Eve. Christmas Day turns cold, near -1 C, with only a small chance of flurries.",
-      "why": "Expect wet, slippery travel; weather expert David Phillips says there is 'no way' of a white Christmas in Toronto.",
-      "sides": "No major disagreement.",
-      "update": true,
-      "sources": [
-        {"name": "CP24", "url": "https://www.cp24.com/local/toronto/2026/12/21/what-will-the-weather-be-like-in-toronto-during-christmas-week/"}
+        {"name": "Reuters via Business Recorder", "url": "https://www.brecorder.com/news/40454754/oil-prices-jump-more-than-3-on-escalating-middle-east-attacks"}
       ]
     }
   ],
   "quick_hits": [
-    "Former prime minister Paul Martin, who died at 88, will get a state funeral (a big official farewell) in Ottawa on January 30 (CTV News).",
-    "In Israel, about 200 anti-government protesters blocked the entrance to Jerusalem Monday night, and police used a water cannon to clear the road (Ynetnews).",
-    "A new poll says young Canadian Jews are more likely to call themselves 'Zionist' (supporters of Israel as a Jewish state) than young Jews in the US (Haaretz)."
+    "Israeli PM Eisenkot landed in Florida; he meets Trump at 5 p.m. Eastern, mainly about Iran, then flies straight home (Ynetnews).",
+    "Nvidia's boss is under fire from senators of both parties over a link to a woman suspected of spying for China; he says he did not know (Fox News)."
   ],
-  "big_picture": "Today is about new leaders and old fights: Israel's new prime minister meets Trump, while Canada waits to see if a big car tax hits on New Year's Day."
+  "big_picture": "Midday's theme is pressure from abroad: new US limits on China shook tech stocks, and attacks in the Gulf pushed oil higher."
 }
