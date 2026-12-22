@@ -1,49 +1,60 @@
 {
-  "edition": "Evening",
-  "generated": "2026-12-21T23:28:00Z",
-  "title": "Evening Brief — Mon 21 Dec",
+  "edition": "Morning",
+  "generated": "2026-12-22T13:45:00Z",
+  "title": "Morning Brief — Tue 22 Dec",
   "stories": [
     {
-      "board": "Big Christmas storm heading for Ontario",
-      "headline": "A large storm will cross the eastern US and reach Ontario on Christmas Eve",
-      "what": "It starts Tuesday in the southern US, moves over the Great Lakes Wednesday, and reaches Ontario Thursday. Environment Canada says rain may turn to snow with a flash freeze (wet roads suddenly turning to ice), and winds near Lake Ontario could gust 70 to 90 km/h.",
-      "why": "Wednesday and Thursday are some of the busiest travel days of the year, so flights and drives could be delayed.",
+      "board": "Israel's new leader meets Trump today",
+      "headline": "Prime Minister Eisenkot meets Trump in Florida today",
+      "what": "Israel's new Prime Minister Gadi Eisenkot meets President Trump at Mar-a-Lago at 5 p.m. Eastern. It is their first face-to-face meeting. Eisenkot said Iran is the main topic and 'there will be no compromises.'",
+      "why": "It shows how the US and Israel will work together now that Netanyahu is out.",
+      "sides": "ABC stresses that the two leaders are on the same page; Fox stresses open questions like the Iran blockade (a block on ships), Gaza and US aid.",
+      "update": true,
+      "sources": [
+        {"name": "ABC News", "url": "https://abcnews.com/Politics/trump-face-face-meeting-new-israeli-pm-eisenkot/story?id=139093403"},
+        {"name": "Fox News", "url": "https://www.foxnews.com/world/trump-set-host-israeli-pm-gadi-eisenkot-mar-a-lago-iran-strategy-topping-agenda"},
+        {"name": "Ynetnews", "url": "https://www.ynetnews.com/category/3089"}
+      ]
+    },
+    {
+      "board": "Big fight in Israel over Iran attack order",
+      "headline": "Liberman says Netanyahu gave an illegal order to attack Iran",
+      "what": "Defense Minister Avigdor Liberman says Netanyahu, before leaving office, ordered a strike on Iran that the army opposed. Netanyahu says Liberman cancelled the strike in writing and wants the papers shown to lawmakers.",
+      "why": "It is a serious charge about Israel's biggest security decision, right before the Trump meeting.",
+      "sides": "Liberman and Eisenkot's party call it a dangerous, illegal order; Netanyahu's side says the strike was needed and blames the new government.",
+      "update": false,
+      "sources": [
+        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/s111nogvbme"}
+      ]
+    },
+    {
+      "board": "50% US car tariff on Canada nears",
+      "headline": "Canada faces a doubled US tax on cars on January 1",
+      "what": "Trump says US tariffs (import taxes) on Canadian cars, parts and steel go from 25% to 50% on January 1. The US ambassador says that is highly likely. Talks have made no progress, and no official order is signed yet.",
+      "why": "Many Ontario jobs depend on car plants, and car prices could rise.",
+      "sides": "No major disagreement on the facts; the open question is whether a last-minute deal happens.",
+      "update": false,
+      "sources": [
+        {"name": "Yahoo Finance / The Auto Wire", "url": "https://finance.yahoo.com/economy/policy/articles/u-ambassador-sees-high-probability-121500134.html"},
+        {"name": "GCN", "url": "https://gcn.com/ambassador-says-canada-auto-tariff-likely/24054"}
+      ]
+    },
+    {
+      "board": "Toronto: rain, not snow, for Christmas",
+      "headline": "Toronto gets a wet, mild week and a cold Christmas Day",
+      "what": "Environment Canada says rain Wednesday with a high of 10 C, then rain or flurries on Christmas Eve. Christmas Day turns cold, near -1 C, with only a small chance of flurries.",
+      "why": "Expect wet, slippery travel; weather expert David Phillips says there is 'no way' of a white Christmas in Toronto.",
       "sides": "No major disagreement.",
-      "update": false,
+      "update": true,
       "sources": [
-        { "name": "Instant Weather (citing Environment Canada)", "url": "https://instantweatherinc.com/article/ontario/2026/12/20/christmas-ontario-storm" },
-        { "name": "Weatherboy", "url": "https://weatherboy.com/powerful-pre-christmas-storm-threatens-central-eastern-u-s-travel/" },
-        { "name": "PBS NewsHour (AP)", "url": "https://www.pbs.org/newshour/nation/massive-storm-threatens-travel-ahead-of-christmas-across-the-eastern-half-of-the-u-s" }
-      ]
-    },
-    {
-      "board": "Iran 'killed scientist' says he is alive",
-      "headline": "A man reported killed in a car blast near Tehran told Ynet he is alive",
-      "what": "A car blew up west of Tehran on Sunday and two people died. Some news outlets named the expert Farshad Lahouti as a victim, but he told Ynet he was not in Iran, is alive, and never worked on nuclear or military projects.",
-      "why": "Who really died, and why, is still unknown, just as Israel's new prime minister heads to meet President Trump about Iran.",
-      "sides": "An Iranian news agency close to the military called it an assassination (a planned killing), but a local official said the car ran on gas and there is no proof it was an attack; Israel's army told the BBC it was not involved.",
-      "update": false,
-      "sources": [
-        { "name": "Ynetnews", "url": "https://ynetnews.com/article/r1upkfpwmg" },
-        { "name": "Ynetnews", "url": "https://ynetnews.com/article/skounjh11me" }
-      ]
-    },
-    {
-      "board": "US Congress passes big health care bill",
-      "headline": "Both parties in Congress passed a health care package, and it now goes to Trump",
-      "what": "The Senate passed it Saturday after the House did last week. It raises Medicare (US health plan for seniors) payments to doctors by 2.4% in 2027, gives 4.6 billion dollars to community health centres, and makes hospitals and insurers show their prices.",
-      "why": "Americans should be able to see what care costs before they pay, and many clinics get money to keep running.",
-      "sides": "No major disagreement between the parties; hospital groups say it should have done more, like keeping help that lowered insurance costs.",
-      "update": false,
-      "sources": [
-        { "name": "Becker's Payer Issues", "url": "https://www.beckerspayer.com/leadership/senate-passes-healthcare-package-7-things-to-know/" },
-        { "name": "The Hill", "url": "https://thehill.com/policy/healthcare/6282542-senate-passes-bipartisan-health-act/" }
+        {"name": "CP24", "url": "https://www.cp24.com/local/toronto/2026/12/21/what-will-the-weather-be-like-in-toronto-during-christmas-week/"}
       ]
     }
   ],
   "quick_hits": [
-    "US stocks rose for a 4th day in a row: the S&P 500 gained 0.7%, and GM jumped 7.4% on joining the Nasdaq 100 list of big companies (AP).",
-    "Israel's Prime Minister Gadi Eisenkot flies to Florida tonight to meet President Trump Tuesday at 4 p.m., then flies right home (Ynetnews)."
+    "Former prime minister Paul Martin, who died at 88, will get a state funeral (a big official farewell) in Ottawa on January 30 (CTV News).",
+    "In Israel, about 200 anti-government protesters blocked the entrance to Jerusalem Monday night, and police used a water cannon to clear the road (Ynetnews).",
+    "A new poll says young Canadian Jews are more likely to call themselves 'Zionist' (supporters of Israel as a Jewish state) than young Jews in the US (Haaretz)."
   ],
-  "big_picture": "A busy, stormy holiday week is starting, while questions about Iran hang over Tuesday's Trump and Eisenkot meeting."
+  "big_picture": "Today is about new leaders and old fights: Israel's new prime minister meets Trump, while Canada waits to see if a big car tax hits on New Year's Day."
 }
