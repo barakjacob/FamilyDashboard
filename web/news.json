@@ -1,36 +1,51 @@
 {
-  "edition": "Midday",
-  "generated": "2026-12-22T17:35:00Z",
-  "title": "Midday Brief — Tue 22 Dec",
+  "edition": "Evening",
+  "generated": "2026-12-22T23:45:00Z",
+  "title": "Evening Brief — Tue 22 Dec",
   "stories": [
     {
-      "board": "US chip limits on China hit tech stocks",
-      "headline": "Congress passes rules to keep top AI chips away from China",
-      "what": "The House voted 331-0 Monday, after the Senate agreed Sunday, to tighten export rules (limits on selling abroad) for advanced AI chips. It now goes to President Trump. Chip stocks fell this morning: AMD about 7%, Nvidia and Micron about 5%.",
-      "why": "It could cut sales for big chip companies and pulled the Nasdaq (a tech stock index) down about 1%.",
-      "sides": "No major disagreement: both parties backed it. Fox calls it a national-security win; others focus on the Nvidia scandal that sparked it and the hit to stocks.",
-      "update": false,
+      "board": "Eisenkot meets Trump; US aid on table",
+      "headline": "Israel's new prime minister meets Trump for the first time",
+      "what": "Gadi Eisenkot met Trump at Mar-a-Lago this evening, mostly about Iran, plus Gaza and Syria. Trump said they will talk about ending US military aid (money to buy weapons), and Eisenkot is expected to ask to keep it. No results were announced yet.",
+      "why": "The talks could shape what the US and Israel do next about Iran's nuclear program (work that could lead to a bomb).",
+      "sides": "No major disagreement on the facts. Fox stresses Trump's warm words; CBS says Eisenkot will move away from trying to topple Iran's rulers, which Netanyahu wanted.",
+      "update": true,
       "sources": [
-        {"name": "Fox News", "url": "https://www.foxnews.com/politics/congress-targets-chinas-ai-ambitions-sweeping-bipartisan-chip-crackdown-headed-trump"},
-        {"name": "24/7 Wall St.", "url": "https://247wallst.com/investing/2026/12/22/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-12/"},
-        {"name": "Oninvest", "url": "https://en.oninvest.com/article/u-s-stocks-fell-for-the-first-time-after-four-days-of-gains-congress-dealt-a-blow-to-chipmakers"}
+        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/hkwj7zuzme"},
+        {"name": "Fox News", "url": "https://www.foxnews.com/world/trump-signals-strong-start-eisenkot-meeting-think-were-going-do-very-well"},
+        {"name": "CBS News", "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/"},
+        {"name": "AP via KRIS", "url": "https://www.kristv.com/us-news/trump-and-israels-eisenkot-meet-to-discuss-iran-gaza-and-syria"}
       ]
     },
     {
-      "board": "Oil jumps 3% after Gulf ship attacks",
-      "headline": "Oil prices rise after attacks on tankers and Saudi sites",
-      "what": "Iran's Revolutionary Guards (a powerful military force) say four tankers (oil ships) are on fire near the Strait of Hormuz. Yemen's Houthi rebels say they hit Saudi oil and gas sites. Brent oil rose about 3% to around $93.",
-      "why": "Higher oil prices can mean higher gas prices for drivers.",
-      "sides": "No major disagreement on prices; the tanker fires are Iran's claim and were not yet confirmed by others.",
-      "update": false,
+      "board": "Chip stocks drag Wall Street; China warns",
+      "headline": "Stocks end lower as chip makers fall, and China threatens to hit back",
+      "what": "The Nasdaq closed down 1.1%, the S&P 500 down 0.4%, and the Dow almost flat, ending the longest winning streak since October. China's trade ministry said it will take countermeasures (steps to hit back) if Trump signs the new AI chip limits.",
+      "why": "A US-China fight over chips can hurt big tech companies and the savings of people who own their stock.",
+      "sides": "No major disagreement: the bill passed with no votes against. Trump has not said yet if he will sign it.",
+      "update": true,
       "sources": [
-        {"name": "Reuters via Business Recorder", "url": "https://www.brecorder.com/news/40454754/oil-prices-jump-more-than-3-on-escalating-middle-east-attacks"}
+        {"name": "AP via Yahoo Finance", "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212427266.html"},
+        {"name": "3News", "url": "https://3news.com/tech/china-countermeasures-us-ai-chip-export-bill"}
+      ]
+    },
+    {
+      "board": "Carney: US trade deal 'almost there'",
+      "headline": "Carney says a deal with the US is close, but not done",
+      "what": "Prime Minister Mark Carney said a trade deal is 'almost there, but we're not there yet,' and he will work on it over the holidays. A 50% US tariff (import tax) on Canadian cars and parts is still set for January 1.",
+      "why": "The car tariff could cost about 27,000 Canadian jobs if no deal is reached.",
+      "sides": "No major disagreement. The US ambassador says take the deadline very seriously, but it could be delayed if talks move forward.",
+      "update": true,
+      "sources": [
+        {"name": "Yahoo Finance Canada", "url": "https://ca.finance.yahoo.com/news/carney-says-canada-u-trade-113000492.html"},
+        {"name": "CTV News", "url": "https://www.ctvnews.ca/politics/article/pm-carney-expects-all-section-338-tariffs-to-be-lifted-in-any-us-trade-deal/"}
       ]
     }
   ],
   "quick_hits": [
-    "Israeli PM Eisenkot landed in Florida; he meets Trump at 5 p.m. Eastern, mainly about Iran, then flies straight home (Ynetnews).",
-    "Nvidia's boss is under fire from senators of both parties over a link to a woman suspected of spying for China; he says he did not know (Fox News)."
+    "Before the meeting, Eisenkot told Gaza peace officials, including Tony Blair, that Israel will not accept Hamas keeping its weapons (AP).",
+    "Calgary is digging out from almost 40 cm of snow before Christmas (Yahoo News Canada).",
+    "Netanyahu went on Fox and Friends to urge strong action against Iran, as his fight with Eisenkot over a cancelled strike goes on (AP)."
   ],
-  "big_picture": "Midday's theme is pressure from abroad: new US limits on China shook tech stocks, and attacks in the Gulf pushed oil higher."
+  "big_picture": "Tonight is about big partners: Israel testing its ties with Trump, and Canada and China each facing hard choices with the US."
 }
