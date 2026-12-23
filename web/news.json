@@ -1,37 +1,63 @@
 {
-  "edition": "Midday",
-  "generated": "2026-12-23T17:35:00Z",
-  "title": "Midday Brief — Wed 23 Dec",
+  "edition": "Evening",
+  "generated": "2026-12-23T23:26:00Z",
+  "title": "Evening Brief — Wed 23 Dec",
   "stories": [
     {
-      "board": "US shuts Canada out of two drills",
-      "headline": "The US has kept Canada out of two military exercises (practice missions)",
-      "what": "Canada's top operations general, Lt.-Gen. Steve Boivin, says the US barred Canada from two small practice missions. No Canadian troops or ships were going to take part anyway.",
-      "why": "Canada and the US have long trained side by side, so this is a sign of tension between the two friends.",
-      "sides": "The general and the Pentagon say the effect is small and NORAD (shared air defence) and NATO work go on; right-leaning Western Standard frames it as US pressure over Canada's defence spending.",
-      "update": false,
+      "board": "China may hold back rare metals",
+      "headline": "China is thinking about cutting off rare earths (special metals) to hit back at a US chip bill",
+      "what": "Congress passed a bill to stop China getting top AI chips and chip-making machines. Reuters says China may answer by banning or limiting rare earth exports, but China has not said so officially.",
+      "why": "Rare earths are needed for phones, cars and weapons, and China makes most of them, so this could start a bigger trade fight.",
+      "sides": "Both sides of the US Congress backed the bill; Trump says 'we'll see' and warns it could hurt chip companies and farmers and start a trade war.",
+      "update": true,
       "sources": [
-        {"name": "CBC News", "url": "https://www.cbc.ca/news/politics/canada-us-military-exercises-pentagon-ban-9.7472232"},
-        {"name": "Western Standard", "url": "https://www.westernstandard.news/news/us-bars-canada-from-two-military-exercises-amid-growing-defence-spending-dispute/79786"},
-        {"name": "Canada News Media", "url": "https://canadanewsmedia.ca/us-bars-canada-two-military-exercises-general-says"}
+        {"name": "CTV News (Reuters)", "url": "https://www.ctvnews.ca/sci-tech/article/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/"},
+        {"name": "Washington Examiner", "url": "https://www.washingtonexaminer.com/policy/energy-and-environment/4843551/china-chip-ban-supply-rare-earths/"},
+        {"name": "Benzinga", "url": "https://www.benzinga.com/markets/tech/26/12/64400621/china-reportedly-weighs-sweeping-rare-earth-export-ban-in-retaliation-as-trump-warns-chip-bill-could-trigger-large-scale-trade-war"}
       ]
     },
     {
-      "board": "US prices still rising faster than expected",
-      "headline": "US inflation (prices going up) was 3.8% in November, a bit higher than expected",
-      "what": "Prices in the US rose 3.8% over the past year, just under October's 3.9% but above the 3.7% experts guessed. Stocks were mostly flat after the news.",
-      "why": "Higher prices make it more likely interest rates (the cost of borrowing money) go up in January.",
-      "sides": "No major disagreement on the numbers; some reports stress that it slowed a little, others that it beat forecasts.",
+      "board": "Trump library deal for Red Cross building",
+      "headline": "The US government agreed to sell the Red Cross headquarters to Trump's library group for 25 million dollars",
+      "what": "The old Red Cross building near the White House is worth about 111 million dollars. The deal could close in about 90 days, and the Red Cross says it was never asked.",
+      "why": "It is a fight over whether a president's group can buy a famous public building cheaply.",
+      "sides": "Trump and the GSA (the office that runs government buildings) say it is legal and will one day be given back; Democrats and the Red Cross call it unfair self-dealing (helping yourself) and may go to court.",
       "update": false,
       "sources": [
-        {"name": "Benzinga", "url": "https://www.benzinga.com/markets/market-summary/26/12/64402487/dow-gains-100-points-us-pce-inflation-slows-in-november"},
-        {"name": "TipRanks", "url": "https://www.tipranks.com/news/u-s-stocks-edge-higher-as-traders-digest-3-8-november-pce-inflation"}
+        {"name": "ABC News", "url": "https://abcnews.com/Politics/trump-planned-purchase-government-owned-red-cross-hq/story?id=139141369"},
+        {"name": "TIME", "url": "https://time.com/article/2026/12/22/why-trump-wants-to-acquire-the-red-cross-headquarters-and-what-stands-in-his-way/"},
+        {"name": "The Washington Sun", "url": "https://www.washingtonsun.com/whitehouse/trump-administration-red-cross-headquarters-sale-report"}
+      ]
+    },
+    {
+      "board": "Bank of Canada may pause rate hikes",
+      "headline": "Bank of Canada notes show all leaders agreed on December's interest rate rise",
+      "what": "Notes from the bank's meeting show a 'clear consensus' (everyone agreed) to raise the key rate to 2.75% on Dec. 9. They say this level is now 'neutral' (not pushing the economy up or down).",
+      "why": "Most experts now think the rate will stay the same on Jan. 27, so loans and mortgages may not get pricier soon.",
+      "sides": "No major disagreement; inside the bank, some did talk about pausing instead.",
+      "update": false,
+      "sources": [
+        {"name": "BNN Bloomberg (Canadian Press)", "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/23/clear-consensus-for-december-rate-hike-despite-falling-gas-prices-bank-of-canada/"},
+        {"name": "Bank of Canada", "url": "https://www.bankofcanada.ca/2026/12/release-bank-canada-summary-deliberations-2026-12-23/"}
+      ]
+    },
+    {
+      "board": "Beirut Christmas tree burned during protests",
+      "headline": "A big Christmas tree in Beirut, Lebanon, was set on fire as Hezbollah supporters blocked roads",
+      "what": "Hezbollah (an armed group in Lebanon that fights Israel) supporters blocked roads with burning tires for a fourth week. The tree in Martyrs' Square burned early Wednesday.",
+      "why": "Lebanon's government is trying to limit Hezbollah's weapons, and the anger is growing.",
+      "sides": "Prime Minister Nawaf Salam blames rioters and wants a firmer response; the Hezbollah-linked protest group says protesters did not burn the tree and helped put it out.",
+      "update": false,
+      "sources": [
+        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/skzadotw7g"},
+        {"name": "Devdiscourse (Reuters)", "url": "https://www.devdiscourse.com/article/international/4025136-reuters-world-news-summary"}
       ]
     }
   ],
   "quick_hits": [
-    "Anti-government protests in Israel enter their second week, with police arresting suspects after attacks on Arab bus drivers (Ynetnews).",
-    "Canadian astronaut Joshua Kutryk's spacewalk is still set for Christmas Eve at 7:30 a.m. Toronto time."
+    "Stocks rose on the last full trading day before Christmas: the Dow closed at 50,106 and Toronto's TSX gained 323 points (AP, Canadian Press).",
+    "A landslide in southern Peru after heavy rain has killed at least 34 people (Reuters).",
+    "The UN picked Catherine Pollard of Guyana as its stand-in leader when Antonio Guterres leaves on Dec. 31 (Democracy Now)."
   ],
-  "big_picture": "Midday news is about money and friendship: prices are still climbing in the US, and Canada and the US show small cracks in their military teamwork."
+  "big_picture": "Tonight's news is about who controls things: rare metals between the US and China, a famous building in Washington, and the streets of Beirut."
 }
