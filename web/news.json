@@ -1,49 +1,37 @@
 {
-  "edition": "Morning",
-  "generated": "2026-12-23T13:40:00Z",
-  "title": "Morning Brief — Wed 23 Dec",
+  "edition": "Midday",
+  "generated": "2026-12-23T17:35:00Z",
+  "title": "Midday Brief — Wed 23 Dec",
   "stories": [
     {
-      "board": "Israel and US form joint Iran team",
-      "headline": "After meeting Trump, Eisenkot says Israel and the US will work together on Iran",
-      "what": "Israel's new prime minister Gadi Eisenkot and Trump agreed to set up a joint team to plan how to deal with Iran. Israel's side will be led by its new security chief, Nitzan Alon. Trump said there is no plan to attack Iran right now.",
-      "why": "It means the two countries will plan together instead of acting alone, which could lower the chance of a surprise war.",
-      "sides": "No major disagreement on the facts. Ynet says the two still differ on Syria and on ending US military aid (about 3.8 billion dollars a year); Trump said Israel does not need it.",
-      "update": true,
+      "board": "US shuts Canada out of two drills",
+      "headline": "The US has kept Canada out of two military exercises (practice missions)",
+      "what": "Canada's top operations general, Lt.-Gen. Steve Boivin, says the US barred Canada from two small practice missions. No Canadian troops or ships were going to take part anyway.",
+      "why": "Canada and the US have long trained side by side, so this is a sign of tension between the two friends.",
+      "sides": "The general and the Pentagon say the effect is small and NORAD (shared air defence) and NATO work go on; right-leaning Western Standard frames it as US pressure over Canada's defence spending.",
+      "update": false,
       "sources": [
-        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/9cbbo8k5l"},
-        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/sywflxf11ql"},
-        {"name": "Fox News", "url": "https://www.foxnews.com/world/trump-signals-strong-start-eisenkot-meeting-think-were-going-do-very-well"}
+        {"name": "CBC News", "url": "https://www.cbc.ca/news/politics/canada-us-military-exercises-pentagon-ban-9.7472232"},
+        {"name": "Western Standard", "url": "https://www.westernstandard.news/news/us-bars-canada-from-two-military-exercises-amid-growing-defence-spending-dispute/79786"},
+        {"name": "Canada News Media", "url": "https://canadanewsmedia.ca/us-bars-canada-two-military-exercises-general-says"}
       ]
     },
     {
-      "board": "Huge storms hit Christmas travel",
-      "headline": "Big storms in the US and Canada make holiday travel hard",
-      "what": "A storm across more than 35 US states brought a tornado in Texas that killed one person and damaged 100 or more homes. In Canada, Newfoundland got up to 70 cm of snow, and northern Ontario is under a winter storm warning.",
-      "why": "Many people are flying and driving to family this week, so check your trip before you leave.",
-      "sides": "No major disagreement.",
+      "board": "US prices still rising faster than expected",
+      "headline": "US inflation (prices going up) was 3.8% in November, a bit higher than expected",
+      "what": "Prices in the US rose 3.8% over the past year, just under October's 3.9% but above the 3.7% experts guessed. Stocks were mostly flat after the news.",
+      "why": "Higher prices make it more likely interest rates (the cost of borrowing money) go up in January.",
+      "sides": "No major disagreement on the numbers; some reports stress that it slowed a little, others that it beat forecasts.",
       "update": false,
       "sources": [
-        {"name": "CP24 (Canadian Press)", "url": "https://www.cp24.com/weather/2026/12/23/winter-storms-across-canada-threaten-holiday-travel-ahead-of-christmas/"},
-        {"name": "Fox Weather", "url": "https://www.foxweather.com/weather-news/deadly-christmas-week-storm-targets-35-states-snow-severe-storms-tornado-flooding"}
-      ]
-    },
-    {
-      "board": "Canadian astronaut's Christmas Eve spacewalk",
-      "headline": "Canadian Joshua Kutryk will walk in space on Christmas Eve to fix the space station",
-      "what": "A cooling pump (a machine that keeps the station from overheating) broke on Monday. Kutryk and NASA's Anil Menon go outside Thursday at 7:30 a.m. Toronto time to start the repair. The crew is safe.",
-      "why": "A Canadian is doing an important repair job in space, and you can watch it live on nasa.gov/live.",
-      "sides": "No major disagreement.",
-      "update": false,
-      "sources": [
-        {"name": "Canada News Media", "url": "https://canadanewsmedia.ca/joshua-kutryk-christmas-eve-spacewalk-space-station-repair"}
+        {"name": "Benzinga", "url": "https://www.benzinga.com/markets/market-summary/26/12/64402487/dow-gains-100-points-us-pce-inflation-slows-in-november"},
+        {"name": "TipRanks", "url": "https://www.tipranks.com/news/u-s-stocks-edge-higher-as-traders-digest-3-8-november-pce-inflation"}
       ]
     }
   ],
   "quick_hits": [
-    "Film star and Oscar-winning director Clint Eastwood (Dirty Harry, Unforgiven) has died at 96 (AP, Washington Post).",
-    "Trump says 'we'll see' about signing the AI chip limits on China; chip stocks dipped again before the open (ABC News, Yahoo Finance).",
-    "Toronto gets rain and warm air before a cold drop on Christmas Day (Canadian Press)."
+    "Anti-government protests in Israel enter their second week, with police arresting suspects after attacks on Arab bus drivers (Ynetnews).",
+    "Canadian astronaut Joshua Kutryk's spacewalk is still set for Christmas Eve at 7:30 a.m. Toronto time."
   ],
-  "big_picture": "Before Christmas, the big themes are teamwork: Israel and the US planning together, and a Canadian fixing the space station, while storms test holiday travel."
+  "big_picture": "Midday news is about money and friendship: prices are still climbing in the US, and Canada and the US show small cracks in their military teamwork."
 }
