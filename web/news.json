@@ -1,51 +1,49 @@
 {
-  "edition": "Evening",
-  "generated": "2026-12-22T23:45:00Z",
-  "title": "Evening Brief — Tue 22 Dec",
+  "edition": "Morning",
+  "generated": "2026-12-23T13:40:00Z",
+  "title": "Morning Brief — Wed 23 Dec",
   "stories": [
     {
-      "board": "Eisenkot meets Trump; US aid on table",
-      "headline": "Israel's new prime minister meets Trump for the first time",
-      "what": "Gadi Eisenkot met Trump at Mar-a-Lago this evening, mostly about Iran, plus Gaza and Syria. Trump said they will talk about ending US military aid (money to buy weapons), and Eisenkot is expected to ask to keep it. No results were announced yet.",
-      "why": "The talks could shape what the US and Israel do next about Iran's nuclear program (work that could lead to a bomb).",
-      "sides": "No major disagreement on the facts. Fox stresses Trump's warm words; CBS says Eisenkot will move away from trying to topple Iran's rulers, which Netanyahu wanted.",
+      "board": "Israel and US form joint Iran team",
+      "headline": "After meeting Trump, Eisenkot says Israel and the US will work together on Iran",
+      "what": "Israel's new prime minister Gadi Eisenkot and Trump agreed to set up a joint team to plan how to deal with Iran. Israel's side will be led by its new security chief, Nitzan Alon. Trump said there is no plan to attack Iran right now.",
+      "why": "It means the two countries will plan together instead of acting alone, which could lower the chance of a surprise war.",
+      "sides": "No major disagreement on the facts. Ynet says the two still differ on Syria and on ending US military aid (about 3.8 billion dollars a year); Trump said Israel does not need it.",
       "update": true,
       "sources": [
-        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/hkwj7zuzme"},
-        {"name": "Fox News", "url": "https://www.foxnews.com/world/trump-signals-strong-start-eisenkot-meeting-think-were-going-do-very-well"},
-        {"name": "CBS News", "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/"},
-        {"name": "AP via KRIS", "url": "https://www.kristv.com/us-news/trump-and-israels-eisenkot-meet-to-discuss-iran-gaza-and-syria"}
+        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/9cbbo8k5l"},
+        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/sywflxf11ql"},
+        {"name": "Fox News", "url": "https://www.foxnews.com/world/trump-signals-strong-start-eisenkot-meeting-think-were-going-do-very-well"}
       ]
     },
     {
-      "board": "Chip stocks drag Wall Street; China warns",
-      "headline": "Stocks end lower as chip makers fall, and China threatens to hit back",
-      "what": "The Nasdaq closed down 1.1%, the S&P 500 down 0.4%, and the Dow almost flat, ending the longest winning streak since October. China's trade ministry said it will take countermeasures (steps to hit back) if Trump signs the new AI chip limits.",
-      "why": "A US-China fight over chips can hurt big tech companies and the savings of people who own their stock.",
-      "sides": "No major disagreement: the bill passed with no votes against. Trump has not said yet if he will sign it.",
-      "update": true,
+      "board": "Huge storms hit Christmas travel",
+      "headline": "Big storms in the US and Canada make holiday travel hard",
+      "what": "A storm across more than 35 US states brought a tornado in Texas that killed one person and damaged 100 or more homes. In Canada, Newfoundland got up to 70 cm of snow, and northern Ontario is under a winter storm warning.",
+      "why": "Many people are flying and driving to family this week, so check your trip before you leave.",
+      "sides": "No major disagreement.",
+      "update": false,
       "sources": [
-        {"name": "AP via Yahoo Finance", "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212427266.html"},
-        {"name": "3News", "url": "https://3news.com/tech/china-countermeasures-us-ai-chip-export-bill"}
+        {"name": "CP24 (Canadian Press)", "url": "https://www.cp24.com/weather/2026/12/23/winter-storms-across-canada-threaten-holiday-travel-ahead-of-christmas/"},
+        {"name": "Fox Weather", "url": "https://www.foxweather.com/weather-news/deadly-christmas-week-storm-targets-35-states-snow-severe-storms-tornado-flooding"}
       ]
     },
     {
-      "board": "Carney: US trade deal 'almost there'",
-      "headline": "Carney says a deal with the US is close, but not done",
-      "what": "Prime Minister Mark Carney said a trade deal is 'almost there, but we're not there yet,' and he will work on it over the holidays. A 50% US tariff (import tax) on Canadian cars and parts is still set for January 1.",
-      "why": "The car tariff could cost about 27,000 Canadian jobs if no deal is reached.",
-      "sides": "No major disagreement. The US ambassador says take the deadline very seriously, but it could be delayed if talks move forward.",
-      "update": true,
+      "board": "Canadian astronaut's Christmas Eve spacewalk",
+      "headline": "Canadian Joshua Kutryk will walk in space on Christmas Eve to fix the space station",
+      "what": "A cooling pump (a machine that keeps the station from overheating) broke on Monday. Kutryk and NASA's Anil Menon go outside Thursday at 7:30 a.m. Toronto time to start the repair. The crew is safe.",
+      "why": "A Canadian is doing an important repair job in space, and you can watch it live on nasa.gov/live.",
+      "sides": "No major disagreement.",
+      "update": false,
       "sources": [
-        {"name": "Yahoo Finance Canada", "url": "https://ca.finance.yahoo.com/news/carney-says-canada-u-trade-113000492.html"},
-        {"name": "CTV News", "url": "https://www.ctvnews.ca/politics/article/pm-carney-expects-all-section-338-tariffs-to-be-lifted-in-any-us-trade-deal/"}
+        {"name": "Canada News Media", "url": "https://canadanewsmedia.ca/joshua-kutryk-christmas-eve-spacewalk-space-station-repair"}
       ]
     }
   ],
   "quick_hits": [
-    "Before the meeting, Eisenkot told Gaza peace officials, including Tony Blair, that Israel will not accept Hamas keeping its weapons (AP).",
-    "Calgary is digging out from almost 40 cm of snow before Christmas (Yahoo News Canada).",
-    "Netanyahu went on Fox and Friends to urge strong action against Iran, as his fight with Eisenkot over a cancelled strike goes on (AP)."
+    "Film star and Oscar-winning director Clint Eastwood (Dirty Harry, Unforgiven) has died at 96 (AP, Washington Post).",
+    "Trump says 'we'll see' about signing the AI chip limits on China; chip stocks dipped again before the open (ABC News, Yahoo Finance).",
+    "Toronto gets rain and warm air before a cold drop on Christmas Day (Canadian Press)."
   ],
-  "big_picture": "Tonight is about big partners: Israel testing its ties with Trump, and Canada and China each facing hard choices with the US."
+  "big_picture": "Before Christmas, the big themes are teamwork: Israel and the US planning together, and a Canadian fixing the space station, while storms test holiday travel."
 }
