@@ -1,63 +1,63 @@
 {
-  "edition": "Evening",
-  "generated": "2026-12-23T23:26:00Z",
-  "title": "Evening Brief — Wed 23 Dec",
+  "edition": "Morning",
+  "generated": "2026-12-24T13:45:00Z",
+  "title": "Morning Brief — Thu 24 Dec",
   "stories": [
     {
-      "board": "China may hold back rare metals",
-      "headline": "China is thinking about cutting off rare earths (special metals) to hit back at a US chip bill",
-      "what": "Congress passed a bill to stop China getting top AI chips and chip-making machines. Reuters says China may answer by banning or limiting rare earth exports, but China has not said so officially.",
-      "why": "Rare earths are needed for phones, cars and weapons, and China makes most of them, so this could start a bigger trade fight.",
-      "sides": "Both sides of the US Congress backed the bill; Trump says 'we'll see' and warns it could hurt chip companies and farmers and start a trade war.",
+      "board": "Christmas truce starts in Ukraine war",
+      "headline": "A US-arranged Christmas ceasefire (pause in fighting) between Russia and Ukraine has begun",
+      "what": "The first of three 48-hour holiday ceasefires started Wednesday night and runs to Christmas night. The next ones are for New Year's and Orthodox Christmas (Jan. 6 to 8).",
+      "why": "It is the first real pause in a long war, and it shows whether bigger peace talks could work.",
+      "sides": "Trump says he expects both sides to keep their promises and Zelenskyy thanked the US; Russia says Ukraine already broke it, which could not be checked, and European leaders want one long truce to Jan. 8.",
+      "update": false,
+      "sources": [
+        {"name": "CBS News (AP)", "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"},
+        {"name": "Devdiscourse (Reuters)", "url": "https://www.devdiscourse.com/article/international/4025687-reuters-world-news-summary"}
+      ]
+    },
+    {
+      "board": "Cuba worried about possible US strikes",
+      "headline": "The US is planning possible military strikes on Cuba, and people in Havana are nervous",
+      "what": "The New York Times says US officials are stepping up plans, and hundreds of Marines are going to the US base at Guantanamo Bay. Trump has not made a final decision.",
+      "why": "A US attack on Cuba, very close to Florida, would be a big new conflict.",
+      "sides": "Trump calls Cuba a failed nation and Rubio says it will be a process, not one event; Cuba says it is getting ready to defend itself, and some experts warn there is no plan for what comes after.",
+      "update": false,
+      "sources": [
+        {"name": "Philadelphia Inquirer (New York Times)", "url": "https://www.inquirer.com/news/nation-world/us-military-plan-strike-cuba-raid-castro-drones-troops-guantanamo-20261222.html"},
+        {"name": "Yahoo News (Newsmax)", "url": "https://www.yahoo.com/news/politics/articles/us-military-buildup-raises-prospect-220200431.html"},
+        {"name": "Devdiscourse (Reuters)", "url": "https://www.devdiscourse.com/article/international/4025687-reuters-world-news-summary"}
+      ]
+    },
+    {
+      "board": "Storms keep hitting Canada for Christmas",
+      "headline": "Winter storms are hitting both coasts of Canada on Christmas Eve",
+      "what": "Newfoundland got up to 70 cm of snow and very strong winds, and some homes still have no power. The Maritimes expect heavy rain and big winds tonight, and B.C. ferries were cancelled.",
+      "why": "Many people are travelling for the holidays, so trips and power could be hit.",
+      "sides": "No major disagreement. Toronto gets rain and mild air, then colder on Christmas Day.",
       "update": true,
       "sources": [
-        {"name": "CTV News (Reuters)", "url": "https://www.ctvnews.ca/sci-tech/article/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/"},
-        {"name": "Washington Examiner", "url": "https://www.washingtonexaminer.com/policy/energy-and-environment/4843551/china-chip-ban-supply-rare-earths/"},
-        {"name": "Benzinga", "url": "https://www.benzinga.com/markets/tech/26/12/64400621/china-reportedly-weighs-sweeping-rare-earth-export-ban-in-retaliation-as-trump-warns-chip-bill-could-trigger-large-scale-trade-war"}
+        {"name": "CP24 (Canadian Press)", "url": "https://www.cp24.com/weather/2026/12/24/winter-storms-across-canada-threaten-holiday-travel-ahead-of-christmas/"},
+        {"name": "National Observer", "url": "https://www.nationalobserver.com/2026/12/24/news/winter-storms-across-canada-threaten-holiday-travel-ahead-christmas"}
       ]
     },
     {
-      "board": "Trump library deal for Red Cross building",
-      "headline": "The US government agreed to sell the Red Cross headquarters to Trump's library group for 25 million dollars",
-      "what": "The old Red Cross building near the White House is worth about 111 million dollars. The deal could close in about 90 days, and the Red Cross says it was never asked.",
-      "why": "It is a fight over whether a president's group can buy a famous public building cheaply.",
-      "sides": "Trump and the GSA (the office that runs government buildings) say it is legal and will one day be given back; Democrats and the Red Cross call it unfair self-dealing (helping yourself) and may go to court.",
+      "board": "Trump signs first US farm bill since 2018",
+      "headline": "Trump signed a huge 5-year farm bill (a law about farms and food help)",
+      "what": "The 1.4 trillion dollar law helps farmers, lets E15 gas (gas with more corn fuel) be sold all year, and keeps SNAP (food help for poor families) going. It delays a rule making states pay part of SNAP until 2029.",
+      "why": "It sets the rules for US farms and food help for years, at a time when farmers face high costs.",
+      "sides": "Both parties voted for it by big margins; some Republicans did not like the SNAP delay, and some say new beef labels could raise prices.",
       "update": false,
       "sources": [
-        {"name": "ABC News", "url": "https://abcnews.com/Politics/trump-planned-purchase-government-owned-red-cross-hq/story?id=139141369"},
-        {"name": "TIME", "url": "https://time.com/article/2026/12/22/why-trump-wants-to-acquire-the-red-cross-headquarters-and-what-stands-in-his-way/"},
-        {"name": "The Washington Sun", "url": "https://www.washingtonsun.com/whitehouse/trump-administration-red-cross-headquarters-sale-report"}
-      ]
-    },
-    {
-      "board": "Bank of Canada may pause rate hikes",
-      "headline": "Bank of Canada notes show all leaders agreed on December's interest rate rise",
-      "what": "Notes from the bank's meeting show a 'clear consensus' (everyone agreed) to raise the key rate to 2.75% on Dec. 9. They say this level is now 'neutral' (not pushing the economy up or down).",
-      "why": "Most experts now think the rate will stay the same on Jan. 27, so loans and mortgages may not get pricier soon.",
-      "sides": "No major disagreement; inside the bank, some did talk about pausing instead.",
-      "update": false,
-      "sources": [
-        {"name": "BNN Bloomberg (Canadian Press)", "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/23/clear-consensus-for-december-rate-hike-despite-falling-gas-prices-bank-of-canada/"},
-        {"name": "Bank of Canada", "url": "https://www.bankofcanada.ca/2026/12/release-bank-canada-summary-deliberations-2026-12-23/"}
-      ]
-    },
-    {
-      "board": "Beirut Christmas tree burned during protests",
-      "headline": "A big Christmas tree in Beirut, Lebanon, was set on fire as Hezbollah supporters blocked roads",
-      "what": "Hezbollah (an armed group in Lebanon that fights Israel) supporters blocked roads with burning tires for a fourth week. The tree in Martyrs' Square burned early Wednesday.",
-      "why": "Lebanon's government is trying to limit Hezbollah's weapons, and the anger is growing.",
-      "sides": "Prime Minister Nawaf Salam blames rioters and wants a firmer response; the Hezbollah-linked protest group says protesters did not burn the tree and helped put it out.",
-      "update": false,
-      "sources": [
-        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/skzadotw7g"},
-        {"name": "Devdiscourse (Reuters)", "url": "https://www.devdiscourse.com/article/international/4025136-reuters-world-news-summary"}
+        {"name": "PBS NewsHour (AP)", "url": "https://www.pbs.org/newshour/politics/watch-live-trump-expected-to-sign-farm-bill-at-mar-a-lago"},
+        {"name": "Yahoo News (Reuters)", "url": "https://www.yahoo.com/news/politics/articles/trump-sign-first-farm-bill-110933073.html"},
+        {"name": "The White House", "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-farm-bill-into-law/"}
       ]
     }
   ],
   "quick_hits": [
-    "Stocks rose on the last full trading day before Christmas: the Dow closed at 50,106 and Toronto's TSX gained 323 points (AP, Canadian Press).",
-    "A landslide in southern Peru after heavy rain has killed at least 34 people (Reuters).",
-    "The UN picked Catherine Pollard of Guyana as its stand-in leader when Antonio Guterres leaves on Dec. 31 (Democracy Now)."
+    "A suicide bomber attacked a funeral in northwest Pakistan, killing at least 19 people, police say (AP, Reuters).",
+    "Hezbollah says it will stop its road-blocking protests in Lebanon on Dec. 24 and 25 so Christmas is not disrupted (Reuters).",
+    "Canadian astronaut Joshua Kutryk is doing a spacewalk this morning to replace a broken cooling pump on the space station (CBS News)."
   ],
-  "big_picture": "Tonight's news is about who controls things: rare metals between the US and China, a famous building in Washington, and the streets of Beirut."
+  "big_picture": "This Christmas Eve is about pauses and pressure: a short break in Ukraine's war, worry over Cuba, and storms testing holiday travel at home."
 }
