@@ -1,36 +1,49 @@
 {
-  "edition": "Midday",
-  "generated": "2026-12-24T17:35:00Z",
-  "title": "Midday Brief — Thu 24 Dec",
+  "edition": "Evening",
+  "generated": "2026-12-24T23:40:00Z",
+  "title": "Evening Brief — Thu 24 Dec",
   "stories": [
     {
-      "board": "US and China extend trade truce",
-      "headline": "The US and China agreed to keep their trade truce (a pause in their trade fight) for 6 more months",
-      "what": "The deal was going to end Jan. 10. Now it lasts to July 10, 2027, US officials Scott Bessent and Jamieson Greer said.",
-      "why": "It lowers the risk of new tariffs (taxes on goods from other countries) that raise prices for families and companies.",
-      "sides": "The White House says ties are the strongest ever; China hawks note a fight over AI chips and rare earths (special metals) is still open, since Trump has not said if he will sign the new chip limits.",
-      "update": false,
+      "board": "Trump will sign China AI chip bill",
+      "headline": "Trump says he will sign a law that limits China's access to US AI chips",
+      "what": "Trump told NBC News he will sign it, even though he thinks it can cause problems. Congress passed it with no votes against. It makes companies track their chips so they are not snuck into China.",
+      "why": "China says it may hit back, maybe by stopping sales of rare earths (special metals used in phones and cars).",
+      "sides": "Lawmakers in both parties back the bill; Trump criticized it earlier this week, and China calls it unfair to other countries.",
+      "update": true,
       "sources": [
-        {"name": "Fox Business", "url": "https://www.foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs"},
-        {"name": "US News (AP)", "url": "https://www.usnews.com/news/politics/articles/2026-12-23/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months"}
+        {"name": "Reuters (via Yahoo News)", "url": "https://www.yahoo.com/news/articles/trump-sign-chip-export-controls-175733438.html"},
+        {"name": "ZeroHedge", "url": "https://www.zerohedge.com/ai/veto-machine-trump-sign-nvidia-bill-after-all-and-now-its-beijings-move"}
       ]
     },
     {
-      "board": "Quebec says no menorahs on city halls",
-      "headline": "Quebec says towns may not put Hanukkah menorahs on city buildings",
-      "what": "The province says its secularism law (a rule keeping religion out of government places) bans them. Montreal West and Westmount had menorahs up for years.",
-      "why": "Many Jewish families in Quebec feel the rule treats their holiday unfairly.",
-      "sides": "Quebec says it is just following the law; critics point out the government told an office to put back a Christmas star, and some mayors want to talk it over.",
+      "board": "Angry protests and racist chants across Israel",
+      "headline": "Protests against Israel's new government spread to dozens of places, with racist chants",
+      "what": "Protesters blocked roads in Jerusalem, Tel Aviv and other cities. Some chanted Death to Arabs and surrounded a bus with an Arab driver. Police arrested 7 people in Jerusalem.",
+      "why": "The protests have happened every night since PM Eisenkot's government started on Dec. 10, and Arab citizens say they feel unsafe.",
+      "sides": "Eisenkot's government condemns the racist attacks; the protesters oppose the new government; Israel's security service is checking if Iran helped spread some calls to protest online.",
       "update": false,
       "sources": [
-        {"name": "Global News (Canadian Press)", "url": "https://globalnews.ca/news/12204637/quebec-menorahs-municipal-buildings-secularism-law/"},
-        {"name": "Yahoo News (Newsweek)", "url": "https://www.yahoo.com/news/politics/articles/quebec-restricts-jewish-menorah-displays-125754845.html"}
+        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/b12wnys11ml"},
+        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/hjrkz6k117e"}
+      ]
+    },
+    {
+      "board": "Iran says 4 more tankers hit mines",
+      "headline": "Iran says four more oil tankers hit sea mines and caught fire near the Strait of Hormuz",
+      "what": "Iran says the ships ignored its rules for the sea lane (a narrow path ships use to carry oil). Iran says 11 ships have been hit in two days.",
+      "why": "A lot of the world's oil goes through this spot, so trouble there can raise gas prices.",
+      "sides": "Only Iran's side is reported so far; outside news groups say they cannot check the claims yet.",
+      "update": false,
+      "sources": [
+        {"name": "Euronews (via Yahoo News Canada)", "url": "https://ca.news.yahoo.com/iran-says-four-oil-tankers-092807717.html"},
+        {"name": "Saudi Gazette (agencies)", "url": "https://saudigazette.com.sa/article/667194/world/iran-says-four-more-oil-tankers-catch-fire-in-strait-of-hormuz-after-hitting-sea-mines"}
       ]
     }
   ],
   "quick_hits": [
-    "Russia and Ukraine each say the other broke the Christmas truce, but it is mostly holding (NPR, CBS News).",
-    "Israel's PM Eisenkot will tell his Cabinet on Sunday about his Iran talks with Trump (Ynetnews)."
+    "US stocks rose in a short Christmas Eve day: S&P 500 up 0.7%, Dow up 0.9%. Markets are closed Friday (AP).",
+    "Floods in Kinshasa, Congo, have killed at least 115 people since Monday (AP).",
+    "OpenAI boss Sam Altman asked for a new US government agency to watch over AI (AP)."
   ],
-  "big_picture": "Midday's news is about pauses and rules: a longer trade pause with China, and a fight in Quebec over what holidays can show on city halls."
+  "big_picture": "Tonight's news is about pressure points: a chip fight with China, anger on Israel's streets, and danger for oil ships near Iran."
 }
