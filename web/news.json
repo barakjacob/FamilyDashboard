@@ -1,49 +1,60 @@
 {
-  "edition": "Evening",
-  "generated": "2026-12-24T23:40:00Z",
-  "title": "Evening Brief — Thu 24 Dec",
+  "edition": "Morning",
+  "generated": "2026-12-25T13:35:00Z",
+  "title": "Morning Brief — Fri 25 Dec",
   "stories": [
     {
-      "board": "Trump will sign China AI chip bill",
-      "headline": "Trump says he will sign a law that limits China's access to US AI chips",
-      "what": "Trump told NBC News he will sign it, even though he thinks it can cause problems. Congress passed it with no votes against. It makes companies track their chips so they are not snuck into China.",
-      "why": "China says it may hit back, maybe by stopping sales of rare earths (special metals used in phones and cars).",
-      "sides": "Lawmakers in both parties back the bill; Trump criticized it earlier this week, and China calls it unfair to other countries.",
+      "board": "Christmas pause in Russia-Ukraine war",
+      "headline": "Russia and Ukraine stop most fighting for Christmas, but blame each other for breaking it",
+      "what": "A 2-day truce (a short break in fighting) started Christmas Eve, after President Trump asked for it. Both sides say the other still fired small drones and guns near the front.",
+      "why": "It is the first Christmas pause of the nearly 5-year war, and two more pauses are planned for New Year's and Orthodox Christmas.",
+      "sides": "Trump and his team call it a big step toward peace; others, like Germany's leader, doubt Russia is serious; news groups cannot check either side's claims.",
+      "update": false,
+      "sources": [
+        {"name": "PBS NewsHour (AP)", "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire"},
+        {"name": "Fox News", "url": "https://www.foxnews.com/world/trump-says-russia-ukraine-christmas-ceasefire-in-effect-now-calls-step-forward-toward-peace"}
+      ]
+    },
+    {
+      "board": "Stormy Christmas morning across Canada",
+      "headline": "Snow squalls in Ontario and heavy rain in the Maritimes on Christmas Day",
+      "what": "Parts of Ontario have snow squalls (short bursts of heavy snow and wind), and the East Coast has slow rain. In the US, storms cancelled hundreds of flights on Christmas Eve.",
+      "why": "Roads can be icy and flights late, so check before you drive or fly today.",
+      "sides": "No major disagreement.",
+      "update": false,
+      "sources": [
+        {"name": "CTV News (Canadian Press)", "url": "https://www.ctvnews.ca/climate-and-environment/article/stormy-christmas-morning-for-parts-of-canada/"},
+        {"name": "Open Jaw", "url": "https://openjaw.com/newsroom/travel-alerts/2026/12/24/severe-weather-grounds-hundreds-of-us-flights-east-coast-braces-for-wind-rain/"}
+      ]
+    },
+    {
+      "board": "Pope Leo: world must wake up",
+      "headline": "Pope Leo's Christmas message asks the world to wake up about war and human dignity",
+      "what": "Speaking to about 25,000 people in Rome, he talked about children suffering in Ukraine, Gaza and Sudan. He also warned about chasing money and about AI (computers that think like people).",
+      "why": "The Pope speaks for over a billion Catholics, and his words often shape talks about war and AI.",
+      "sides": "No major disagreement about what he said; people differ on his criticism of a money-first economy.",
+      "update": false,
+      "sources": [
+        {"name": "CBS News", "url": "https://www.cbsnews.com/news/pope-leo-christmas-day-message-wars-ai/"}
+      ]
+    },
+    {
+      "board": "Iran says more tankers hit mines",
+      "headline": "Iran says two more oil tankers caught fire after hitting mines near the Strait of Hormuz",
+      "what": "This adds to the ships Iran reported hit earlier this week. Oil prices rose, with Brent oil near 94 US dollars a barrel.",
+      "why": "Much of the world's oil passes here, so more trouble can push up gas prices.",
+      "sides": "Iran blames the US military; shipping experts think Iran is behind some unclaimed attacks; Iraq sent officials to Tehran to ask why.",
       "update": true,
       "sources": [
-        {"name": "Reuters (via Yahoo News)", "url": "https://www.yahoo.com/news/articles/trump-sign-chip-export-controls-175733438.html"},
-        {"name": "ZeroHedge", "url": "https://www.zerohedge.com/ai/veto-machine-trump-sign-nvidia-bill-after-all-and-now-its-beijings-move"}
-      ]
-    },
-    {
-      "board": "Angry protests and racist chants across Israel",
-      "headline": "Protests against Israel's new government spread to dozens of places, with racist chants",
-      "what": "Protesters blocked roads in Jerusalem, Tel Aviv and other cities. Some chanted Death to Arabs and surrounded a bus with an Arab driver. Police arrested 7 people in Jerusalem.",
-      "why": "The protests have happened every night since PM Eisenkot's government started on Dec. 10, and Arab citizens say they feel unsafe.",
-      "sides": "Eisenkot's government condemns the racist attacks; the protesters oppose the new government; Israel's security service is checking if Iran helped spread some calls to protest online.",
-      "update": false,
-      "sources": [
-        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/b12wnys11ml"},
-        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/hjrkz6k117e"}
-      ]
-    },
-    {
-      "board": "Iran says 4 more tankers hit mines",
-      "headline": "Iran says four more oil tankers hit sea mines and caught fire near the Strait of Hormuz",
-      "what": "Iran says the ships ignored its rules for the sea lane (a narrow path ships use to carry oil). Iran says 11 ships have been hit in two days.",
-      "why": "A lot of the world's oil goes through this spot, so trouble there can raise gas prices.",
-      "sides": "Only Iran's side is reported so far; outside news groups say they cannot check the claims yet.",
-      "update": false,
-      "sources": [
-        {"name": "Euronews (via Yahoo News Canada)", "url": "https://ca.news.yahoo.com/iran-says-four-oil-tankers-092807717.html"},
-        {"name": "Saudi Gazette (agencies)", "url": "https://saudigazette.com.sa/article/667194/world/iran-says-four-more-oil-tankers-catch-fire-in-strait-of-hormuz-after-hitting-sea-mines"}
+        {"name": "ANI (IRGC statement)", "url": "https://www.aninews.in/news/world/middle-east/two-more-tankers-catch-fire-after-hitting-naval-mines-near-strait-of-hormuz-irgc20261225174439/"},
+        {"name": "IBTimes Australia", "url": "https://www.ibtimes.com.au/tanker-attacks-tensions-strait-hormuz-1881740"}
       ]
     }
   ],
   "quick_hits": [
-    "US stocks rose in a short Christmas Eve day: S&P 500 up 0.7%, Dow up 0.9%. Markets are closed Friday (AP).",
-    "Floods in Kinshasa, Congo, have killed at least 115 people since Monday (AP).",
-    "OpenAI boss Sam Altman asked for a new US government agency to watch over AI (AP)."
+    "Israel's official X account posted Oy to the World as a Christmas pun; some Christians called it mocking, and Israel said it meant no offence (Ynetnews).",
+    "Toronto police charged a 35-year-old man with hate-motivated threats against the Jewish community made during a 911 call (CP24).",
+    "Stock markets in the US and Canada are closed today for Christmas."
   ],
-  "big_picture": "Tonight's news is about pressure points: a chip fight with China, anger on Israel's streets, and danger for oil ships near Iran."
+  "big_picture": "A quiet holiday with a fragile pause in Ukraine, rough weather at home, and ongoing danger for oil ships near Iran."
 }
