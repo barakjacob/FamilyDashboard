@@ -1,60 +1,48 @@
 {
-  "edition": "Morning",
-  "generated": "2026-12-25T13:35:00Z",
-  "title": "Morning Brief — Fri 25 Dec",
+  "edition": "Midday",
+  "generated": "2026-12-25T17:25:50Z",
+  "title": "Midday Brief — Fri 25 Dec",
   "stories": [
     {
-      "board": "Christmas pause in Russia-Ukraine war",
-      "headline": "Russia and Ukraine stop most fighting for Christmas, but blame each other for breaking it",
-      "what": "A 2-day truce (a short break in fighting) started Christmas Eve, after President Trump asked for it. Both sides say the other still fired small drones and guns near the front.",
-      "why": "It is the first Christmas pause of the nearly 5-year war, and two more pauses are planned for New Year's and Orthodox Christmas.",
-      "sides": "Trump and his team call it a big step toward peace; others, like Germany's leader, doubt Russia is serious; news groups cannot check either side's claims.",
-      "update": false,
-      "sources": [
-        {"name": "PBS NewsHour (AP)", "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire"},
-        {"name": "Fox News", "url": "https://www.foxnews.com/world/trump-says-russia-ukraine-christmas-ceasefire-in-effect-now-calls-step-forward-toward-peace"}
-      ]
-    },
-    {
-      "board": "Stormy Christmas morning across Canada",
-      "headline": "Snow squalls in Ontario and heavy rain in the Maritimes on Christmas Day",
-      "what": "Parts of Ontario have snow squalls (short bursts of heavy snow and wind), and the East Coast has slow rain. In the US, storms cancelled hundreds of flights on Christmas Eve.",
-      "why": "Roads can be icy and flights late, so check before you drive or fly today.",
-      "sides": "No major disagreement.",
-      "update": false,
-      "sources": [
-        {"name": "CTV News (Canadian Press)", "url": "https://www.ctvnews.ca/climate-and-environment/article/stormy-christmas-morning-for-parts-of-canada/"},
-        {"name": "Open Jaw", "url": "https://openjaw.com/newsroom/travel-alerts/2026/12/24/severe-weather-grounds-hundreds-of-us-flights-east-coast-braces-for-wind-rain/"}
-      ]
-    },
-    {
-      "board": "Pope Leo: world must wake up",
-      "headline": "Pope Leo's Christmas message asks the world to wake up about war and human dignity",
-      "what": "Speaking to about 25,000 people in Rome, he talked about children suffering in Ukraine, Gaza and Sudan. He also warned about chasing money and about AI (computers that think like people).",
-      "why": "The Pope speaks for over a billion Catholics, and his words often shape talks about war and AI.",
-      "sides": "No major disagreement about what he said; people differ on his criticism of a money-first economy.",
-      "update": false,
-      "sources": [
-        {"name": "CBS News", "url": "https://www.cbsnews.com/news/pope-leo-christmas-day-message-wars-ai/"}
-      ]
-    },
-    {
-      "board": "Iran says more tankers hit mines",
-      "headline": "Iran says two more oil tankers caught fire after hitting mines near the Strait of Hormuz",
-      "what": "This adds to the ships Iran reported hit earlier this week. Oil prices rose, with Brent oil near 94 US dollars a barrel.",
-      "why": "Much of the world's oil passes here, so more trouble can push up gas prices.",
-      "sides": "Iran blames the US military; shipping experts think Iran is behind some unclaimed attacks; Iraq sent officials to Tehran to ask why.",
+      "board": "US says Iran is lying about mines",
+      "headline": "US says Iran's claims about tankers hitting mines near Hormuz are lies",
+      "what": "Iran says more oil tankers caught fire after hitting mines (hidden bombs in the sea). US Treasury boss Scott Bessent says that is a lie and the waterway is open to everyone except Iran.",
+      "why": "Much of the world's oil goes through here, so fear of danger can raise gas prices.",
+      "sides": "Iran blames the US, which is blocking Iran's ports; the US says Iran is making it up; no one outside has checked the claims.",
       "update": true,
       "sources": [
-        {"name": "ANI (IRGC statement)", "url": "https://www.aninews.in/news/world/middle-east/two-more-tankers-catch-fire-after-hitting-naval-mines-near-strait-of-hormuz-irgc20261225174439/"},
-        {"name": "IBTimes Australia", "url": "https://www.ibtimes.com.au/tanker-attacks-tensions-strait-hormuz-1881740"}
+        {"name": "The Defense Post", "url": "https://thedefensepost.com/2026/12/25/us-says-iran-is-lying-about-tankers-hitting-mines-in-strait-of-hormuz/"},
+        {"name": "ANI", "url": "https://www.aninews.in/news/world/us/crumbling-irgc-leadership-is-lying-us-treasury-secretary-bessent-hits-out-over-claims-of-oil-tankers-hitting-mines20261225063708/"}
+      ]
+    },
+    {
+      "board": "70,000 Maritimers lose power on Christmas",
+      "headline": "Storm leaves more than 70,000 homes in the Maritimes without power",
+      "what": "Strong wind and rain knocked out power in Nova Scotia, New Brunswick and PEI. Up to 120 mm of rain may fall, and crews are working to fix lines.",
+      "why": "Families there may spend Christmas in the dark and cold, and roads may flood.",
+      "sides": "No major disagreement.",
+      "update": true,
+      "sources": [
+        {"name": "CP24 (Canadian Press)", "url": "https://www.cp24.com/news/canada/2026/12/25/stormy-christmas-morning-for-parts-of-canada-thousands-without-power-in-maritimes/"},
+        {"name": "Global News", "url": "https://globalnews.ca/news/12206782/christmas-day-weather-2026/"}
+      ]
+    },
+    {
+      "board": "Angry protests against Israel's new government",
+      "headline": "Netanyahu supporters block roads across Israel to protest the new Eisenkot government",
+      "what": "On Thursday night, people blocked roads in dozens of places, and some shouted racist chants. Police detained seven people in Jerusalem, and a big protest is planned for Saturday in Tel Aviv.",
+      "why": "Israel got a new leader, Gadi Eisenkot, about two weeks ago, and the country is deeply split.",
+      "sides": "Netanyahu's side calls the government illegitimate (not fair) because it relies on Arab parties; the government calls that lies and promises to stop political violence.",
+      "update": false,
+      "sources": [
+        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/b12wnys11ml"},
+        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/ry11wkbsbqe"}
       ]
     }
   ],
   "quick_hits": [
-    "Israel's official X account posted Oy to the World as a Christmas pun; some Christians called it mocking, and Israel said it meant no offence (Ynetnews).",
-    "Toronto police charged a 35-year-old man with hate-motivated threats against the Jewish community made during a 911 call (CP24).",
-    "Stock markets in the US and Canada are closed today for Christmas."
+    "The Christmas pause in the Russia-Ukraine war is mostly holding, though both sides still blame each other for small attacks (CBS News).",
+    "Israel's security service is checking whether Iran helped push online calls for the protests (Ynetnews)."
   ],
-  "big_picture": "A quiet holiday with a fragile pause in Ukraine, rough weather at home, and ongoing danger for oil ships near Iran."
+  "big_picture": "A holiday split between storms at home and tense standoffs in the Middle East."
 }
