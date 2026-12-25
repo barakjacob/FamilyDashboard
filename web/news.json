@@ -1,48 +1,49 @@
 {
-  "edition": "Midday",
-  "generated": "2026-12-25T17:25:50Z",
-  "title": "Midday Brief — Fri 25 Dec",
+  "edition": "Evening",
+  "generated": "2026-12-25T23:25:47Z",
+  "title": "Evening Brief — Fri 25 Dec",
   "stories": [
     {
-      "board": "US says Iran is lying about mines",
-      "headline": "US says Iran's claims about tankers hitting mines near Hormuz are lies",
-      "what": "Iran says more oil tankers caught fire after hitting mines (hidden bombs in the sea). US Treasury boss Scott Bessent says that is a lie and the waterway is open to everyone except Iran.",
-      "why": "Much of the world's oil goes through here, so fear of danger can raise gas prices.",
-      "sides": "Iran blames the US, which is blocking Iran's ports; the US says Iran is making it up; no one outside has checked the claims.",
+      "board": "Iran war hits day 300, Hormuz traffic drops",
+      "headline": "Ten months into the US and Israel war with Iran, far fewer ships cross Hormuz",
+      "what": "Ship crossings through the Strait of Hormuz fell about 41% in one week, from 215 to 126. Kuwait said it fought off drone attacks on Christmas Day, and Iran's money hit its lowest value ever.",
+      "why": "Much of the world's oil passes here, and oil prices are up a lot this year.",
+      "sides": "Iran says it hit US drones and that tankers struck mines; the US has not confirmed this and says it controls the strait; outside checks are missing.",
       "update": true,
       "sources": [
-        {"name": "The Defense Post", "url": "https://thedefensepost.com/2026/12/25/us-says-iran-is-lying-about-tankers-hitting-mines-in-strait-of-hormuz/"},
-        {"name": "ANI", "url": "https://www.aninews.in/news/world/us/crumbling-irgc-leadership-is-lying-us-treasury-secretary-bessent-hits-out-over-claims-of-oil-tankers-hitting-mines20261225063708/"}
+        {"name": "Gulf News", "url": "https://gulfnews.com/uae/300-days-of-usisrael-iran-war-what-happens-next-what-uae-residents-need-to-know-today-dec-25-2026-1.500795829"},
+        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/h1b1h9fjmx"}
       ]
     },
     {
-      "board": "70,000 Maritimers lose power on Christmas",
-      "headline": "Storm leaves more than 70,000 homes in the Maritimes without power",
-      "what": "Strong wind and rain knocked out power in Nova Scotia, New Brunswick and PEI. Up to 120 mm of rain may fall, and crews are working to fix lines.",
-      "why": "Families there may spend Christmas in the dark and cold, and roads may flood.",
+      "board": "Israel probes Iran role in angry protests",
+      "headline": "Israel's security service says Iran is trying to stir up fights around the protests",
+      "what": "The Shin Bet (Israel's security service) is checking fake online posts, like threats to burn a mosque, that may come from Iran. Israel's army chief called attacks on minorities an ugly wave of violence.",
+      "why": "Israel is deeply split over its new government, and fake posts could make people hurt each other.",
+      "sides": "Netanyahu says he condemns attacks on Arabs but blames organized provocations (planned trouble); his rival Liberman says the Iran probe shows Netanyahu wants the same chaos.",
+      "update": true,
+      "sources": [
+        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/b1pcwii11me"},
+        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/rjilqacwqx"}
+      ]
+    },
+    {
+      "board": "Maritimes power slowly coming back",
+      "headline": "Power returns to most of PEI, but tens of thousands still in the dark in Nova Scotia",
+      "what": "Over 70,000 homes lost power on Christmas morning. By late afternoon nearly all of PEI was back, but over 30,000 Nova Scotia homes were still out, and wind warnings lasted into the evening.",
+      "why": "Crews cannot climb poles when winds pass 80 km/h, so fixes may be slow.",
       "sides": "No major disagreement.",
       "update": true,
       "sources": [
-        {"name": "CP24 (Canadian Press)", "url": "https://www.cp24.com/news/canada/2026/12/25/stormy-christmas-morning-for-parts-of-canada-thousands-without-power-in-maritimes/"},
-        {"name": "Global News", "url": "https://globalnews.ca/news/12206782/christmas-day-weather-2026/"}
-      ]
-    },
-    {
-      "board": "Angry protests against Israel's new government",
-      "headline": "Netanyahu supporters block roads across Israel to protest the new Eisenkot government",
-      "what": "On Thursday night, people blocked roads in dozens of places, and some shouted racist chants. Police detained seven people in Jerusalem, and a big protest is planned for Saturday in Tel Aviv.",
-      "why": "Israel got a new leader, Gadi Eisenkot, about two weeks ago, and the country is deeply split.",
-      "sides": "Netanyahu's side calls the government illegitimate (not fair) because it relies on Arab parties; the government calls that lies and promises to stop political violence.",
-      "update": false,
-      "sources": [
-        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/b12wnys11ml"},
-        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/ry11wkbsbqe"}
+        {"name": "Canadian Press (via Lethbridge Herald)", "url": "https://lethbridgeherald.com/news/national-news/2026/12/25/stormy-christmas-day-for-parts-of-canada-thousands-regain-power-in-the-maritimes/"},
+        {"name": "CBC News", "url": "https://www.cbc.ca/news/canada/nova-scotia/christmas-power-outage-rain-winds-9.7474844"}
       ]
     }
   ],
   "quick_hits": [
-    "The Christmas pause in the Russia-Ukraine war is mostly holding, though both sides still blame each other for small attacks (CBS News).",
-    "Israel's security service is checking whether Iran helped push online calls for the protests (Ynetnews)."
+    "Trump's Christmas post talked about crime, immigration and the midterm elections; critics called it a rant, while supporters focused on his hopeful words for next year (NBC News, Newsmax).",
+    "Israel's army says it killed three Hamas fighters in air strikes in central Gaza (Ynetnews).",
+    "Oil is on track to rise about 48% this year, mostly because of the Iran war (Gulf News, citing Reuters)."
   ],
-  "big_picture": "A holiday split between storms at home and tense standoffs in the Middle East."
+  "big_picture": "A calm Christmas at home for most, while the Iran war keeps squeezing oil and splitting Israel."
 }
