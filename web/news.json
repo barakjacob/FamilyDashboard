@@ -1,88 +1,46 @@
 {
-  "edition": "Morning",
-  "generated": "2026-12-27T13:45:00Z",
-  "title": "Morning Brief — Sun 27 Dec",
+  "edition": "Midday",
+  "generated": "2026-12-27T17:25:00Z",
+  "title": "Midday Brief — Sun 27 Dec",
   "stories": [
     {
-      "board": "Hezbollah confirms its military chief was killed",
-      "headline": "Hezbollah confirms Israel killed its top military commander near Beirut",
-      "what": "Update: Hezbollah said Sunday that its military chief, known as Abu Issa, died in Saturday's Israeli strike south of Beirut. Hours later Israel hit Hezbollah sites in Lebanon's Bekaa Valley after telling people to leave.",
-      "why": "He is the third Hezbollah military chief Israel has killed in this war, and Israel is on alert for Hezbollah to hit back.",
-      "sides": "No major disagreement on the facts; Israeli PM Eisenkot said judge us by our actions, and a US source said Washington was told first but neither backed nor opposed the strike.",
-      "update": true,
-      "sources": [
-        {
-          "name": "Ynetnews",
-          "url": "https://www.ynetnews.com/article/rkrwvz0z7x"
-        },
-        {
-          "name": "Ynetnews (Bekaa strike)",
-          "url": "https://www.ynetnews.com/article/6t0h967nd"
-        },
-        {
-          "name": "Times of Israel",
-          "url": "https://www.timesofisrael.com/idf-strikes-hezbollahs-latest-military-chief-in-lebanon-believes-he-was-likely-killed/"
-        }
-      ]
-    },
-    {
-      "board": "About 100 arrested after Tel Aviv riot",
-      "headline": "Police arrest about 100 people after Saturday's violent protest in Tel Aviv",
-      "what": "Update: About 100 people were arrested and 123 needed medical care. The Ayalon Highway was blocked for seven hours, and PM Eisenkot promised zero tolerance (no forgiveness at all) for rioters.",
-      "why": "Israel's fight over its new government is now turning into street violence.",
-      "sides": "Government ministers blame Netanyahu and Ben-Gvir for stirring up the anger; Netanyahu's side says the government is attacking free speech.",
-      "update": true,
-      "sources": [
-        {
-          "name": "Ynetnews",
-          "url": "https://www.ynetnews.com/article/bystzbcwxl"
-        }
-      ]
-    },
-    {
-      "board": "50% US car tariff on Canada looms",
-      "headline": "Five days left before Trump's threatened 50% tariff on Canadian cars",
-      "what": "Trump says the tariff (a tax on goods coming into the US) on Canadian cars, trucks and parts will double from 25% to 50% on Jan. 1. Carney says a deal is almost there but he won't sign a bad one.",
-      "why": "Ontario's car plants depend on selling to the US, and thousands of Canadian jobs are at risk.",
-      "sides": "No major disagreement in how outlets report it; the US ambassador says the date could slip if talks go well, while the White House will not say if Jan. 1 is firm.",
+      "board": "Big nor'easter storm heads for US East Coast",
+      "headline": "A strong nor'easter could become a bomb cyclone on the US East Coast",
+      "what": "Starting Sunday night, heavy rain, strong wind and wet snow will hit from Washington up to Maine for several days. Forecasters say it could become a bomb cyclone (a storm that gets very strong very fast).",
+      "why": "Millions are traveling for the holidays, so flights and roads could be messy, including trips to and from Canada.",
+      "sides": "No major disagreement.",
       "update": false,
       "sources": [
-        {
-          "name": "AP (via ABC News)",
-          "url": "https://abcnews.com/US/wireStory/trump-delay-50-tariffs-canadian-vehicles-us-ambassador-139018826"
-        },
-        {
-          "name": "Bloomberg (via Transport Topics)",
-          "url": "https://www.ttnews.com/articles/us-canada-auto-tariff-fight"
-        },
-        {
-          "name": "Money.ca",
-          "url": "https://money.ca/news/economy/trump-canada-auto-tariffs-jan-1-trade-deal"
-        }
+        { "name": "USA Today (via Yahoo News)", "url": "https://www.yahoo.com/news/weather-news/articles/noreaster-disrupt-travel-could-reach-154146518.html" }
       ]
     },
     {
-      "board": "Cuba says it will talk, or fight",
-      "headline": "Cuba warns the US against an invasion as Trump weighs military action",
-      "what": "Update: Cuba's UN ambassador said Cuba is ready to talk but also ready to defend itself. A US Navy ship with helicopters was filmed about 7 miles off Cuba's coast.",
-      "why": "Trump says he will decide in the next couple of weeks whether to use the military against Cuba.",
-      "sides": "Some on the right want strong action to end Cuba's dictatorship (a government run by one group with no free vote); lawmakers from both parties, like Republican Bill Cassidy and Democrat Ruben Gallego, oppose military action.",
+      "board": "Israel's central bank chief is stepping down early",
+      "headline": "Bank of Israel governor Amir Yaron will leave two years early",
+      "what": "Yaron told PM Eisenkot on Sunday he will step down after eight years, and he gave no reason. He warned the government to spend money more carefully on defense and services.",
+      "why": "The central bank (the bank that sets interest rates for the whole country) is key to Israel's economy during a costly war.",
+      "sides": "No major disagreement.",
+      "update": false,
+      "sources": [
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/business/article/rye4kkczxe" }
+      ]
+    },
+    {
+      "board": "Most Canadians say wait on US trade deal",
+      "headline": "Poll: 55% of Canadians want to wait until Trump leaves before a trade deal",
+      "what": "Update on the car tariff fight: an Ipsos poll for Global News found 55% would rather wait. Only 36% think Carney will get a deal done.",
+      "why": "Carney says a deal is almost ready, but many voters are wary as the 50% car tariff date of Jan. 1 nears.",
+      "sides": "No major disagreement; outlets on the left and right report the same poll numbers.",
       "update": true,
       "sources": [
-        {
-          "name": "TIME",
-          "url": "https://time.com/article/2026/12/26/cuba-warns-against-u-s-invasion-as-trump-weighs-military-action/"
-        },
-        {
-          "name": "Fox News",
-          "url": "https://www.foxnews.com/world/cuba-braces-possible-us-military-strike-air-raid-drills-school-exercises"
-        }
+        { "name": "Global News", "url": "https://globalnews.ca/news/12198550/canada-us-trade-deal-ipsos-poll/" },
+        { "name": "Rebel News", "url": "https://www.rebelnews.com/carney_says_u_s_tariff_talks_will_continue_over_christmas" }
       ]
     }
   ],
   "quick_hits": [
-    "Israel's cabinet is voting to extend the home-front emergency and keep army reservists called up (Ynetnews).",
-    "Big waves and king tides (extra-high tides) are flooding parts of the San Francisco Bay Area coast (ABC7)."
+    "A Russian drone hit an apartment building in Kyiv on Sunday, killing one person (Ukrinform).",
+    "Winter returns to Israel with heavy rain and snow after record heat (Ynetnews)."
   ],
-  "big_picture": "The Middle East is on edge after Israel killed Hezbollah's top commander, while Canada races a New Year's deadline on car tariffs."
+  "big_picture": "A big storm threatens holiday travel in the east while Canada weighs whether to rush a trade deal with the US."
 }
