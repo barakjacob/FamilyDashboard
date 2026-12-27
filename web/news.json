@@ -1,70 +1,88 @@
 {
-  "edition": "Evening",
-  "generated": "2026-12-26T23:31:46Z",
-  "title": "Evening Brief — Sat 26 Dec",
+  "edition": "Morning",
+  "generated": "2026-12-27T13:45:00Z",
+  "title": "Morning Brief — Sun 27 Dec",
   "stories": [
     {
-      "board": "Israel strikes Hezbollah's top commander near Beirut",
-      "headline": "Israel says it targeted Hezbollah's military chief in a strike just south of Beirut",
-      "what": "Israel hit an apartment building near Beirut on Saturday evening, aiming at Bilal Abu Issa, Hezbollah's chief of staff (top military boss). Israel thinks he was likely killed but has not confirmed it, and Israel told the US first.",
-      "why": "It is Israel's first strike near Lebanon's capital since June, and Hezbollah or Iran could hit back.",
-      "sides": "No major disagreement on the facts; Israeli outlets stress he was likely killed, while AP says it is still not clear if he was hurt or killed, and Hezbollah has not said anything yet.",
-      "update": false,
-      "sources": [
-        {
-          "name": "Ynetnews",
-          "url": "https://www.ynetnews.com/article/sjgds5azql"
-        },
-        {
-          "name": "AP (via PBS NewsHour)",
-          "url": "https://pbs.org/newshour/world/israel-says-it-struck-a-hezbollah-official-in-the-first-attack-near-lebanons-capital-in-months"
-        },
-        {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/"
-        }
-      ]
-    },
-    {
-      "board": "Angry Tel Aviv protest spills onto highway",
-      "headline": "Thousands protest Israel's new government in Tel Aviv; some break onto the Ayalon Highway",
-      "what": "Thousands rallied against PM Eisenkot's government on Saturday night. Some pushed past police lines onto the big Ayalon Highway, and masked people threw fireworks.",
-      "why": "Israel's fight over its new government is getting louder and more dangerous.",
-      "sides": "Opposition leader Netanyahu says the government wants a Soviet-style regime (a government that shuts down free speech); Eisenkot calls that outright lies and warns the protests threaten the country's stability.",
-      "update": false,
-      "sources": [
-        {
-          "name": "Ynetnews",
-          "url": "https://www.ynetnews.com/article/rkydett117x"
-        },
-        {
-          "name": "Ynetnews (earlier protests)",
-          "url": "https://www.ynetnews.com/article/b12wnys11ml"
-        }
-      ]
-    },
-    {
-      "board": "Cuba: Rubio says it must change",
-      "headline": "More US leaders speak out on Cuba as fears of a US strike grow",
-      "what": "Update: Secretary of State Rubio said Cuba is a failed state that has to change, but not through one single event. Trump ally Steve Bannon said MAGA supporters have seen enough wars, and Democratic Sen. Jack Reed says Cuba is no real threat.",
-      "why": "Trump says he will decide in the next few weeks whether to use the military against Cuba.",
-      "sides": "The White House says Cuba must change; some Trump supporters and many Democrats say war with Cuba is a bad idea and Congress must be asked first.",
+      "board": "Hezbollah confirms its military chief was killed",
+      "headline": "Hezbollah confirms Israel killed its top military commander near Beirut",
+      "what": "Update: Hezbollah said Sunday that its military chief, known as Abu Issa, died in Saturday's Israeli strike south of Beirut. Hours later Israel hit Hezbollah sites in Lebanon's Bekaa Valley after telling people to leave.",
+      "why": "He is the third Hezbollah military chief Israel has killed in this war, and Israel is on alert for Hezbollah to hit back.",
+      "sides": "No major disagreement on the facts; Israeli PM Eisenkot said judge us by our actions, and a US source said Washington was told first but neither backed nor opposed the strike.",
       "update": true,
       "sources": [
         {
-          "name": "Washington Examiner (via Denver Gazette)",
-          "url": "https://www.denvergazette.com/2026/12/26/trump-says-u-s-reviewing-its-options-on-cuba/"
+          "name": "Ynetnews",
+          "url": "https://www.ynetnews.com/article/rkrwvz0z7x"
         },
         {
-          "name": "Mediaite",
-          "url": "https://www.mediaite.com/media/news/steve-bannon-tells-ex-boss-donald-trump-maga-supporters-have-seen-enough-wars-amid-cuba-drama/"
+          "name": "Ynetnews (Bekaa strike)",
+          "url": "https://www.ynetnews.com/article/6t0h967nd"
+        },
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/idf-strikes-hezbollahs-latest-military-chief-in-lebanon-believes-he-was-likely-killed/"
+        }
+      ]
+    },
+    {
+      "board": "About 100 arrested after Tel Aviv riot",
+      "headline": "Police arrest about 100 people after Saturday's violent protest in Tel Aviv",
+      "what": "Update: About 100 people were arrested and 123 needed medical care. The Ayalon Highway was blocked for seven hours, and PM Eisenkot promised zero tolerance (no forgiveness at all) for rioters.",
+      "why": "Israel's fight over its new government is now turning into street violence.",
+      "sides": "Government ministers blame Netanyahu and Ben-Gvir for stirring up the anger; Netanyahu's side says the government is attacking free speech.",
+      "update": true,
+      "sources": [
+        {
+          "name": "Ynetnews",
+          "url": "https://www.ynetnews.com/article/bystzbcwxl"
+        }
+      ]
+    },
+    {
+      "board": "50% US car tariff on Canada looms",
+      "headline": "Five days left before Trump's threatened 50% tariff on Canadian cars",
+      "what": "Trump says the tariff (a tax on goods coming into the US) on Canadian cars, trucks and parts will double from 25% to 50% on Jan. 1. Carney says a deal is almost there but he won't sign a bad one.",
+      "why": "Ontario's car plants depend on selling to the US, and thousands of Canadian jobs are at risk.",
+      "sides": "No major disagreement in how outlets report it; the US ambassador says the date could slip if talks go well, while the White House will not say if Jan. 1 is firm.",
+      "update": false,
+      "sources": [
+        {
+          "name": "AP (via ABC News)",
+          "url": "https://abcnews.com/US/wireStory/trump-delay-50-tariffs-canadian-vehicles-us-ambassador-139018826"
+        },
+        {
+          "name": "Bloomberg (via Transport Topics)",
+          "url": "https://www.ttnews.com/articles/us-canada-auto-tariff-fight"
+        },
+        {
+          "name": "Money.ca",
+          "url": "https://money.ca/news/economy/trump-canada-auto-tariffs-jan-1-trade-deal"
+        }
+      ]
+    },
+    {
+      "board": "Cuba says it will talk, or fight",
+      "headline": "Cuba warns the US against an invasion as Trump weighs military action",
+      "what": "Update: Cuba's UN ambassador said Cuba is ready to talk but also ready to defend itself. A US Navy ship with helicopters was filmed about 7 miles off Cuba's coast.",
+      "why": "Trump says he will decide in the next couple of weeks whether to use the military against Cuba.",
+      "sides": "Some on the right want strong action to end Cuba's dictatorship (a government run by one group with no free vote); lawmakers from both parties, like Republican Bill Cassidy and Democrat Ruben Gallego, oppose military action.",
+      "update": true,
+      "sources": [
+        {
+          "name": "TIME",
+          "url": "https://time.com/article/2026/12/26/cuba-warns-against-u-s-invasion-as-trump-weighs-military-action/"
+        },
+        {
+          "name": "Fox News",
+          "url": "https://www.foxnews.com/world/cuba-braces-possible-us-military-strike-air-raid-drills-school-exercises"
         }
       ]
     }
   ],
   "quick_hits": [
-    "Iran's military says four oil tankers caught fire after hitting mines near the Strait of Hormuz; this has not been checked by others yet (NewsNation).",
-    "Iran called Australia's navy a terrorist group, hitting back after Australia blamed Iran for the 2025 antisemitic arson attacks (fires set on purpose against Jews) in Sydney and Melbourne (NewsNation)."
+    "Israel's cabinet is voting to extend the home-front emergency and keep army reservists called up (Ynetnews).",
+    "Big waves and king tides (extra-high tides) are flooding parts of the San Francisco Bay Area coast (ABC7)."
   ],
-  "big_picture": "The Middle East got tenser tonight, with a big Israeli strike in Lebanon and angry protests at home in Israel."
+  "big_picture": "The Middle East is on edge after Israel killed Hezbollah's top commander, while Canada races a New Year's deadline on car tariffs."
 }
