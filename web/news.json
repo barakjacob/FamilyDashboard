@@ -1,46 +1,60 @@
 {
-  "edition": "Midday",
-  "generated": "2026-12-27T17:25:00Z",
-  "title": "Midday Brief — Sun 27 Dec",
+  "edition": "Evening",
+  "generated": "2026-12-27T23:30:00Z",
+  "title": "Evening Brief — Sun 27 Dec",
   "stories": [
     {
-      "board": "Big nor'easter storm heads for US East Coast",
-      "headline": "A strong nor'easter could become a bomb cyclone on the US East Coast",
-      "what": "Starting Sunday night, heavy rain, strong wind and wet snow will hit from Washington up to Maine for several days. Forecasters say it could become a bomb cyclone (a storm that gets very strong very fast).",
-      "why": "Millions are traveling for the holidays, so flights and roads could be messy, including trips to and from Canada.",
-      "sides": "No major disagreement.",
-      "update": false,
+      "board": "Trump says US has chance to free Cuba",
+      "headline": "Trump talks of freeing Cuba as neighbours offer to help calm things down",
+      "what": "Trump told Fox News, \"We have a chance to free Cuba,\" and called Cuba's missiles and drones a threat. On Sunday, Caricom (a group of Caribbean countries) offered to mediate (help both sides talk).",
+      "why": "US warships and planes are gathering near Cuba, and people worry a fight could start.",
+      "sides": "Trump and his supporters say Cuba is a danger and its government is falling apart; Democrats like Hakeem Jeffries and some Republicans say Congress must approve any attack.",
+      "update": true,
       "sources": [
-        { "name": "USA Today (via Yahoo News)", "url": "https://www.yahoo.com/news/weather-news/articles/noreaster-disrupt-travel-could-reach-154146518.html" }
+        { "name": "The Guardian (via AOL)", "url": "https://www.aol.com/articles/caribbean-countries-offer-mediate-talks-195214000.html" },
+        { "name": "Mediaite (on Fox News call)", "url": "https://www.mediaite.com/media/news/im-not-happy-trump-grouses-about-cuba-in-call-with-foxs-yingst-says-theyre-building-missiles-and-drones/" },
+        { "name": "The Hill", "url": "https://thehill.com/homenews/administration/6302553-live-updates-tension-builds-up-in-congress-over-potential-military-action-in-cuba/amp/" }
       ]
     },
     {
-      "board": "Israel's central bank chief is stepping down early",
-      "headline": "Bank of Israel governor Amir Yaron will leave two years early",
-      "what": "Yaron told PM Eisenkot on Sunday he will step down after eight years, and he gave no reason. He warned the government to spend money more carefully on defense and services.",
-      "why": "The central bank (the bank that sets interest rates for the whole country) is key to Israel's economy during a costly war.",
-      "sides": "No major disagreement.",
-      "update": false,
-      "sources": [
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/business/article/rye4kkczxe" }
-      ]
-    },
-    {
-      "board": "Most Canadians say wait on US trade deal",
-      "headline": "Poll: 55% of Canadians want to wait until Trump leaves before a trade deal",
-      "what": "Update on the car tariff fight: an Ipsos poll for Global News found 55% would rather wait. Only 36% think Carney will get a deal done.",
-      "why": "Carney says a deal is almost ready, but many voters are wary as the 50% car tariff date of Jan. 1 nears.",
+      "board": "Nor'easter strengthens tonight, worst on Monday morning",
+      "headline": "The East Coast storm could explosively grow tonight, with 65 mph winds",
+      "what": "Update: The storm gets stronger off North Carolina tonight and moves up the coast Monday. Boston could see gusts up to 65 mph (about 105 km/h), with 1 to 3 inches of rain and deep snow in upstate New York mountains.",
+      "why": "Flights from New York and Boston may be late or canceled, so check before any trip.",
       "sides": "No major disagreement.",
       "update": true,
       "sources": [
-        { "name": "Global News", "url": "https://globalnews.ca/news/12198550/canada-us-trade-deal-ipsos-poll/" },
-        { "name": "Rebel News", "url": "https://www.rebelnews.com/carney_says_u_s_tariff_talks_will_continue_over_christmas" }
+        { "name": "Yahoo News", "url": "https://www.yahoo.com/news/weather-news/article/noreaster-could-explosively-intensify-tonight-bringing-65-mph-gusts-and-flooding-to-i-95-153431529.html" },
+        { "name": "ABC7 New York", "url": "https://abc7ny.com/live-updates/nyc-noreaster-live-updates-flood-watch-wind-rain/20197312" }
+      ]
+    },
+    {
+      "board": "Israel bus drivers may strike over attacks",
+      "headline": "Israel's union warns all buses could stop after attacks on Arab drivers",
+      "what": "After a driver was beaten on Saturday, the Histadrut (Israel's biggest workers' union) warned that all public transit could shut down. In its survey, 86% of drivers said they are afraid to go to work.",
+      "why": "Buses and trains move millions of Israelis, and the attacks follow this weekend's riots.",
+      "sides": "No major disagreement: the union and the government both condemn the violence.",
+      "update": false,
+      "sources": [
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/rj11ge00azqg" }
+      ]
+    },
+    {
+      "board": "Secret report finds US problems in Iran war",
+      "headline": "A hidden Air Force study says the Iran war exposed big US military gaps",
+      "what": "The New York Times reported a secret study that found the US used twice the bombs it planned in under six weeks. It warns the US is not ready for a war with China.",
+      "why": "Refilling weapon stocks could take 5 to 10 years, which matters for US and allies' safety.",
+      "sides": "The Pentagon and White House defend the war as a success; the report's authors say it shows serious weak spots.",
+      "update": false,
+      "sources": [
+        { "name": "Ynetnews (citing The New York Times)", "url": "https://www.ynetnews.com/article/rkoq2rcbml" }
       ]
     }
   ],
   "quick_hits": [
-    "A Russian drone hit an apartment building in Kyiv on Sunday, killing one person (Ukrinform).",
-    "Winter returns to Israel with heavy rain and snow after record heat (Ynetnews)."
+    "PM Eisenkot praised the killing of Hezbollah's military chief, saying \"Judge us by our actions, not our words\" (Ynetnews).",
+    "Israel also killed the head of Hamas's West Bank headquarters in a weekend strike (Ynetnews).",
+    "Some Catskills and Adirondacks towns could get 12 to 16 inches of snow from the storm (Yahoo News)."
   ],
-  "big_picture": "A big storm threatens holiday travel in the east while Canada weighs whether to rush a trade deal with the US."
+  "big_picture": "Worry about a possible US move on Cuba is growing as a big storm hits the US East Coast and Israel deals with unrest at home."
 }
