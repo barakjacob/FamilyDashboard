@@ -1,61 +1,37 @@
 {
-  "edition": "Morning",
-  "generated": "2026-12-28T13:45:00Z",
-  "title": "Morning Brief — Mon 28 Dec",
+  "edition": "Midday",
+  "generated": "2026-12-28T17:40:00Z",
+  "title": "Midday Brief — Mon 28 Dec",
   "stories": [
     {
-      "board": "US bombs military sites in Havana, Cuba",
-      "headline": "The US struck Cuba overnight, saying it hit drone and missile sites",
-      "what": "Early Monday, US F-35 jets hit buildings at the Port of Havana that officials say held Cuban military drones. Trump said 32 guided bombs were dropped, with no ground troops; officials say no more strikes are planned.",
-      "why": "This is the first US attack on Cuba in decades, and it could grow into a bigger fight close to North America.",
-      "sides": "Trump, Rubio and Florida Republicans call it a needed, successful strike on a threat; Democrats and Republican Sen. Mike Lee say Congress never approved it, and Cuba calls it an unjustified attack.",
+      "board": "Cuba cuts ties with US after strike",
+      "headline": "Cuba breaks off relations with the US, and Trump says he may not be finished",
+      "what": "Update: Cuba's foreign minister said Cuba is cutting diplomatic ties (official links between countries) with the US and will order American diplomats out of Havana. Trump said, \"If they don't come up with the right answers, we aren't finished.\"",
+      "why": "The fight between the US and Cuba got bigger since this morning, and more strikes are now possible.",
+      "sides": "Trump and Rubio call the strike a success that kept America safe; Democrats and some Republicans like Thomas Massie say Congress did not approve it and Trump admitted there was no proof of a threat about to happen.",
       "update": true,
       "sources": [
-        { "name": "CBS News", "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/" },
-        { "name": "Fox News", "url": "https://www.foxnews.com/politics/trumps-cuba-strike-draws-battle-lines-between-anti-regime-lawmakers-growing-number-democrats" },
-        { "name": "The Canadian Press", "url": "https://everythinggp.com/2026/12/28/in-the-news-today-u-s-strikes-on-cuba-quebec-snow-warning-rebuilding-the-ndp/" }
+        { "name": "AP (via NBC 6 Miami)", "url": "https://www.nbcmiami.com/news/local/cuba/cuba-orders-u-s-diplomats-to-leave-as-it-severs-remaining-ties/3904795/" },
+        { "name": "Yahoo News live updates", "url": "https://www.yahoo.com/news/politics/live/trump-says-he-ordered-us-to-launch-precision-strike-on-cuba-live-updates-143038679.html" },
+        { "name": "Axios", "url": "https://www.axios.com/2026/12/28/trump-cuba-strikes-congress-reactions" }
       ]
     },
     {
-      "board": "Chip stocks drop as China chip law nears",
-      "headline": "Trump will let a law limiting computer chip sales to China pass, and tech stocks fall",
-      "what": "Trump said he will not sign a bill that tightens chip exports (sales abroad) to China, but will let it become law anyway. Nvidia, AMD, Intel and Micron fell over 2% before markets opened, and Nasdaq futures (early bets on prices) were down about 1%.",
-      "why": "Chips power AI, so this affects big tech companies and many people's retirement savings.",
-      "sides": "Congress passed the bill to protect US tech; Trump now says it is not needed and hurts ties with China.",
-      "update": false,
-      "sources": [
-        { "name": "TipRanks", "url": "https://www.tipranks.com/news/stock-market-today-dec-28-markets-weigh-cuba-strike-and-trumps-chip-bill-reversal-as-final-trading-week-begins" },
-        { "name": "AP (via WSLS)", "url": "https://www.wsls.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/" }
-      ]
-    },
-    {
-      "board": "Storm hits US East Coast, Quebec gets snow",
-      "headline": "The big storm hits the US Northeast today, and snow is coming to Quebec",
-      "what": "Update: Today the nor'easter brings gusts up to 65 mph (about 105 km/h) to Boston, with power cuts expected. Environment Canada warns of snow, ice pellets and strong winds across Quebec through Tuesday, with 20 cm or more in some areas.",
-      "why": "Flights and drives in the Northeast and Quebec may be hard today and tomorrow.",
-      "sides": "No major disagreement.",
+      "board": "US stocks fall on Cuba and chip worries",
+      "headline": "Wall Street opens lower, led by chip and travel stocks",
+      "what": "Update: After the open, the Nasdaq fell about 0.9% and the S&P 500 about 0.5%. Nvidia, AMD and Micron dropped 2 to 3%, and cruise lines and airlines fell too.",
+      "why": "Many people's savings are in these stocks, and the drop shows investors are nervous.",
+      "sides": "No major disagreement: AP and Fox Business both blame the Cuba strike and the new China chip limits.",
       "update": true,
       "sources": [
-        { "name": "Nacionale (NWS alerts)", "url": "https://www.nacionale.com/en/articles/will-noreaster-knock-out-power-new-england-boston-cape-cod-maine-monday" },
-        { "name": "The Canadian Press", "url": "https://everythinggp.com/2026/12/28/in-the-news-today-u-s-strikes-on-cuba-quebec-snow-warning-rebuilding-the-ndp/" }
-      ]
-    },
-    {
-      "board": "Bank of Israel boss Amir Yaron steps down",
-      "headline": "Israel's central bank chief is leaving early",
-      "what": "Amir Yaron, head of the Bank of Israel (the bank that sets interest rates), is quitting about two years early after eight years. He did not say why and offered to stay until March 2027.",
-      "why": "Picking his replacement will shape Israel's money and prices during a hard time.",
-      "sides": "No major disagreement: PM Eisenkot thanked him; Yaron warned the bank must stay independent.",
-      "update": false,
-      "sources": [
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/business/article/rye4kkczxe" }
+        { "name": "AP (via WDIO)", "url": "https://www.wdio.com/ap-top-news/us-stocks-fall-following-u-s-strikes-on-cuba-pullback-in-big-tech-stocks/" },
+        { "name": "Fox Business", "url": "https://www.foxbusiness.com/markets/stocks-12-28-2026" }
       ]
     }
   ],
   "quick_hits": [
-    "Canada's Foreign Minister Anita Anand called on all sides in the Cuba crisis to seek a peaceful, diplomatic solution (Canadian Press).",
-    "Israel's cabinet extended the call-up of up to 152,000 reserve soldiers until Feb 8 (Ynetnews).",
-    "Hezbollah warned of \"dangerous consequences\" after Israel killed its military chief near Beirut (Ynetnews)."
+    "Cuba's president says one person was hurt in the strike, and Cuba is stopping flights that send Cubans back from the US (AP).",
+    "Israel's Tel Aviv stock market opened lower after the Bank of Israel chief quit, and officials say a sales tax rise to 19% may come (Ynetnews)."
   ],
-  "big_picture": "The US has moved from warnings to bombs in Cuba, while a winter storm and a new chip law add to a jumpy last week of the year."
+  "big_picture": "The Cuba strike is turning into a lasting break between the two countries, and markets are feeling it."
 }
