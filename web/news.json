@@ -1,37 +1,51 @@
 {
-  "edition": "Midday",
-  "generated": "2026-12-28T17:40:00Z",
-  "title": "Midday Brief — Mon 28 Dec",
+  "edition": "Evening",
+  "generated": "2026-12-28T23:31:00Z",
+  "title": "Evening Brief — Mon 28 Dec",
   "stories": [
     {
-      "board": "Cuba cuts ties with US after strike",
-      "headline": "Cuba breaks off relations with the US, and Trump says he may not be finished",
-      "what": "Update: Cuba's foreign minister said Cuba is cutting diplomatic ties (official links between countries) with the US and will order American diplomats out of Havana. Trump said, \"If they don't come up with the right answers, we aren't finished.\"",
-      "why": "The fight between the US and Cuba got bigger since this morning, and more strikes are now possible.",
-      "sides": "Trump and Rubio call the strike a success that kept America safe; Democrats and some Republicans like Thomas Massie say Congress did not approve it and Trump admitted there was no proof of a threat about to happen.",
+      "board": "Congress pushes back on Trump's Cuba strike",
+      "headline": "Democrats plan a vote to limit more attacks on Cuba",
+      "what": "Update: House Democratic leader Hakeem Jeffries says the House will vote next week on a war powers resolution (a rule saying Congress must agree before more attacks). Top spy chiefs will answer senators' questions in secret on Jan. 5.",
+      "why": "It decides who gets to say yes to a war: the president alone, or Congress too.",
+      "sides": "Fox News and Republicans like Rubio and Stephen Miller call the strike a success against a real threat; Democrats like Schumer say no one showed \"a shred\" of proof of a threat, and some Republicans also want Congress to have a say.",
       "update": true,
       "sources": [
-        { "name": "AP (via NBC 6 Miami)", "url": "https://www.nbcmiami.com/news/local/cuba/cuba-orders-u-s-diplomats-to-leave-as-it-severs-remaining-ties/3904795/" },
-        { "name": "Yahoo News live updates", "url": "https://www.yahoo.com/news/politics/live/trump-says-he-ordered-us-to-launch-precision-strike-on-cuba-live-updates-143038679.html" },
-        { "name": "Axios", "url": "https://www.axios.com/2026/12/28/trump-cuba-strikes-congress-reactions" }
+        { "name": "NBC News live updates", "url": "https://www.nbcnewyork.com/news/national-international/live-updates-us-launches-strike-against-cuba/6589034/" },
+        { "name": "CBS News Miami live updates", "url": "https://www.cbsnews.com/miami/live-updates/cuba-military-strike-updates-south-florida-reactions/" },
+        { "name": "Fox News", "url": "https://www.foxnews.com/politics/trumps-cuba-strike-draws-battle-lines-between-anti-regime-lawmakers-growing-number-democrats" }
       ]
     },
     {
-      "board": "US stocks fall on Cuba and chip worries",
-      "headline": "Wall Street opens lower, led by chip and travel stocks",
-      "what": "Update: After the open, the Nasdaq fell about 0.9% and the S&P 500 about 0.5%. Nvidia, AMD and Micron dropped 2 to 3%, and cruise lines and airlines fell too.",
-      "why": "Many people's savings are in these stocks, and the drop shows investors are nervous.",
-      "sides": "No major disagreement: AP and Fox Business both blame the Cuba strike and the new China chip limits.",
-      "update": true,
+      "board": "Canadians in Cuba told to stay inside",
+      "headline": "Canada says it is \"deeply concerned\" and warns Canadians in Cuba",
+      "what": "Prime Minister Mark Carney said Canada is \"deeply concerned\" by the US strikes, and Canadians in Cuba were told to shelter in place (stay where they are, indoors). Canadian airlines say flights to the Caribbean and Latin America may take longer.",
+      "why": "Cuba is a very popular winter trip for Canadians, and many are there over the holidays.",
+      "sides": "Some critics say Canada should have said plainly that the strike broke international law; the government is calling for calm talks instead of blaming anyone.",
+      "update": false,
       "sources": [
-        { "name": "AP (via WDIO)", "url": "https://www.wdio.com/ap-top-news/us-stocks-fall-following-u-s-strikes-on-cuba-pullback-in-big-tech-stocks/" },
-        { "name": "Fox Business", "url": "https://www.foxbusiness.com/markets/stocks-12-28-2026" }
+        { "name": "Canadian Press (via SooToday)", "url": "https://www.sootoday.com/local-news/canada-deeply-concerned-by-us-airstrikes-on-cuba-carney-13174313" },
+        { "name": "Barrie360", "url": "https://barrie360.com/canada-cuba-travel-warning/" },
+        { "name": "CBC News", "url": "https://www.cbc.ca/news/business/travel-disruption-cuba-strike-9.7475767" }
+      ]
+    },
+    {
+      "board": "Israel's leaders clash over protest violence",
+      "headline": "Israel's government and opposition argue over violent protests",
+      "what": "After violence at protests, some ministers told the Shin Bet (Israel's secret security service) that it is \"terrorism\" and it should get involved. Opposition leader Netanyahu said \"Israeli democracy is in danger,\" and Prime Minister Eisenkot said Israel's enemies are using the split.",
+      "why": "Fights inside a country can make it weaker while it still faces threats from outside.",
+      "sides": "The government says organized groups are acting against the state; Netanyahu's side says police were too rough with protesters; security officials say the police, not the Shin Bet, should handle it.",
+      "update": false,
+      "sources": [
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/b1mkuxem7l" },
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/rypbpzgm7l" }
       ]
     }
   ],
   "quick_hits": [
-    "Cuba's president says one person was hurt in the strike, and Cuba is stopping flights that send Cubans back from the US (AP).",
-    "Israel's Tel Aviv stock market opened lower after the Bank of Israel chief quit, and officials say a sales tax rise to 19% may come (Ynetnews)."
+    "US stocks ended a little lower: S&P 500 down 0.2%, Dow down 0.1%, Nasdaq down 0.4%, led by Big Tech and travel stocks (AP).",
+    "Snow warning for eastern Ontario tonight (10 to 15 cm), and 30 to 50 cm of snow for parts of eastern Quebec by Tuesday (Environment Canada).",
+    "The Toronto Maple Leafs fired coach Jim Hiller after a long losing run and named Gerard Gallant interim (for now) coach (NHL.com)."
   ],
-  "big_picture": "The Cuba strike is turning into a lasting break between the two countries, and markets are feeling it."
+  "big_picture": "The Cuba strike is now a fight at home too: over who decides on war in the US, and how close friends like Canada should respond."
 }
