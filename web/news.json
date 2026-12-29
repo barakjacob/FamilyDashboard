@@ -1,36 +1,49 @@
 {
-  "edition": "Midday",
-  "generated": "2026-12-29T17:40:00Z",
-  "title": "Midday Brief — Tue 29 Dec",
+  "edition": "Evening",
+  "generated": "2026-12-29T23:40:00Z",
+  "title": "Evening Brief — Tue 29 Dec",
   "stories": [
     {
-      "board": "UN chief condemns US strikes on Cuba",
-      "headline": "At the UN meeting, the UN's top leader says the US strikes broke the law",
-      "what": "Update: The UN Security Council (the UN group that handles war and peace) met this morning. UN Secretary-General Antonio Guterres said, \"I condemn these strikes as a violation of international law.\" Cuba said there was \"no justification.\"",
-      "why": "It shows much of the world is against the attack, which adds pressure on the US.",
-      "sides": "Fox News reports US leaders warning Cuba that any attack back will be met with \"overwhelming force\"; ABC reports a poll where Americans opposed the strikes about 2 to 1, though 60% of Republicans support them.",
+      "board": "US defends Cuba strikes at UN",
+      "headline": "US ambassador says Trump was right to strike Cuba; UN meeting ends with no action",
+      "what": "Update: At the UN Security Council (the UN group that handles war and peace), US Ambassador Mike Waltz said Trump was \"damn right\" to order the strikes. The meeting ended with no vote or decision.",
+      "why": "The US can veto (block) any UN decision, so the UN cannot stop the US by itself.",
+      "sides": "Fox News highlights Waltz's strong defense; PBS and ABC highlight the many countries, including the UK, that called the strikes illegal.",
       "update": true,
       "sources": [
-        { "name": "ABC News live updates", "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514" },
-        { "name": "Fox News live updates", "url": "https://www.foxnews.com/live-news/cuba-strikes-trump-war-us-florida-december-29" },
-        { "name": "UPI", "url": "https://www.upi.com/Top_News/World-News/2026/12/29/united-nations-emergency-meeting-military-strikes-cuba/6161798555885" }
+        { "name": "Fox News", "url": "https://www.foxnews.com/politics/un-chief-condemns-us-strikes-against-cuba-waltz-responds-sharp-defense" },
+        { "name": "PBS NewsHour", "url": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba" }
       ]
     },
     {
-      "board": "Netanyahu tries to pull votes from Eisenkot",
-      "headline": "Opposition leader Netanyahu offers jobs to two lawmakers to weaken Israel's new government",
-      "what": "Two ultra-Orthodox (very religious) lawmakers voted against Prime Minister Gadi Eisenkot's government even though their party joined it. Netanyahu is offering them top Knesset (Israel's parliament) committee jobs to keep them on his side.",
-      "why": "Eisenkot's coalition (team of parties) is small, so losing even two votes could make it shaky.",
-      "sides": "No major disagreement on the facts. Their party leader warned them to vote with the government again.",
+      "board": "Half of Trump's summit guests stay home",
+      "headline": "Seven of 14 invited leaders skip Trump's Mar-a-Lago meeting a day after the Cuba strikes",
+      "what": "Trump is hosting Latin American leaders tonight at his Florida club for his \"Shield of the Americas\" group (a team fighting drug gangs). Argentina's Milei and Panama's Mulino are among those going; Chile, Ecuador, Peru and others are not.",
+      "why": "It shows the region is split about the US attack on Cuba.",
+      "sides": "Fox News says the group could help isolate (cut off) Cuba; Latin Times notes most no-shows gave reasons like weather emergencies or busy schedules, not Cuba.",
       "update": false,
       "sources": [
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/by6e8811z7l" }
+        { "name": "Latin Times", "url": "https://www.latintimes.com/after-cuba-strikes-half-trumps-invited-regional-leaders-sit-out-mar-lago-dinner-603628" },
+        { "name": "Fox News", "url": "https://www.foxnews.com/world/trump-counter-cartel-coalition-new-front-isolating-cuba" }
+      ]
+    },
+    {
+      "board": "Mystery blast hits Hezbollah drone site",
+      "headline": "Reports say a Hezbollah drone factory blew up in Beirut",
+      "what": "Explosions shook Beirut's southern area early this week. Fox News reported a weapons accident at a Hezbollah drone factory; Israel's army said it did not carry out any strikes there.",
+      "why": "It comes days after Israel killed Hezbollah's military chief, and Hezbollah is under pressure.",
+      "sides": "Hezbollah says it was just a fire at a shoe factory with no one hurt; some Arab media suggest Mossad (Israel's spy agency) was involved. Nothing is confirmed.",
+      "update": false,
+      "sources": [
+        { "name": "Ynetnews", "url": "https://ynetnews.com/article/s1dwnvwzxx" },
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/ryq2oqyzmg" }
       ]
     }
   ],
   "quick_hits": [
-    "Atlantic Canada is getting much colder, with up to 40 cm of snow possible in some places (Yahoo News Canada).",
-    "US stocks are a little lower this morning as investors watch what Trump does next with Cuba (Yahoo Finance)."
+    "US stocks closed a little lower: S&P 500 down 0.3%, Nasdaq down 0.6%, as tech shares slipped (AP).",
+    "The US narrowed its flight ban over Cuba to parts of eastern Cuba until 2 p.m. Wednesday (PBS).",
+    "Toronto has had no measurable snow this December, close to a record (Yahoo News Canada)."
   ],
-  "big_picture": "Most of the world, led by the UN, is telling the US to stop, while the US says it is ready to hit Cuba again if needed."
+  "big_picture": "The US is standing firm on Cuba while friends and neighbours stay split, and Israel's fight with Hezbollah keeps simmering."
 }
