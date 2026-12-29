@@ -1,51 +1,62 @@
 {
-  "edition": "Evening",
-  "generated": "2026-12-28T23:31:00Z",
-  "title": "Evening Brief — Mon 28 Dec",
+  "edition": "Morning",
+  "generated": "2026-12-29T13:45:00Z",
+  "title": "Morning Brief — Tue 29 Dec",
   "stories": [
     {
-      "board": "Congress pushes back on Trump's Cuba strike",
-      "headline": "Democrats plan a vote to limit more attacks on Cuba",
-      "what": "Update: House Democratic leader Hakeem Jeffries says the House will vote next week on a war powers resolution (a rule saying Congress must agree before more attacks). Top spy chiefs will answer senators' questions in secret on Jan. 5.",
-      "why": "It decides who gets to say yes to a war: the president alone, or Congress too.",
-      "sides": "Fox News and Republicans like Rubio and Stephen Miller call the strike a success against a real threat; Democrats like Schumer say no one showed \"a shred\" of proof of a threat, and some Republicans also want Congress to have a say.",
+      "board": "World leaders meet at UN over Cuba",
+      "headline": "The UN Security Council is set to meet today about the US strikes on Cuba",
+      "what": "Update: The UN Security Council (the UN group that handles war and peace) is expected to meet at 10 a.m. Toronto time. Trump says this first part of the attack \"is not the end,\" and Cuba has cut its official ties with the US.",
+      "why": "If the fighting grows, it could pull in other countries and hurt people in Cuba and nearby.",
+      "sides": "Fox News and Republicans say the strike safely destroyed Cuban drones with no one killed; ABC reports officials told lawmakers there was no proof of a coming attack, and Russia and China condemn it.",
       "update": true,
       "sources": [
+        { "name": "ABC News live updates", "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514" },
         { "name": "NBC News live updates", "url": "https://www.nbcnewyork.com/news/national-international/live-updates-us-launches-strike-against-cuba/6589034/" },
-        { "name": "CBS News Miami live updates", "url": "https://www.cbsnews.com/miami/live-updates/cuba-military-strike-updates-south-florida-reactions/" },
-        { "name": "Fox News", "url": "https://www.foxnews.com/politics/trumps-cuba-strike-draws-battle-lines-between-anti-regime-lawmakers-growing-number-democrats" }
+        { "name": "Fox News live updates", "url": "https://www.foxnews.com/live-news/trump-announces-us-precision-strike-against-military-facility-naval-shipyard-in-cuba" }
       ]
     },
     {
-      "board": "Canadians in Cuba told to stay inside",
-      "headline": "Canada says it is \"deeply concerned\" and warns Canadians in Cuba",
-      "what": "Prime Minister Mark Carney said Canada is \"deeply concerned\" by the US strikes, and Canadians in Cuba were told to shelter in place (stay where they are, indoors). Canadian airlines say flights to the Caribbean and Latin America may take longer.",
-      "why": "Cuba is a very popular winter trip for Canadians, and many are there over the holidays.",
-      "sides": "Some critics say Canada should have said plainly that the strike broke international law; the government is calling for calm talks instead of blaming anyone.",
+      "board": "Canada needs blood donors after cyberattack",
+      "headline": "Canadian Blood Services asks people to walk in and give blood",
+      "what": "A cyberattack (someone breaking into computers) on Dec. 21 shut down online booking. Now Canadian Blood Services is asking healthy people across Canada to walk in and donate this week, especially type O-negative.",
+      "why": "Hospitals have enough blood for now, but fewer donations over the holidays could cause a shortage.",
+      "sides": "No major disagreement. The group says there is no sign so far that donors' health information was stolen.",
       "update": false,
       "sources": [
-        { "name": "Canadian Press (via SooToday)", "url": "https://www.sootoday.com/local-news/canada-deeply-concerned-by-us-airstrikes-on-cuba-carney-13174313" },
-        { "name": "Barrie360", "url": "https://barrie360.com/canada-cuba-travel-warning/" },
-        { "name": "CBC News", "url": "https://www.cbc.ca/news/business/travel-disruption-cuba-strike-9.7475767" }
+        { "name": "Global News", "url": "https://globalnews.ca/news/12208438/canadian-blood-services-walk-in-donors-needed-cybersecurity-incident/" },
+        { "name": "CTV News (Canadian Press)", "url": "https://www.ctvnews.ca/health/article/canadian-blood-services-responding-to-cybersecurity-breach-donor-centres-still-open/" }
       ]
     },
     {
-      "board": "Israel's leaders clash over protest violence",
-      "headline": "Israel's government and opposition argue over violent protests",
-      "what": "After violence at protests, some ministers told the Shin Bet (Israel's secret security service) that it is \"terrorism\" and it should get involved. Opposition leader Netanyahu said \"Israeli democracy is in danger,\" and Prime Minister Eisenkot said Israel's enemies are using the split.",
-      "why": "Fights inside a country can make it weaker while it still faces threats from outside.",
-      "sides": "The government says organized groups are acting against the state; Netanyahu's side says police were too rough with protesters; security officials say the police, not the Shin Bet, should handle it.",
+      "board": "East Coast storm kills 3, cuts power",
+      "headline": "The big East Coast storm left at least 3 dead and 700,000 without power",
+      "what": "Update: Falling trees killed two people in Virginia and one in New York. Over 700,000 homes and businesses lost power, and more than 1,750 US flights were cancelled Monday. The storm is now getting weaker.",
+      "why": "Holiday travel is messy, including flights between Toronto and US cities like New York and Boston.",
+      "sides": "No major disagreement.",
+      "update": true,
+      "sources": [
+        { "name": "Yahoo News (AP reporting)", "url": "https://www.yahoo.com/news/weather-news/article/bomb-cyclone-slams-east-coast-leaving-at-least-3-dead-and-700000-without-power-104220702.html" },
+        { "name": "Fox Weather", "url": "https://www.foxweather.com/weather-news/super-el-nino-noreaster-rain-snow-bomb-cyclone-2026" }
+      ]
+    },
+    {
+      "board": "US borrowing costs climb above 5%",
+      "headline": "A key US interest rate goes over 5% again",
+      "what": "The 10-year Treasury yield (the interest the US government pays to borrow money for 10 years) rose to about 5.07%. It may end the year above 5% for the first time since 2001. US stock futures (early bets on stocks) were a little lower.",
+      "why": "When this rate goes up, loans and mortgages usually cost more for everyone, in Canada too.",
+      "sides": "No major disagreement. Experts link it to worry about US government debt and more rate hikes by the Fed (the US central bank).",
       "update": false,
       "sources": [
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/b1mkuxem7l" },
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/rypbpzgm7l" }
+        { "name": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/29/u-s-10-year-yield-is-on-track-to-end-the-year-above-5-for-the-first-time-since-2001" },
+        { "name": "Reuters (via WHTC)", "url": "https://whtc.com/2026/12/29/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump/" }
       ]
     }
   ],
   "quick_hits": [
-    "US stocks ended a little lower: S&P 500 down 0.2%, Dow down 0.1%, Nasdaq down 0.4%, led by Big Tech and travel stocks (AP).",
-    "Snow warning for eastern Ontario tonight (10 to 15 cm), and 30 to 50 cm of snow for parts of eastern Quebec by Tuesday (Environment Canada).",
-    "The Toronto Maple Leafs fired coach Jim Hiller after a long losing run and named Gerard Gallant interim (for now) coach (NHL.com)."
+    "Israel's Internal Security Minister Yair Golan quit his seat in the Knesset (Israel's parliament) to focus on his ministry; Bonot Alternativa founder Moran Zer Katzenstein takes his place (Ynetnews).",
+    "The US raised its travel warning for Cuba to Level 3, which means \"think again before you go\" (ABC News).",
+    "Team Canada is 2 and 0 at the World Juniors hockey tournament after beating Switzerland 7-3 and Latvia 8-1 (Global News)."
   ],
-  "big_picture": "The Cuba strike is now a fight at home too: over who decides on war in the US, and how close friends like Canada should respond."
+  "big_picture": "The world is watching the US and Cuba today, while at home a cyberattack shows how much everyday help, like giving blood, depends on computers."
 }
