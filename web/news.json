@@ -1,62 +1,36 @@
 {
-  "edition": "Morning",
-  "generated": "2026-12-29T13:45:00Z",
-  "title": "Morning Brief — Tue 29 Dec",
+  "edition": "Midday",
+  "generated": "2026-12-29T17:40:00Z",
+  "title": "Midday Brief — Tue 29 Dec",
   "stories": [
     {
-      "board": "World leaders meet at UN over Cuba",
-      "headline": "The UN Security Council is set to meet today about the US strikes on Cuba",
-      "what": "Update: The UN Security Council (the UN group that handles war and peace) is expected to meet at 10 a.m. Toronto time. Trump says this first part of the attack \"is not the end,\" and Cuba has cut its official ties with the US.",
-      "why": "If the fighting grows, it could pull in other countries and hurt people in Cuba and nearby.",
-      "sides": "Fox News and Republicans say the strike safely destroyed Cuban drones with no one killed; ABC reports officials told lawmakers there was no proof of a coming attack, and Russia and China condemn it.",
+      "board": "UN chief condemns US strikes on Cuba",
+      "headline": "At the UN meeting, the UN's top leader says the US strikes broke the law",
+      "what": "Update: The UN Security Council (the UN group that handles war and peace) met this morning. UN Secretary-General Antonio Guterres said, \"I condemn these strikes as a violation of international law.\" Cuba said there was \"no justification.\"",
+      "why": "It shows much of the world is against the attack, which adds pressure on the US.",
+      "sides": "Fox News reports US leaders warning Cuba that any attack back will be met with \"overwhelming force\"; ABC reports a poll where Americans opposed the strikes about 2 to 1, though 60% of Republicans support them.",
       "update": true,
       "sources": [
         { "name": "ABC News live updates", "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514" },
-        { "name": "NBC News live updates", "url": "https://www.nbcnewyork.com/news/national-international/live-updates-us-launches-strike-against-cuba/6589034/" },
-        { "name": "Fox News live updates", "url": "https://www.foxnews.com/live-news/trump-announces-us-precision-strike-against-military-facility-naval-shipyard-in-cuba" }
+        { "name": "Fox News live updates", "url": "https://www.foxnews.com/live-news/cuba-strikes-trump-war-us-florida-december-29" },
+        { "name": "UPI", "url": "https://www.upi.com/Top_News/World-News/2026/12/29/united-nations-emergency-meeting-military-strikes-cuba/6161798555885" }
       ]
     },
     {
-      "board": "Canada needs blood donors after cyberattack",
-      "headline": "Canadian Blood Services asks people to walk in and give blood",
-      "what": "A cyberattack (someone breaking into computers) on Dec. 21 shut down online booking. Now Canadian Blood Services is asking healthy people across Canada to walk in and donate this week, especially type O-negative.",
-      "why": "Hospitals have enough blood for now, but fewer donations over the holidays could cause a shortage.",
-      "sides": "No major disagreement. The group says there is no sign so far that donors' health information was stolen.",
+      "board": "Netanyahu tries to pull votes from Eisenkot",
+      "headline": "Opposition leader Netanyahu offers jobs to two lawmakers to weaken Israel's new government",
+      "what": "Two ultra-Orthodox (very religious) lawmakers voted against Prime Minister Gadi Eisenkot's government even though their party joined it. Netanyahu is offering them top Knesset (Israel's parliament) committee jobs to keep them on his side.",
+      "why": "Eisenkot's coalition (team of parties) is small, so losing even two votes could make it shaky.",
+      "sides": "No major disagreement on the facts. Their party leader warned them to vote with the government again.",
       "update": false,
       "sources": [
-        { "name": "Global News", "url": "https://globalnews.ca/news/12208438/canadian-blood-services-walk-in-donors-needed-cybersecurity-incident/" },
-        { "name": "CTV News (Canadian Press)", "url": "https://www.ctvnews.ca/health/article/canadian-blood-services-responding-to-cybersecurity-breach-donor-centres-still-open/" }
-      ]
-    },
-    {
-      "board": "East Coast storm kills 3, cuts power",
-      "headline": "The big East Coast storm left at least 3 dead and 700,000 without power",
-      "what": "Update: Falling trees killed two people in Virginia and one in New York. Over 700,000 homes and businesses lost power, and more than 1,750 US flights were cancelled Monday. The storm is now getting weaker.",
-      "why": "Holiday travel is messy, including flights between Toronto and US cities like New York and Boston.",
-      "sides": "No major disagreement.",
-      "update": true,
-      "sources": [
-        { "name": "Yahoo News (AP reporting)", "url": "https://www.yahoo.com/news/weather-news/article/bomb-cyclone-slams-east-coast-leaving-at-least-3-dead-and-700000-without-power-104220702.html" },
-        { "name": "Fox Weather", "url": "https://www.foxweather.com/weather-news/super-el-nino-noreaster-rain-snow-bomb-cyclone-2026" }
-      ]
-    },
-    {
-      "board": "US borrowing costs climb above 5%",
-      "headline": "A key US interest rate goes over 5% again",
-      "what": "The 10-year Treasury yield (the interest the US government pays to borrow money for 10 years) rose to about 5.07%. It may end the year above 5% for the first time since 2001. US stock futures (early bets on stocks) were a little lower.",
-      "why": "When this rate goes up, loans and mortgages usually cost more for everyone, in Canada too.",
-      "sides": "No major disagreement. Experts link it to worry about US government debt and more rate hikes by the Fed (the US central bank).",
-      "update": false,
-      "sources": [
-        { "name": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/29/u-s-10-year-yield-is-on-track-to-end-the-year-above-5-for-the-first-time-since-2001" },
-        { "name": "Reuters (via WHTC)", "url": "https://whtc.com/2026/12/29/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump/" }
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/by6e8811z7l" }
       ]
     }
   ],
   "quick_hits": [
-    "Israel's Internal Security Minister Yair Golan quit his seat in the Knesset (Israel's parliament) to focus on his ministry; Bonot Alternativa founder Moran Zer Katzenstein takes his place (Ynetnews).",
-    "The US raised its travel warning for Cuba to Level 3, which means \"think again before you go\" (ABC News).",
-    "Team Canada is 2 and 0 at the World Juniors hockey tournament after beating Switzerland 7-3 and Latvia 8-1 (Global News)."
+    "Atlantic Canada is getting much colder, with up to 40 cm of snow possible in some places (Yahoo News Canada).",
+    "US stocks are a little lower this morning as investors watch what Trump does next with Cuba (Yahoo Finance)."
   ],
-  "big_picture": "The world is watching the US and Cuba today, while at home a cyberattack shows how much everyday help, like giving blood, depends on computers."
+  "big_picture": "Most of the world, led by the UN, is telling the US to stop, while the US says it is ready to hit Cuba again if needed."
 }
