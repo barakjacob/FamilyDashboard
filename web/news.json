@@ -1,50 +1,35 @@
 {
-  "edition": "Morning",
-  "generated": "2026-12-30T13:26:00Z",
-  "title": "Morning Brief — Wed 30 Dec",
+  "edition": "Midday",
+  "generated": "2026-12-30T17:26:00Z",
+  "title": "Midday Brief — Wed 30 Dec",
   "stories": [
     {
-      "board": "Trump sends Cuba his terms, warns of more",
-      "headline": "Trump says Rubio has given Cuba the US \"terms\" as Cuba puts its army on alert",
-      "what": "Update: Trump says Secretary of State Marco Rubio talks to Cuba's leaders every day and has handed them US terms (demands); the terms were not made public. Cuba cut its last diplomatic ties (official links) with the US and put its army on full combat readiness (ready to fight).",
-      "why": "Trump called Monday's strike \"phase 1\" and warned of a much bigger attack if Cuba fights back.",
-      "sides": "Fox News leads with the White House case and Trump's \"free Cuba\" goal; PBS and AP stress that Trump gave little proof Cuba was building weapons aimed at the US.",
-      "update": true,
+      "board": "Houthis tell Saudi ports to empty out",
+      "headline": "Yemen's Houthi rebels say they hit Saudi oil sites and warn seven Saudi ports",
+      "what": "The Houthis (a rebel group in Yemen backed by Iran) say they hit Saudi energy sites and an airport, and told seven Saudi Red Sea ports, including Jeddah, to evacuate (empty out). Saudi Arabia has not confirmed the damage.",
+      "why": "It came after a Saudi airstrike on Mocha in Yemen that Houthi officials say killed 37 people, and these ports and sea lanes carry a lot of the world's oil.",
+      "sides": "No major disagreement; reports note the Houthi claims are not yet checked, and a Saudi-backed official says only fighters were targeted in Mocha.",
+      "update": false,
       "sources": [
-        { "name": "ABC News", "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514" },
-        { "name": "Fox News", "url": "https://www.foxnews.com/live-news/cuba-strikes-trump-war-us-florida-december-29" },
-        { "name": "PBS NewsHour", "url": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba" }
+        { "name": "The Defense Post", "url": "https://thedefensepost.com/2026/12/30/houthis-saudi-energy-sites-ports/" },
+        { "name": "Times of Israel", "url": "https://www.timesofisrael.com/liveblog_entry/houthis-call-for-evacuation-of-all-saudi-red-sea-ports-after-strike-said-to-kill-37/" }
       ]
     },
     {
-      "board": "Russia and Ukraine swap 1,400 prisoners",
-      "headline": "Biggest prisoner swap of the Ukraine war starts today in Belarus",
-      "what": "Russia and Ukraine are trading 700 prisoners of war (captured soldiers) each, on Dec 30 and 31. Hours before, Russian strikes cut power and water in parts of Kyiv and Odesa.",
-      "why": "It is the largest swap of the almost five-year war, and a New Year's ceasefire (pause in fighting) is planned too.",
-      "sides": "The Daily Caller highlights Trump taking credit for making the deal; AP focuses on the Russian attacks that came just before it.",
+      "board": "Israel hits Hezbollah weapons bus far north",
+      "headline": "Israel strikes a bus deep inside Lebanon that it says carried weapons for Hezbollah",
+      "what": "Israel's army hit a bus near the port city of Tripoli in northern Lebanon, about 130 km from Israel's border. The army says the bus was secretly moving weapons to Hezbollah (an armed group in Lebanon backed by Iran).",
+      "why": "Israel rarely strikes that far north, which shows it is trying hard to stop Hezbollah from re-arming.",
+      "sides": "No major disagreement; Lebanese reports differ on whether a drone or two missiles hit the bus, and no injuries were reported yet.",
       "update": false,
       "sources": [
-        { "name": "Daily Caller", "url": "https://dailycaller.com/2026/12/29/donald-trump-pow-exchange-russian-ukraine-war/" },
-        { "name": "AP via WHAV", "url": "https://whav.net/2026/12/30/dec-30-national-world-news-summary/" }
-      ]
-    },
-    {
-      "board": "Hacker steals code for Google's Gemini AI",
-      "headline": "Google says a hacker stole code for two Gemini 4 AI models over Christmas",
-      "what": "A hacker used a weak spot tied to a worker's login to copy code for the Gemini 4 Hydrogen and Carbon models while they were being tested. Google says it blocked the hacker and saw no sign that unreleased models were touched.",
-      "why": "AI models are among the most valuable secrets tech companies have, and Google is working with police to find the attacker.",
-      "sides": "No major disagreement.",
-      "update": false,
-      "sources": [
-        { "name": "ABC News (AP)", "url": "https://abcnews.com/Technology/wireStory/hacker-stole-gemini-4-ai-code-christmas-intrusion-139255166" },
-        { "name": "9to5Google", "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/" }
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/ryhbqcmmqe" }
       ]
     }
   ],
   "quick_hits": [
-    "Quebec says its secularism law (rule keeping religion out of government) bans menorahs on city property but allows Christmas trees; Jewish groups object and the mayors of Hampstead, Cote St-Luc and Westmount say they will keep menorahs up (Times of Israel/JTA).",
-    "Iran's Revolutionary Guard says three oil tankers hit sea mines near the Strait of Hormuz, a key oil route (Jerusalem Post).",
-    "A US judge said Trump is likely breaking the Constitution by letting Wall Street firms pay for early looks at his market-moving posts; the White House plans to appeal (AP)."
+    "Trump says America's patience with Cuba's government \"is not unlimited\" as talks led by Marco Rubio go on; Pope Leo XIV called for calm talks (CBS News).",
+    "North Korea's Kim Jong Un called the US attack on Cuba a grave violation of its sovereignty (right to rule itself), but said he gets along well with Trump (Times of Israel)."
   ],
-  "big_picture": "The US is pressing Cuba hard while a big prisoner swap gives a small sign of hope in Ukraine."
+  "big_picture": "Fighting is spreading around the Middle East's busy sea routes while the US and Cuba keep talking under pressure."
 }
