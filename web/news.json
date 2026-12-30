@@ -1,49 +1,50 @@
 {
-  "edition": "Evening",
-  "generated": "2026-12-29T23:40:00Z",
-  "title": "Evening Brief — Tue 29 Dec",
+  "edition": "Morning",
+  "generated": "2026-12-30T13:26:00Z",
+  "title": "Morning Brief — Wed 30 Dec",
   "stories": [
     {
-      "board": "US defends Cuba strikes at UN",
-      "headline": "US ambassador says Trump was right to strike Cuba; UN meeting ends with no action",
-      "what": "Update: At the UN Security Council (the UN group that handles war and peace), US Ambassador Mike Waltz said Trump was \"damn right\" to order the strikes. The meeting ended with no vote or decision.",
-      "why": "The US can veto (block) any UN decision, so the UN cannot stop the US by itself.",
-      "sides": "Fox News highlights Waltz's strong defense; PBS and ABC highlight the many countries, including the UK, that called the strikes illegal.",
+      "board": "Trump sends Cuba his terms, warns of more",
+      "headline": "Trump says Rubio has given Cuba the US \"terms\" as Cuba puts its army on alert",
+      "what": "Update: Trump says Secretary of State Marco Rubio talks to Cuba's leaders every day and has handed them US terms (demands); the terms were not made public. Cuba cut its last diplomatic ties (official links) with the US and put its army on full combat readiness (ready to fight).",
+      "why": "Trump called Monday's strike \"phase 1\" and warned of a much bigger attack if Cuba fights back.",
+      "sides": "Fox News leads with the White House case and Trump's \"free Cuba\" goal; PBS and AP stress that Trump gave little proof Cuba was building weapons aimed at the US.",
       "update": true,
       "sources": [
-        { "name": "Fox News", "url": "https://www.foxnews.com/politics/un-chief-condemns-us-strikes-against-cuba-waltz-responds-sharp-defense" },
+        { "name": "ABC News", "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514" },
+        { "name": "Fox News", "url": "https://www.foxnews.com/live-news/cuba-strikes-trump-war-us-florida-december-29" },
         { "name": "PBS NewsHour", "url": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba" }
       ]
     },
     {
-      "board": "Half of Trump's summit guests stay home",
-      "headline": "Seven of 14 invited leaders skip Trump's Mar-a-Lago meeting a day after the Cuba strikes",
-      "what": "Trump is hosting Latin American leaders tonight at his Florida club for his \"Shield of the Americas\" group (a team fighting drug gangs). Argentina's Milei and Panama's Mulino are among those going; Chile, Ecuador, Peru and others are not.",
-      "why": "It shows the region is split about the US attack on Cuba.",
-      "sides": "Fox News says the group could help isolate (cut off) Cuba; Latin Times notes most no-shows gave reasons like weather emergencies or busy schedules, not Cuba.",
+      "board": "Russia and Ukraine swap 1,400 prisoners",
+      "headline": "Biggest prisoner swap of the Ukraine war starts today in Belarus",
+      "what": "Russia and Ukraine are trading 700 prisoners of war (captured soldiers) each, on Dec 30 and 31. Hours before, Russian strikes cut power and water in parts of Kyiv and Odesa.",
+      "why": "It is the largest swap of the almost five-year war, and a New Year's ceasefire (pause in fighting) is planned too.",
+      "sides": "The Daily Caller highlights Trump taking credit for making the deal; AP focuses on the Russian attacks that came just before it.",
       "update": false,
       "sources": [
-        { "name": "Latin Times", "url": "https://www.latintimes.com/after-cuba-strikes-half-trumps-invited-regional-leaders-sit-out-mar-lago-dinner-603628" },
-        { "name": "Fox News", "url": "https://www.foxnews.com/world/trump-counter-cartel-coalition-new-front-isolating-cuba" }
+        { "name": "Daily Caller", "url": "https://dailycaller.com/2026/12/29/donald-trump-pow-exchange-russian-ukraine-war/" },
+        { "name": "AP via WHAV", "url": "https://whav.net/2026/12/30/dec-30-national-world-news-summary/" }
       ]
     },
     {
-      "board": "Mystery blast hits Hezbollah drone site",
-      "headline": "Reports say a Hezbollah drone factory blew up in Beirut",
-      "what": "Explosions shook Beirut's southern area early this week. Fox News reported a weapons accident at a Hezbollah drone factory; Israel's army said it did not carry out any strikes there.",
-      "why": "It comes days after Israel killed Hezbollah's military chief, and Hezbollah is under pressure.",
-      "sides": "Hezbollah says it was just a fire at a shoe factory with no one hurt; some Arab media suggest Mossad (Israel's spy agency) was involved. Nothing is confirmed.",
+      "board": "Hacker steals code for Google's Gemini AI",
+      "headline": "Google says a hacker stole code for two Gemini 4 AI models over Christmas",
+      "what": "A hacker used a weak spot tied to a worker's login to copy code for the Gemini 4 Hydrogen and Carbon models while they were being tested. Google says it blocked the hacker and saw no sign that unreleased models were touched.",
+      "why": "AI models are among the most valuable secrets tech companies have, and Google is working with police to find the attacker.",
+      "sides": "No major disagreement.",
       "update": false,
       "sources": [
-        { "name": "Ynetnews", "url": "https://ynetnews.com/article/s1dwnvwzxx" },
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/ryq2oqyzmg" }
+        { "name": "ABC News (AP)", "url": "https://abcnews.com/Technology/wireStory/hacker-stole-gemini-4-ai-code-christmas-intrusion-139255166" },
+        { "name": "9to5Google", "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/" }
       ]
     }
   ],
   "quick_hits": [
-    "US stocks closed a little lower: S&P 500 down 0.3%, Nasdaq down 0.6%, as tech shares slipped (AP).",
-    "The US narrowed its flight ban over Cuba to parts of eastern Cuba until 2 p.m. Wednesday (PBS).",
-    "Toronto has had no measurable snow this December, close to a record (Yahoo News Canada)."
+    "Quebec says its secularism law (rule keeping religion out of government) bans menorahs on city property but allows Christmas trees; Jewish groups object and the mayors of Hampstead, Cote St-Luc and Westmount say they will keep menorahs up (Times of Israel/JTA).",
+    "Iran's Revolutionary Guard says three oil tankers hit sea mines near the Strait of Hormuz, a key oil route (Jerusalem Post).",
+    "A US judge said Trump is likely breaking the Constitution by letting Wall Street firms pay for early looks at his market-moving posts; the White House plans to appeal (AP)."
   ],
-  "big_picture": "The US is standing firm on Cuba while friends and neighbours stay split, and Israel's fight with Hezbollah keeps simmering."
+  "big_picture": "The US is pressing Cuba hard while a big prisoner swap gives a small sign of hope in Ukraine."
 }
