@@ -1,49 +1,49 @@
 {
-  "edition": "Evening",
-  "generated": "2026-12-30T23:35:00Z",
-  "title": "Evening Brief — Wed 30 Dec",
+  "edition": "Morning",
+  "generated": "2026-12-31T13:26:00Z",
+  "title": "Morning Brief — Thu 31 Dec",
   "stories": [
     {
-      "board": "Trump tells Congress why he struck Cuba",
-      "headline": "White House sends Congress its formal notice on the Cuba strikes; 13 countries back the US",
-      "what": "Trump sent a war powers letter (a legal notice the law requires) saying Monday's strikes on a Havana navy shipyard were limited and aimed at Cuba's drone weapons. The US and 13 nations in the Americas signed a statement backing US worries about those drones, while Cuba says there are no formal talks, only informal contact.",
-      "why": "Democrats take control of Congress on Jan. 3 and say they will move fast to limit more military action in Cuba.",
-      "sides": "Many Republicans say the president had the power to act; Democrats and some Republicans, like Sen. Lisa Murkowski, say Congress should have been asked and no clear threat was shown.",
-      "update": true,
-      "sources": [
-        { "name": "ABC News", "url": "https://abcnews.com/Politics/white-house-sends-war-powers-notification-cuba-congress/story?id=139264663" },
-        { "name": "Fox News", "url": "https://www.foxnews.com/live-news/trump-rubio-cuba-us-strikes-december-30" },
-        { "name": "Fox News", "url": "https://www.foxnews.com/politics/democrats-prepare-flex-newfound-power-threat-defund-trump-wars" }
-      ]
-    },
-    {
-      "board": "Netanyahu urges PM Eisenkot: topple Iran's rulers",
-      "headline": "Opposition leader Netanyahu tells PM Eisenkot an Iran attack plan is ready",
-      "what": "In the Knesset (Israel's parliament), Netanyahu said his old government made a plan for a big attack on Iran and the goal should be to topple (bring down) Iran's regime. He promised full support if it happens.",
-      "why": "Israel's new leader must decide how to handle Iran, which still holds 440 kg of enriched uranium (nuclear fuel), according to Ynetnews.",
-      "sides": "Eisenkot says stopping Iran's nuclear and chemical weapons comes first and the threat Netanyahu described is not immediate, though he does not take it lightly.",
+      "board": "Trump weighs new Iran strikes; Israel on alert",
+      "headline": "Trump meets top team about attacking Iran again; no decision yet",
+      "what": "Trump met his security team at Mar-a-Lago overnight about new strikes on Iran, maybe on a nuclear site called Pickaxe Mountain. No decision was made, and Israel is on high alert.",
+      "why": "A new attack could restart a war that would hit Israel and push up prices around the world.",
+      "sides": "Trump's own advisers are split on whether a big attack would help; Fox and Ynetnews both report it as an open choice that only Trump will make.",
       "update": false,
       "sources": [
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/s1006r2zmql" }
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/b15ixdmg7l" },
+        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/sjzjkj7mqx" },
+        { "name": "Fox News", "url": "https://www.foxnews.com/world/trump-convenes-cabinet-level-national-security-meeting-iran-mar-a-lago" }
       ]
     },
     {
-      "board": "US measles cases hit 35-year high",
-      "headline": "US measles cases near 10,000 this year as CDC reports 23rd death",
-      "what": "The CDC (America's main health agency) says measles cases in 2026 are close to 10,000, the most in 35 years, and 23 people have died.",
-      "why": "Measles spreads very easily, and the vaccine is the best way to stop it, so a big rise is a warning sign.",
+      "board": "Russia and Ukraine pause fighting for New Year",
+      "headline": "Russia and Ukraine start a 2-day New Year ceasefire and swap more prisoners",
+      "what": "A ceasefire (a pause in fighting) began at midnight Moscow time. Each side traded 350 prisoners of war on Wednesday and planned the same again today.",
+      "why": "It is a small step after almost five years of war, and US envoys plan more peace talks next month.",
+      "sides": "No major disagreement; both sides blamed each other for breaking last week's Christmas truce.",
+      "update": false,
+      "sources": [
+        { "name": "AP via News4JAX", "url": "https://www.news4jax.com/news/world/2026/12/31/russia-and-ukraine-enter-2-day-new-year-ceasefire-set-to-swap-more-prisoners/" }
+      ]
+    },
+    {
+      "board": "Hacker stole Google's Gemini AI code",
+      "headline": "Google says a hacker stole code for two Gemini 4 AI models over Christmas",
+      "what": "Using a worker's stolen login, a hacker took code for two public Gemini 4 models on Dec. 24 and 25. Google says it blocked the access and no unreleased models were touched.",
+      "why": "Powerful AI code in the wrong hands could be copied or misused, so police are now hunting the hacker.",
       "sides": "No major disagreement.",
       "update": false,
       "sources": [
-        { "name": "Reuters via Yahoo News", "url": "https://www.yahoo.com/news/us/articles/us-cdc-reports-23-measles-173408071.html" },
-        { "name": "Jerusalem Post", "url": "https://www.jpost.com/health-and-wellness/health-and-wellness-around-the-world/article-919764" }
+        { "name": "AP via NewsBreak", "url": "https://www.newsbreak.com/henry-herald-299112882/5100150702510-ap-news-summary-at-11-35-p-m-est" },
+        { "name": "CNBC", "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html" }
       ]
     }
   ],
   "quick_hits": [
-    "US stocks fell for a third day: the S&P 500 dropped 0.8% to 7,331, but is still up about 7% for 2026 (AP).",
-    "Cuba's ambassador to Iran said Havana could strike the US 'if necessary' after Monday's attack (Fox News via Townhall).",
-    "US Vice President JD Vance met Israel's security chief Nitzan Alon for three hours about Iran (Times of Israel)."
+    "Oil jumped about 5 to 6% this morning on the Iran news, with Brent near $89 a barrel; it is the last trading day of 2026 (Oilprice via Yahoo Finance).",
+    "Pasadena's Rose Parade on Jan. 1 is postponed because of a big storm, the first time ever for weather (AP).",
+    "PM Carney looked back on 2026, saying Canada is stronger and more united but challenges remain (Canadian Press via My Lethbridge Now)."
   ],
-  "big_picture": "The Cuba strikes are now a fight at home too, as a new Congress gets ready to push back next week."
+  "big_picture": "The year ends with the world watching one big question: will the US strike Iran again?"
 }
