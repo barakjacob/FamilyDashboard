@@ -1,74 +1,49 @@
 {
-  "edition": "Midday",
-  "generated": "2026-12-31T17:40:00Z",
-  "title": "Midday Brief — Thu 31 Dec",
+  "edition": "Evening",
+  "generated": "2026-12-31T23:35:00Z",
+  "title": "Evening Brief — Thu 31 Dec",
   "stories": [
     {
-      "board": "Iran warns US; Trump still undecided on strikes",
-      "headline": "Iran says it is ready for war as Trump still weighs new strikes",
-      "what": "Iran's foreign minister said its forces are \"locked and loaded\" (ready to fight). US officials say Trump has still not decided, and more US warships are heading to the region.",
-      "why": "A new attack could restart a war that would hit Israel and raise prices around the world.",
-      "sides": "No major disagreement on the facts; US and Iranian leaders each blame the other for stalled talks.",
+      "board": "Trump: no Iran decision yet; Israel on alert",
+      "headline": "Trump says he has not decided on new Iran strikes, as Israel's leaders meet",
+      "what": "Trump told Axios today: \"No decisions yet.\" Sources told the Jerusalem Post he will decide within days, after Iran stepped up missile and drone attacks near the Strait of Hormuz (a key sea path for oil).",
+      "why": "New strikes could restart a war that reaches Israel; Israel's Security Cabinet (top safety ministers) met tonight to get ready.",
+      "sides": "No major disagreement on the facts; US and Iran each blame the other for stalled talks.",
       "update": true,
       "sources": [
-        {
-          "name": "Ynetnews",
-          "url": "https://www.ynetnews.com/article/bkxgnj7mqg"
-        },
-        {
-          "name": "The National",
-          "url": "https://www.thenationalnews.com/news/mena/2026/12/31/tehran-says-armed-forces-locked-and-loaded-as-trump-weighs-more-strikes/"
-        },
-        {
-          "name": "Axios",
-          "url": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team"
-        }
+        {"name": "Axios", "url": "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision"},
+        {"name": "Jerusalem Post", "url": "https://www.jpost.com/middle-east/iran-news/article-920000"},
+        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/bkxgnj7mqg"}
       ]
     },
     {
-      "board": "Stocks fall as 2026 ends; oil jumps",
-      "headline": "US stocks drop about 1% on the year's last trading day as oil surges",
-      "what": "The S&P 500 fell for a fourth day in a row, while oil rose about 6% on the Iran news. The S&P 500 is still up about 6% for 2026.",
-      "why": "Higher oil can mean pricier gas and goods, and the Fed (the US central bank) expects to raise interest rates in 2027.",
+      "board": "Anti-government protests return across Israel",
+      "headline": "Protesters block roads across Israel against PM Eisenkot's government",
+      "what": "Tonight, protests broke out from Haifa to Mitzpe Ramon. About 300 people blocked Route 65 at Karkur, and roads were shut on and off at about nine junctions (road crossings).",
+      "why": "It shows deep anger inside Israel at a tense time, with war with Iran possible.",
+      "sides": "Protesters call the government illegitimate (not rightfully in charge); its backers strongly disagree.",
+      "update": false,
+      "sources": [
+        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/skztwqvmxx"}
+      ]
+    },
+    {
+      "board": "Huge California storm moves Rose Parade to Saturday",
+      "headline": "Big storm soaks Southern California; Rose Parade moved to Jan. 2",
+      "what": "An atmospheric river (a long band of very wet air) could drop up to 16 inches of rain in the hills. Some towns near old wildfire areas were told to leave, and the Rose Parade is now on Saturday.",
+      "why": "Heavy rain on burned land can cause mudslides; it is the parade's first weather delay in 138 years.",
       "sides": "No major disagreement.",
-      "update": false,
+      "update": true,
       "sources": [
-        {
-          "name": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
-        },
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
-        }
-      ]
-    },
-    {
-      "board": "UN peacekeepers' Lebanon mission ends after 48 years",
-      "headline": "UN peacekeeping force in south Lebanon ends its mission today",
-      "what": "UNIFIL (a UN force of peacekeepers, soldiers who keep the peace) started in 1978 between Israel and Lebanon. The UN voted last year to end it, and troops start leaving tomorrow, over the next year.",
-      "why": "Nobody is sure who will keep the border calm with Hezbollah (an armed group in Lebanon) still there.",
-      "sides": "Israel says the force failed to stop Hezbollah building up; Lebanon wanted it to stay and warns of a security gap.",
-      "update": false,
-      "sources": [
-        {
-          "name": "Ynetnews",
-          "url": "https://www.ynetnews.com/article/bjiuvqktfe"
-        },
-        {
-          "name": "Times of Israel",
-          "url": "https://www.timesofisrael.com/unifil-confirms-it-will-start-leaving-south-lebanon-when-mandate-ends-on-dec-31/"
-        },
-        {
-          "name": "Offaly Independent (PA)",
-          "url": "https://www.offalyindependent.ie/2026/12/31/un-peacekeeping-mandate-in-lebanon-comes-to-an-end-after-almost-50-years/"
-        }
+        {"name": "ABC7 Los Angeles", "url": "https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/"},
+        {"name": "FOX Weather", "url": "https://www.foxweather.com/weather-news/rose-parade-postponed-dangeorus-atmopsheric-river-targets-iconic-college-football-game"}
       ]
     }
   ],
   "quick_hits": [
-    "Sydney and Auckland already welcomed 2027 with fireworks, with extra security in big cities (AP).",
-    "Trump signed new airplane safety rules linked to the 2025 midair crash over Washington's Potomac River (AP)."
+    "US stocks ended 2026 up about 6% (S&P 500), a fourth year of gains, while oil had its biggest yearly jump in 5 years (AOL, CNBC).",
+    "Russia and Ukraine's 2-day New Year truce (pause in fighting) seems to be holding, with 350 prisoners swapped by each side (AP via ABC News).",
+    "Toronto rings in 2027 tonight with fireworks and free TTC rides."
   ],
-  "big_picture": "2026 ends with markets nervous and everyone waiting on Trump's choice about Iran."
+  "big_picture": "2026 ends with the world waiting on Trump's Iran choice, and Israel tense at home and abroad."
 }
