@@ -1,49 +1,74 @@
 {
-  "edition": "Morning",
-  "generated": "2026-12-31T13:26:00Z",
-  "title": "Morning Brief — Thu 31 Dec",
+  "edition": "Midday",
+  "generated": "2026-12-31T17:40:00Z",
+  "title": "Midday Brief — Thu 31 Dec",
   "stories": [
     {
-      "board": "Trump weighs new Iran strikes; Israel on alert",
-      "headline": "Trump meets top team about attacking Iran again; no decision yet",
-      "what": "Trump met his security team at Mar-a-Lago overnight about new strikes on Iran, maybe on a nuclear site called Pickaxe Mountain. No decision was made, and Israel is on high alert.",
-      "why": "A new attack could restart a war that would hit Israel and push up prices around the world.",
-      "sides": "Trump's own advisers are split on whether a big attack would help; Fox and Ynetnews both report it as an open choice that only Trump will make.",
-      "update": false,
+      "board": "Iran warns US; Trump still undecided on strikes",
+      "headline": "Iran says it is ready for war as Trump still weighs new strikes",
+      "what": "Iran's foreign minister said its forces are \"locked and loaded\" (ready to fight). US officials say Trump has still not decided, and more US warships are heading to the region.",
+      "why": "A new attack could restart a war that would hit Israel and raise prices around the world.",
+      "sides": "No major disagreement on the facts; US and Iranian leaders each blame the other for stalled talks.",
+      "update": true,
       "sources": [
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/b15ixdmg7l" },
-        { "name": "Ynetnews", "url": "https://www.ynetnews.com/article/sjzjkj7mqx" },
-        { "name": "Fox News", "url": "https://www.foxnews.com/world/trump-convenes-cabinet-level-national-security-meeting-iran-mar-a-lago" }
+        {
+          "name": "Ynetnews",
+          "url": "https://www.ynetnews.com/article/bkxgnj7mqg"
+        },
+        {
+          "name": "The National",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/31/tehran-says-armed-forces-locked-and-loaded-as-trump-weighs-more-strikes/"
+        },
+        {
+          "name": "Axios",
+          "url": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team"
+        }
       ]
     },
     {
-      "board": "Russia and Ukraine pause fighting for New Year",
-      "headline": "Russia and Ukraine start a 2-day New Year ceasefire and swap more prisoners",
-      "what": "A ceasefire (a pause in fighting) began at midnight Moscow time. Each side traded 350 prisoners of war on Wednesday and planned the same again today.",
-      "why": "It is a small step after almost five years of war, and US envoys plan more peace talks next month.",
-      "sides": "No major disagreement; both sides blamed each other for breaking last week's Christmas truce.",
-      "update": false,
-      "sources": [
-        { "name": "AP via News4JAX", "url": "https://www.news4jax.com/news/world/2026/12/31/russia-and-ukraine-enter-2-day-new-year-ceasefire-set-to-swap-more-prisoners/" }
-      ]
-    },
-    {
-      "board": "Hacker stole Google's Gemini AI code",
-      "headline": "Google says a hacker stole code for two Gemini 4 AI models over Christmas",
-      "what": "Using a worker's stolen login, a hacker took code for two public Gemini 4 models on Dec. 24 and 25. Google says it blocked the access and no unreleased models were touched.",
-      "why": "Powerful AI code in the wrong hands could be copied or misused, so police are now hunting the hacker.",
+      "board": "Stocks fall as 2026 ends; oil jumps",
+      "headline": "US stocks drop about 1% on the year's last trading day as oil surges",
+      "what": "The S&P 500 fell for a fourth day in a row, while oil rose about 6% on the Iran news. The S&P 500 is still up about 6% for 2026.",
+      "why": "Higher oil can mean pricier gas and goods, and the Fed (the US central bank) expects to raise interest rates in 2027.",
       "sides": "No major disagreement.",
       "update": false,
       "sources": [
-        { "name": "AP via NewsBreak", "url": "https://www.newsbreak.com/henry-herald-299112882/5100150702510-ap-news-summary-at-11-35-p-m-est" },
-        { "name": "CNBC", "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html" }
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+        }
+      ]
+    },
+    {
+      "board": "UN peacekeepers' Lebanon mission ends after 48 years",
+      "headline": "UN peacekeeping force in south Lebanon ends its mission today",
+      "what": "UNIFIL (a UN force of peacekeepers, soldiers who keep the peace) started in 1978 between Israel and Lebanon. The UN voted last year to end it, and troops start leaving tomorrow, over the next year.",
+      "why": "Nobody is sure who will keep the border calm with Hezbollah (an armed group in Lebanon) still there.",
+      "sides": "Israel says the force failed to stop Hezbollah building up; Lebanon wanted it to stay and warns of a security gap.",
+      "update": false,
+      "sources": [
+        {
+          "name": "Ynetnews",
+          "url": "https://www.ynetnews.com/article/bjiuvqktfe"
+        },
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/unifil-confirms-it-will-start-leaving-south-lebanon-when-mandate-ends-on-dec-31/"
+        },
+        {
+          "name": "Offaly Independent (PA)",
+          "url": "https://www.offalyindependent.ie/2026/12/31/un-peacekeeping-mandate-in-lebanon-comes-to-an-end-after-almost-50-years/"
+        }
       ]
     }
   ],
   "quick_hits": [
-    "Oil jumped about 5 to 6% this morning on the Iran news, with Brent near $89 a barrel; it is the last trading day of 2026 (Oilprice via Yahoo Finance).",
-    "Pasadena's Rose Parade on Jan. 1 is postponed because of a big storm, the first time ever for weather (AP).",
-    "PM Carney looked back on 2026, saying Canada is stronger and more united but challenges remain (Canadian Press via My Lethbridge Now)."
+    "Sydney and Auckland already welcomed 2027 with fireworks, with extra security in big cities (AP).",
+    "Trump signed new airplane safety rules linked to the 2025 midair crash over Washington's Potomac River (AP)."
   ],
-  "big_picture": "The year ends with the world watching one big question: will the US strike Iran again?"
+  "big_picture": "2026 ends with markets nervous and everyone waiting on Trump's choice about Iran."
 }
