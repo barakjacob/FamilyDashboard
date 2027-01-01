@@ -1,36 +1,48 @@
 {
-  "edition": "Midday",
-  "generated": "2027-01-01T17:25:45Z",
-  "title": "Midday Brief — Fri 1 Jan",
+  "edition": "Evening",
+  "generated": "2027-01-01T23:40:00Z",
+  "title": "Evening Brief — Fri 1 Jan",
   "stories": [
     {
-      "board": "Mystery blasts in Iran; US and Iran deny",
-      "headline": "Explosions reported in Iran overnight, but both Iran and the US say there was no attack",
-      "what": "People in Iran posted videos of blasts around 2:20 a.m. near Bandar Abbas and Qeshm Island on the southern coast. US Central Command called attack claims \"fake news\", and Iran's state media also said no attacks happened. A local governor said no one was hurt.",
-      "why": "Everyone is nervous that the US and Iran could go back to war, so even unexplained blasts make people worry.",
-      "sides": "No major disagreement: US and Iranian officials both deny any strike; what caused the blasts is still unknown.",
+      "board": "New blasts in Tehran; strikes not yet confirmed",
+      "headline": "Iran's state TV reports explosions in Tehran and Mashhad; reports say the US and Israel struck",
+      "what": "Early Saturday in Iran (this evening our time), Iranian state media reported explosions in Tehran, Mashhad and other cities. Unnamed US and Israeli officials told US media the two countries struck together, but no government has said so on the record yet.",
+      "why": "If confirmed, AP says these would be the biggest attacks on Iran since at least July, and the war could start up again.",
+      "sides": "Facts are still unclear: some outlets report strikes based on unnamed officials, while the US and Iran denied the earlier overnight blasts; Israel says it is on maximum alert (ready for anything).",
       "update": true,
       "sources": [
-        {"name": "Euronews", "url": "https://www.euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving"},
-        {"name": "New Voice of Ukraine", "url": "https://english.nv.ua/nation/explosions-reported-in-southern-iran-as-u-s-tehran-deny-strikes-50672468.html"},
-        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/ryiezi4mqg"}
+        {"name": "AP via Boston Globe", "url": "https://www.bostonglobe.com/2027/01/01/world/iran-strikes-explosions/"},
+        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/bjz3rfsfqx"},
+        {"name": "The Independent via Yahoo", "url": "https://nz.news.yahoo.com/iran-us-war-latest-explosions-224639664.html"}
       ]
     },
     {
-      "board": "New year brings tax and rent changes",
-      "headline": "New rules start in Canada today: tax brackets, CPP, rent limit and HOV lanes",
-      "what": "Tax brackets went up 2.6% to keep up with prices, and the CPP (pension) amount taken from pay drops to 5.75%. Ontario rents can rise at most 1.9% this year, and HOV lanes (carpool lanes) now let solo drivers in at quiet times.",
-      "why": "These change how much money families keep from each paycheque and what rent can cost.",
+      "board": "Huge storm soaks California; Rose Parade delayed",
+      "headline": "Heavy rain and snow hit California, and the Rose Parade is moved to Saturday",
+      "what": "Los Angeles could get up to 10 inches of rain, a tornado touched down near LA, and mudslides (wet ground sliding down hills) closed roads. The famous Rose Parade moved to Saturday; the Rose Bowl game is still on tonight.",
+      "why": "Floods and mudslides can be dangerous for millions of people in the area.",
       "sides": "No major disagreement.",
       "update": false,
       "sources": [
-        {"name": "Yahoo News Canada", "url": "https://ca.news.yahoo.com/new-laws-and-rules-coming-to-canada-on-jan-1-2027-what-to-know-202741645.html"}
+        {"name": "WHAV (AP news summary)", "url": "https://whav.net/2027/01/01/jan-1-national-world-news-summary/"}
+      ]
+    },
+    {
+      "board": "Israel plans big tax and army reserve changes",
+      "headline": "Israel's finance minister sends a big plan of new taxes and reforms for 2027-2028",
+      "what": "The plan adds new taxes (like tax on small packages bought from abroad), lowers import fees on food, cuts reserve duty (part-time army service) and changes schools and housing. The government is expected to vote on it in about a month.",
+      "why": "It would change prices and daily life for families in Israel.",
+      "sides": "Farmers' groups say they will fight the food import changes; supporters say it will lower the cost of living.",
+      "update": false,
+      "sources": [
+        {"name": "Ynetnews", "url": "https://www.ynetnews.com/business/article/sjicdfbgxg"}
       ]
     }
   ],
   "quick_hits": [
-    "Israel says it tested a stronger version of the Iron Dome (its rocket shield) and stays on high alert about Iran (Ynetnews).",
-    "Canada has not yet said how it will answer the new 35% US car tariff; PM Carney says Canada will not hesitate to respond."
+    "Britain pulled its embassy staff out of Iran for safety.",
+    "Oil prices jumped more than 5% on Thursday to almost $90 a barrel because of Iran worries; stock markets reopen Monday.",
+    "President Trump signed new air safety rules after the 2025 plane and helicopter crash near Washington that killed 67 people."
   ],
-  "big_picture": "A quiet holiday in Canada, but the world keeps a nervous eye on Iran."
+  "big_picture": "The new year starts with the world watching to see if the US-Iran war is starting again."
 }
