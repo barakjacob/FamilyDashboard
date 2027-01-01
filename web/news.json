@@ -1,49 +1,51 @@
 {
-  "edition": "Evening",
-  "generated": "2026-12-31T23:35:00Z",
-  "title": "Evening Brief — Thu 31 Dec",
+  "edition": "Morning",
+  "generated": "2027-01-01T13:40:00Z",
+  "title": "Morning Brief — Fri 1 Jan",
   "stories": [
     {
-      "board": "Trump: no Iran decision yet; Israel on alert",
-      "headline": "Trump says he has not decided on new Iran strikes, as Israel's leaders meet",
-      "what": "Trump told Axios today: \"No decisions yet.\" Sources told the Jerusalem Post he will decide within days, after Iran stepped up missile and drone attacks near the Strait of Hormuz (a key sea path for oil).",
-      "why": "New strikes could restart a war that reaches Israel; Israel's Security Cabinet (top safety ministers) met tonight to get ready.",
-      "sides": "No major disagreement on the facts; US and Iran each blame the other for stalled talks.",
-      "update": true,
-      "sources": [
-        {"name": "Axios", "url": "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision"},
-        {"name": "Jerusalem Post", "url": "https://www.jpost.com/middle-east/iran-news/article-920000"},
-        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/bkxgnj7mqg"}
-      ]
-    },
-    {
-      "board": "Anti-government protests return across Israel",
-      "headline": "Protesters block roads across Israel against PM Eisenkot's government",
-      "what": "Tonight, protests broke out from Haifa to Mitzpe Ramon. About 300 people blocked Route 65 at Karkur, and roads were shut on and off at about nine junctions (road crossings).",
-      "why": "It shows deep anger inside Israel at a tense time, with war with Iran possible.",
-      "sides": "Protesters call the government illegitimate (not rightfully in charge); its backers strongly disagree.",
+      "board": "US raises tariff on Canadian cars to 35%",
+      "headline": "Trump raises US tariffs on Canadian cars and car parts from 25% to 35%",
+      "what": "Trump signed an order on Dec. 31 raising the tariff (a tax on goods coming in) on Canadian cars to 35%, and adding it to key car parts. For cars made under the free-trade deal, it only hits the non-American parts. It starts one week after it is officially published; no date yet.",
+      "why": "Ontario's car factories employ many thousands of people, and the tax could cost jobs and raise car prices on both sides.",
+      "sides": "The White House says Canada treats the US unfairly and fought back with its own taxes; PM Carney, Premier Ford, the union Unifor, US car groups and US Democrats call it a big step in the wrong direction.",
       "update": false,
       "sources": [
-        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/skztwqvmxx"}
+        {"name": "Prime Minister of Canada", "url": "https://www.pm.gc.ca/en/news/statements/2026/12/31/statement-prime-minister-carney-proposed-us-auto-tariffs"},
+        {"name": "CBS News", "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/"},
+        {"name": "Detroit Free Press via Yahoo", "url": "https://finance.yahoo.com/economy/policy/articles/wrong-direction-industry-democrats-slam-020926755.html"},
+        {"name": "Canadian Press via BNN Bloomberg", "url": "https://www.bnnbloomberg.ca/tariffs/2026/12/31/trump-to-hit-canada-with-35-per-cent-tariff-on-vehicles-auto-parts/"}
       ]
     },
     {
-      "board": "Huge California storm moves Rose Parade to Saturday",
-      "headline": "Big storm soaks Southern California; Rose Parade moved to Jan. 2",
-      "what": "An atmospheric river (a long band of very wet air) could drop up to 16 inches of rain in the hills. Some towns near old wildfire areas were told to leave, and the Rose Parade is now on Saturday.",
-      "why": "Heavy rain on burned land can cause mudslides; it is the parade's first weather delay in 138 years.",
+      "board": "Trump: Iran strike not imminent; Iran warns",
+      "headline": "Trump says a new attack on Iran is not coming right away; Iran says it is ready for war",
+      "what": "Trump said \"Nothing imminent, but Iran is misbehaving.\" Iran's foreign minister said Iran is \"more ready than any time before.\" Iran says it will host five Muslim countries' foreign ministers on Sunday.",
+      "why": "Yesterday a decision seemed days away; now the danger seems a little less urgent, but Israel is still preparing for anything.",
+      "sides": "No major disagreement on the facts; the US and Iran each blame the other.",
+      "update": true,
+      "sources": [
+        {"name": "Ynetnews (Reuters)", "url": "https://www.ynetnews.com/article/h1teo5eg7l"}
+      ]
+    },
+    {
+      "board": "Tornado hits Altadena as California storm rages",
+      "headline": "Tornado touches down near Los Angeles as the big storm hits its peak",
+      "what": "Weather experts confirmed a small tornado in Altadena, where it flipped an RV with a man inside. Today has a high risk of flash floods (sudden fast floods), and over 400 homes near burned areas were told to leave.",
+      "why": "Heavy rain on land burned by wildfires can cause mudslides; the Rose Parade moves to Saturday, but the Rose Bowl game still plays tonight.",
       "sides": "No major disagreement.",
       "update": true,
       "sources": [
-        {"name": "ABC7 Los Angeles", "url": "https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/"},
-        {"name": "FOX Weather", "url": "https://www.foxweather.com/weather-news/rose-parade-postponed-dangeorus-atmopsheric-river-targets-iconic-college-football-game"}
+        {"name": "KTLA", "url": "https://ktla.com/news/local-news/possible-tornado-strikes-altadena/"},
+        {"name": "CBS Los Angeles", "url": "https://www.cbsnews.com/losangeles/news/possible-tornado-altadena-national-weather-service-investigating/"},
+        {"name": "Yahoo News live updates", "url": "https://www.yahoo.com/news/weather-news/live/california-storms-live-updates-rose-parade-postponed-as-heavy-rain-and-snow-pound-the-west-coast-093743811.html"}
       ]
     }
   ],
   "quick_hits": [
-    "US stocks ended 2026 up about 6% (S&P 500), a fourth year of gains, while oil had its biggest yearly jump in 5 years (AOL, CNBC).",
-    "Russia and Ukraine's 2-day New Year truce (pause in fighting) seems to be holding, with 350 prisoners swapped by each side (AP via ABC News).",
-    "Toronto rings in 2027 tonight with fireworks and free TTC rides."
+    "A new US tariff of 15% on refined copper (a metal used in wires) starts today and rises to 30% next year (CBS News).",
+    "The world welcomed 2027 with fireworks and extra security; about 1 million people packed New York's Times Square (Reuters via Yahoo).",
+    "Israel's army reservists (part-time soldiers) start 2027 tired and frustrated after long service (Ynetnews)."
   ],
-  "big_picture": "2026 ends with the world waiting on Trump's Iran choice, and Israel tense at home and abroad."
+  "big_picture": "The new year starts with two worries: a bigger US-Canada trade fight over cars, and whether the US and Iran go back to war."
 }
