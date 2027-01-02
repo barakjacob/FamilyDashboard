@@ -1,48 +1,51 @@
 {
-  "edition": "Evening",
-  "generated": "2027-01-01T23:40:00Z",
-  "title": "Evening Brief — Fri 1 Jan",
+  "edition": "Morning",
+  "generated": "2027-01-02T13:40:00Z",
+  "title": "Morning Brief — Sat 2 Jan",
   "stories": [
     {
-      "board": "New blasts in Tehran; strikes not yet confirmed",
-      "headline": "Iran's state TV reports explosions in Tehran and Mashhad; reports say the US and Israel struck",
-      "what": "Early Saturday in Iran (this evening our time), Iranian state media reported explosions in Tehran, Mashhad and other cities. Unnamed US and Israeli officials told US media the two countries struck together, but no government has said so on the record yet.",
-      "why": "If confirmed, AP says these would be the biggest attacks on Iran since at least July, and the war could start up again.",
-      "sides": "Facts are still unclear: some outlets report strikes based on unnamed officials, while the US and Iran denied the earlier overnight blasts; Israel says it is on maximum alert (ready for anything).",
+      "board": "US and Israel confirm big new Iran strikes",
+      "headline": "The US and Israel say they struck Iran, and the war has started again",
+      "what": "Last night's blasts were real: Trump and Israel's army both confirmed joint strikes. Israel says over 200 jets hit hundreds of military targets, including the Natanz nuclear site (a place where Iran makes nuclear fuel), and it targeted Iran's Supreme Leader Mojtaba Khamenei. Nobody has confirmed if he is alive.",
+      "why": "This ends the ceasefire (a pause in fighting) from last spring and could become a long war.",
+      "sides": "Supporters, including Trump and many Republicans, say Iran was building dangerous weapons; Democrats like Schumer call it a reckless war and say the US has not shown proof of the chemical weapons claim.",
       "update": true,
       "sources": [
-        {"name": "AP via Boston Globe", "url": "https://www.bostonglobe.com/2027/01/01/world/iran-strikes-explosions/"},
-        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/bjz3rfsfqx"},
-        {"name": "The Independent via Yahoo", "url": "https://nz.news.yahoo.com/iran-us-war-latest-explosions-224639664.html"}
+        {"name": "AP via WTMJ", "url": "https://wtmj.com/news/2027/01/02/trump-cites-threat-of-chemical-weapons-and-aerosolized-fentanyl-in-justifying-new-iran-strikes/"},
+        {"name": "CBS News", "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"},
+        {"name": "Fox News", "url": "https://www.foxnews.com/live-news/us-launches-new-strikes-against-iran-escalating-pressure-on-tehran"},
+        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/skm0cnim7g"}
       ]
     },
     {
-      "board": "Huge storm soaks California; Rose Parade delayed",
-      "headline": "Heavy rain and snow hit California, and the Rose Parade is moved to Saturday",
-      "what": "Los Angeles could get up to 10 inches of rain, a tornado touched down near LA, and mudslides (wet ground sliding down hills) closed roads. The famous Rose Parade moved to Saturday; the Rose Bowl game is still on tonight.",
-      "why": "Floods and mudslides can be dangerous for millions of people in the area.",
+      "board": "Iran fires back at Israel and Gulf countries",
+      "headline": "Iran shoots missiles and drones at Israel and US bases and embassies nearby",
+      "what": "Saudi officials say falling pieces of shot-down missiles killed 12 people in Riyadh, and drones hit the US Embassy there. People were also killed in Kuwait and Dubai. Iran says nearly 100 people died in Iran from the strikes.",
+      "why": "The fighting is spreading to many countries, which puts more people in danger.",
+      "sides": "No major disagreement on what happened; the death numbers come from governments and are not checked by anyone else yet.",
+      "update": false,
+      "sources": [
+        {"name": "CBS News", "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"},
+        {"name": "Fox News", "url": "https://www.foxnews.com/live-news/us-launches-new-strikes-against-iran-escalating-pressure-on-tehran"}
+      ]
+    },
+    {
+      "board": "Israelis in shelters; Ben Gurion Airport closed",
+      "headline": "Israel closes its airport and sky as Iranian missiles fly in",
+      "what": "Iran fired dozens of missiles at Israel. Most were stopped, but over 100 people got hurt rushing to shelters (safe rooms). All passenger flights at Ben Gurion Airport are stopped until further notice.",
+      "why": "Families in Israel are staying close to shelters, and travellers cannot fly in or out.",
       "sides": "No major disagreement.",
       "update": false,
       "sources": [
-        {"name": "WHAV (AP news summary)", "url": "https://whav.net/2027/01/01/jan-1-national-world-news-summary/"}
-      ]
-    },
-    {
-      "board": "Israel plans big tax and army reserve changes",
-      "headline": "Israel's finance minister sends a big plan of new taxes and reforms for 2027-2028",
-      "what": "The plan adds new taxes (like tax on small packages bought from abroad), lowers import fees on food, cuts reserve duty (part-time army service) and changes schools and housing. The government is expected to vote on it in about a month.",
-      "why": "It would change prices and daily life for families in Israel.",
-      "sides": "Farmers' groups say they will fight the food import changes; supporters say it will lower the cost of living.",
-      "update": false,
-      "sources": [
-        {"name": "Ynetnews", "url": "https://www.ynetnews.com/business/article/sjicdfbgxg"}
+        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/s1aeynsfmg"},
+        {"name": "Ynetnews", "url": "https://www.ynetnews.com/article/skm0cnim7g"}
       ]
     }
   ],
   "quick_hits": [
-    "Britain pulled its embassy staff out of Iran for safety.",
-    "Oil prices jumped more than 5% on Thursday to almost $90 a barrel because of Iran worries; stock markets reopen Monday.",
-    "President Trump signed new air safety rules after the 2025 plane and helicopter crash near Washington that killed 67 people."
+    "Trump is set to speak to reporters at 9 a.m. Toronto time today about Iran (Fox News).",
+    "Qatar Airways, EgyptAir and Air France cancelled flights to the Middle East (CBS News).",
+    "Democrats in Congress plan a vote to try to limit the war without Congress saying yes (CBS News)."
   ],
-  "big_picture": "The new year starts with the world watching to see if the US-Iran war is starting again."
+  "big_picture": "The short pause in the US-Iran war is over, and the whole Middle East is on edge."
 }
